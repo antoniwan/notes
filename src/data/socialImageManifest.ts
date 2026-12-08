@@ -25,6 +25,7 @@ export const SOCIAL_IMAGE_MANIFEST: Record<string, string> = {
     '/social/images/2025/the-prometheus-problem-social.jpg',
   '/images/2025/trillion.avif': '/social/images/2025/trillion-social.jpg',
   '/images/2026/alphas.avif': '/social/images/2026/alphas-social.jpg',
+  '/images/2026/am-i-a-witch.avif': '/social/images/2026/am-i-a-witch-social.jpg',
   '/images/2026/arepas-de-calabaza.avif': '/social/images/2026/arepas-de-calabaza-social.jpg',
   '/images/2026/arithmetic.avif': '/social/images/2026/arithmetic-social.jpg',
   '/images/2026/arms-company-ceos-collage.avif':

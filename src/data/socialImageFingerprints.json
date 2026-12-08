@@ -85,6 +85,10 @@
       "sha256": "a1e33e0e6a33adba50321be761a85927c8d1c9c4e1cf06b2bc34c32163b43806",
       "social": "/social/images/2026/alphas-social.jpg"
     },
+    "/images/2026/am-i-a-witch.avif": {
+      "sha256": "7cce1d6587ccc04d0019c1ce119d58a6675b0638bc50abc5da27ae65d36389af",
+      "social": "/social/images/2026/am-i-a-witch-social.jpg"
+    },
     "/images/2026/arepas-de-calabaza.avif": {
       "sha256": "26568e1eba2db44007ee5f66029554d4a404015664c4f4bf2426a51b6f5f432f",
       "social": "/social/images/2026/arepas-de-calabaza-social.jpg"
