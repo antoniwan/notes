@@ -35,7 +35,7 @@ At home I charge up with my hands and my breath. I open my hand toward whatever 
 
 At the Meshuggah show, the music gave my hands their motions. Meshuggah's riffs run in cycles that don't line up with the drums, and my arms and torso followed one cycle while my head followed the other, and I let myself dance in that crowd the way I only ever do at home, alone, and the crowd made it so much stronger, everybody around me throwing energy off and me grabbing all of it. I was fully present in that room, all of me there, eyes soft and wide, taking in the whole room at once, and you can't touch the people around you, but you can touch the air, and you feel a lot through your skin and your other senses. W was in his own world, he always is, and he shared with me what he could, which I really enjoyed, so I left him there and took from everybody else. I have video of that night. It shows the music and the lights, and my joy in that room is implicit.
 
-<div class="post-video-embed" style="position: relative; aspect-ratio: 9 / 16; max-width: var(--figure-sm); overflow: hidden; margin: 2rem 0;">
+<div class="post-video-embed" style="position: relative; aspect-ratio: 9 / 16; width: min(var(--figure-sm), 100%); overflow: hidden; margin: 2rem 0;">
   <iframe style="position: absolute; inset: 0; width: 100%; height: 100%;" loading="lazy" src="https://www.youtube-nocookie.com/embed/Bcb8IZVQI6I" title="Meshuggah at the Yuengling Center, filmed from the crowd" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
