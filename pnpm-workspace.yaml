@@ -14,9 +14,28 @@ allowBuilds:
 # 6.0.10 exactly, which carries GHSA-rj75-hqrm-r3gf (quadratic selector
 # parsing). The fix is 7.1.6. The site's built CSS is byte-identical under
 # both (checked October 20, 2026). Drop this when the plugin moves to 7.
+#
+# Added December 8, 2026 with the Astro 7.4.14 / @astrojs/vercel 12 update.
+# Each is scoped to the vulnerable versions only, so it stops applying once
+# the parent resolves a patched release on its own:
+# - cross-spawn <7.1.1 (GHSA command and argument injection on Windows), via
+#   astro>unstorage>@vercel/functions>@vercel/oidc>@vercel/cli-exec>execa 5,
+#   and eslint. Same major.
+# - zod <4.6.6 (memory exhaustion), via @vercel/oidc>@vercel/cli-config. Same
+#   major.
+# - fast-uri <3.1.9 (several URI parsing advisories), via @astrojs/check's YAML
+#   language server. Dev only, same major.
+# - tar 7 under @mapbox/node-pre-gyp (about twenty node-tar advisories, fixed
+#   only in 8). @vercel/nft loads node-pre-gyp to find native bindings; it never
+#   extracts an archive, and tar 8 still ships a CommonJS build, so the
+#   function bundle traces the same. Drop when node-pre-gyp moves to tar 8.
 overrides:
   '@vercel/routing-utils>path-to-regexp': ^6.3.0
   '@tailwindcss/typography>postcss-selector-parser': ^7.1.6
+  'cross-spawn@<7.1.1': ^7.1.1
+  'zod@>=4.0.0 <4.6.6': ^4.6.6
+  'fast-uri@>=3.0.0 <3.1.9': ^3.1.9
+  '@mapbox/node-pre-gyp>tar': ^8.0.2
 
 peerDependencyRules:
   allowAny:

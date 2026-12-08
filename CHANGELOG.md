@@ -9,6 +9,23 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.17.5] — 2026-12-08
+
+Framework and dependency update. `pnpm audit` goes from 41 advisories (1 critical, 25 high) to none.
+
+### Changed
+
+- Astro 7.4.4 → 7.4.14, which fixes an XSS advisory in dynamic tag names and an image-endpoint file-read advisory. `@astrojs/mdx` 8.1.6, `@astrojs/markdown-remark` 7.3.10, `@astrojs/rss` 4.0.20, `@astrojs/sitemap` 3.7.7.
+- `@astrojs/vercel` 11 → 12. Its only breaking changes are about Node 20 and Node 26; this site builds on Node 22, so functions stay on `nodejs22.x`.
+- Tailwind 4.3.5, sharp 0.35.6, `@vercel/speed-insights` 2.1.1, js-yaml 5.5.1.
+- Dev tools: Stylelint 18, ESLint 10.16, Prettier 3.10, Vitest 5.1, Playwright 1.65.2, and patch updates to the rest. TypeScript stays on 6: `@astrojs/check` and `@typescript-eslint` don't support 7 yet.
+- Node 22.23.5 in `.nvmrc` (latest 22.x).
+- `vite.css.devSourcemap` becomes `vite.dev.sourcemap.css`, which silences a Vite 8.4 deprecation warning on every build.
+
+### Security
+
+- Scoped `pnpm` overrides for transitive advisories the parents haven't picked up yet: `cross-spawn` ≥7.1.1, `zod` ≥4.6.6, `fast-uri` ≥3.1.9, and `tar` 8 under `@mapbox/node-pre-gyp`. Each is explained in `pnpm-workspace.yaml`.
+
 ## [7.17.4] — 2026-11-15
 
 ### Added

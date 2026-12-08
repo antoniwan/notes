@@ -201,8 +201,8 @@ export default defineConfig({
         },
       },
     },
-    css: {
-      devSourcemap: true, // Enable sourcemaps in dev for better HMR
+    dev: {
+      sourcemap: { css: true }, // Sourcemaps for CSS in dev (was css.devSourcemap, deprecated in Vite 8.4)
     },
     optimizeDeps: {
       include: ['@astrojs/mdx', 'reading-time'],
