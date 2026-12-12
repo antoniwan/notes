@@ -1,6 +1,6 @@
 ---
 title: If I Separate the Art from the Artist
-description: A poem about the strangers behind the art I love, and what my feelings about their art are really about.
+description: Verses about the strangers behind the art I love, and what my feelings about their art are really about.
 pubDate: '2026-10-16T12:00:00-04:00'
 language:
   - en
@@ -23,37 +23,48 @@ showComments: true
 
 <pre class="a-poem">
 If I separate the art from
-The artist I can be free
-Of so much that hurts me
-Because the truth
-Is
-That I do not know the artist
-Does their mother know the artist? Their own father?
-Then how can I assume to know to think to feel something from the artist
-When I am feeling something
-What I am really feeling is my projection on the artist's art
-How I feel about the art
-How I feel about Da Vinci’s headband in that painting of the lady with the cute critter thing
-How I feel about Kanye’s art, music
-How I feel about corporate video games, art, video games
-I feel
-It’s not like I know the artist
-Or the company
-These are strangers, ultimately
-Strangers are dangerous
-Strangers are marvelous
-Strangers are divine
-Just as I am divine
-Just as you are divine
+the artist, I can be free
+of so much that hurts me
+
 Because the truth is
-There are many truths
+I do not know the artist
+The artist is a stranger
+Stranger danger, we tell our kids
+Does their mother know the artist?
+Their own father?
+
+If I separate the art from
+the stranger
+there is only what I feel
+about Da Vinci’s headband in that painting
+of the lady with the cute critter thing
+about Kanye’s music
+about corporate video games
+
+I feel
+and it’s not like I know the artist
+or the company
+
+Strangers are dangerous.
+Strangers are marvelous.
+Strangers are divine.
+Just as I am divine?
+Just as you are divine.
+
+If I separate the art from
+the stranger
+who wrote these holy books of danger?
+Another stranger
+
 Strangers are everything
-And nothing at the same time
-I am a stranger to most of humanity, alive or dead
-Existing or yet to be born
+and nothing at the same time
+I am a stranger to most of humanity,
+alive or dead
+or yet to be born
 I am also that stranger
+
 And how you feel about my art
-Is about you
+is about you
 And how I feel about your art
-Is about me
+is about me
 </pre>
