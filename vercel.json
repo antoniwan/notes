@@ -150,6 +150,10 @@
   "headers": [
     { "source": "/", "headers": [{ "key": "Vary", "value": "Accept" }] },
     {
+      "source": "/(.*)\\.md",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    },
+    {
       "source": "/((?!api/).*)",
       "headers": [
         { "key": "X-Content-Type-Options", "value": "nosniff" },
