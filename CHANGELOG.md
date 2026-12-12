@@ -9,6 +9,12 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.17.6] — 2026-12-12
+
+### Fixed
+
+- The Markdown copy of each post (`/p/<slug>.md`, made for AI agents) now answers with `X-Robots-Tag: noindex`. Google was crawling those copies as duplicates of the essays, and Search Console counted them under "Crawled - currently not indexed". Agents still read them; search engines keep only the page.
+
 ## [7.17.5] — 2026-12-08
 
 Framework and dependency update. `pnpm audit` goes from 41 advisories (1 critical, 25 high) to none.
