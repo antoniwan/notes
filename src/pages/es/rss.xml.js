@@ -11,5 +11,6 @@ export async function GET() {
     description: 'Ensayos, poemas y notas de Antonio Rodríguez Martínez, en español.',
     selfPath: '/es/rss.xml',
     language: 'es-pr',
+    homePath: '/es',
   });
 }

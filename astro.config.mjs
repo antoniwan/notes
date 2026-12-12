@@ -19,6 +19,7 @@ import { FIELD_GUIDE_ENTRIES_INDEXABLE, isFieldGuideEntryPath } from './src/data
 import {
   getSitemapLastmodByUrl,
   getSitemapTranslationLinksByUrl,
+  isThinSeriesUrl,
   isThinTagUrl,
 } from './src/utils/sitemapTranslations';
 
@@ -104,11 +105,12 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      // Thin tag pages (fewer than TAG_INDEX_MIN_POSTS essays) are noindex; keep them out too.
+      // Thin tag and series pages (fewer than 3 essays) are noindex; keep them out too.
       // Field Guide entries are noindex while FIELD_GUIDE_ENTRIES_INDEXABLE is off.
       filter: (page) =>
         shouldIncludeInSitemap(page) &&
         !isThinTagUrl(page) &&
+        !isThinSeriesUrl(page) &&
         (FIELD_GUIDE_ENTRIES_INDEXABLE || !isFieldGuideEntryPath(new URL(page).pathname)),
       // Slug-based EN/ES pairs (translationGroup) — not path-prefix i18n.
       // lastmod + links maps are filesystem-derived (safe to import at config load).

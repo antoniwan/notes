@@ -44,6 +44,7 @@ describe('normalizePostMeta', () => {
       category: [],
       tags: [],
       translationGroup: null,
+      series: null,
     });
   });
 

@@ -12,6 +12,24 @@ describe('generateOptimizedDescription', () => {
     const optimized = generateOptimizedDescription(long);
     expect(optimized.length).toBeLessThanOrEqual(META_DESCRIPTION_MAX_LENGTH);
     expect(optimized.endsWith('...')).toBe(false);
+    expect(optimized.endsWith('…')).toBe(true);
+  });
+
+  it('keeps whole sentences with their own punctuation', () => {
+    const text =
+      'I played it for two hundred hours and kept a notebook the whole time. The world is enormous and strange! Was it worth it? A third of the way in, the story finally starts to breathe.';
+    const optimized = generateOptimizedDescription(text);
+    expect(optimized).toBe(
+      'I played it for two hundred hours and kept a notebook the whole time. The world is enormous and strange! Was it worth it?',
+    );
+  });
+
+  it('never leaves double spaces or a dangling comma', () => {
+    const text = `Notes on beef heart,  nutrition, and ${'cooking slowly, '.repeat(12)}`;
+    const optimized = generateOptimizedDescription(text);
+    expect(optimized).not.toMatch(/\s{2}/);
+    expect(optimized).not.toMatch(/,…$/);
+    expect(optimized.length).toBeLessThanOrEqual(META_DESCRIPTION_MAX_LENGTH);
   });
 });
 

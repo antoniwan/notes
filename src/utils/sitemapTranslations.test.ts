@@ -1,5 +1,8 @@
 import { describe, expect, it } from 'vitest';
+import { normalizePostMeta } from './publishEligibility.mjs';
 import {
+  SERIES_INDEX_MIN_POSTS,
+  buildSitemapIndex,
   getSitemapLastmodByUrl,
   getSitemapTranslationLinksByUrl,
   sitemapPageUrl,
@@ -58,7 +61,11 @@ describe('Field Guide in the sitemap', () => {
     const links = getSitemapTranslationLinksByUrl().get(
       `${site}/field-guide/concepts/locus-of-control`,
     );
-    expect(links?.map((l) => l.lang).sort()).toEqual(['en', 'es']);
+    expect(links?.map((l) => l.lang).sort()).toEqual(['en', 'es', 'x-default']);
+    // x-default matches the page head: the English twin.
+    expect(links?.find((l) => l.lang === 'x-default')?.url).toBe(
+      `${site}/field-guide/concepts/locus-of-control`,
+    );
     expect(
       getSitemapLastmodByUrl().get(`${site}/field-guide/concepts/locus-of-control`),
     ).toBeInstanceOf(Date);
@@ -74,5 +81,25 @@ describe('Field Guide in the sitemap', () => {
     expect(map.get(`${site}/field-guide`)?.some((l) => l.url === `${site}/es/guia-de-campo`)).toBe(
       true,
     );
+  });
+});
+
+describe('series pages in the sitemap', () => {
+  it('counts listed parts per series and dates the series page', () => {
+    const meta = (series: string | null, pubDate: string) =>
+      normalizePostMeta({ pubDate, category: ['metaspace'], tags: ['notes'], series });
+    const index = buildSitemapIndex(
+      [
+        { postId: 'part-one', meta: meta('demo', '2026-01-01') },
+        { postId: 'part-two', meta: meta('demo', '2026-02-01') },
+        { postId: 'loose', meta: meta(null, '2026-03-01') },
+      ],
+      { now: new Date('2026-12-01') },
+    );
+    expect(index.seriesPostCount.get('demo')).toBe(2);
+    expect(
+      index.lastmodByUrl.get('https://notes.antoniwan.online/series/demo')?.toISOString(),
+    ).toBe('2026-02-01T00:00:00.000Z');
+    expect(SERIES_INDEX_MIN_POSTS).toBe(3);
   });
 });

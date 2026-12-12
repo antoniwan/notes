@@ -72,6 +72,8 @@ type SitemapMeta = {
   lastmodByUrl: Map<string, Date>;
   /** Essays per canonical tag, on the same rules as the tag pages' lastmod. */
   tagPostCount: Map<string, number>;
+  /** Listed English parts per series, the same set `series/[series].astro` shows. */
+  seriesPostCount: Map<string, number>;
 };
 
 /**
@@ -79,6 +81,9 @@ type SitemapMeta = {
  * the sitemap and marked noindex: one-post tag pages read as thin to search engines.
  */
 export const TAG_INDEX_MIN_POSTS = 3;
+
+/** Series pages follow the tag rule: fewer parts than this and the page is noindex. */
+export const SERIES_INDEX_MIN_POSTS = TAG_INDEX_MIN_POSTS;
 
 let sitemapMeta: SitemapMeta | null = null;
 
@@ -146,6 +151,7 @@ export function buildSitemapIndex(
   const byGroup = new Map<string, Array<{ lang: string; url: string }>>();
   const lastmodByUrl = new Map<string, Date>();
   const tagPostCount = new Map<string, number>();
+  const seriesPostCount = new Map<string, number>();
 
   for (const { postId, meta } of entries) {
     if (isRecipeId(postId) || !isPublicMeta(meta, { now })) continue;
@@ -178,6 +184,10 @@ export function buildSitemapIndex(
         bumpLastmod(lastmodByUrl, sitemapPageUrl(`/tag/${tag}`), lastmod);
         tagPostCount.set(tag, (tagPostCount.get(tag) ?? 0) + 1);
       }
+      if (meta.series) {
+        bumpLastmod(lastmodByUrl, sitemapPageUrl(`/series/${meta.series}`), lastmod);
+        seriesPostCount.set(meta.series, (seriesPostCount.get(meta.series) ?? 0) + 1);
+      }
     } else if (isSpanishOnlyMeta(meta) && isTopicListingEligibleMeta(meta, { now })) {
       // Spanish-only writing is listed on Browse and its tag pages, nowhere else.
       bumpLastmod(lastmodByUrl, sitemapPageUrl('/browse'), lastmod);
@@ -186,6 +196,11 @@ export function buildSitemapIndex(
         bumpLastmod(lastmodByUrl, sitemapPageUrl(`/tag/${tag}`), lastmod);
         tagPostCount.set(tag, (tagPostCount.get(tag) ?? 0) + 1);
       }
+    }
+
+    // The Spanish front page lists Spanish writing.
+    if (isSpanishPrimaryMeta(meta)) {
+      bumpLastmod(lastmodByUrl, sitemapPageUrl('/es'), lastmod);
     }
 
     if (!meta.translationGroup) continue;
@@ -207,7 +222,7 @@ export function buildSitemapIndex(
     }
   }
 
-  return { linksByCanonicalUrl, lastmodByUrl, tagPostCount };
+  return { linksByCanonicalUrl, lastmodByUrl, tagPostCount, seriesPostCount };
 }
 
 /** Reads the content directory and builds the index from it, once. */
@@ -223,7 +238,24 @@ function loadSitemapMeta(): SitemapMeta {
 
   sitemapMeta = buildSitemapIndex(entries);
   addFieldGuide(sitemapMeta);
+  addXDefault(sitemapMeta.linksByCanonicalUrl);
   return sitemapMeta;
+}
+
+/**
+ * Every page head pairs its hreflang set with `x-default` pointing at the English
+ * page; give the sitemap the same set so the two signals agree.
+ */
+export function addXDefault(linksByUrl: Map<string, SitemapLangLink[]>) {
+  const seen = new Set<SitemapLangLink[]>();
+  for (const links of linksByUrl.values()) {
+    if (seen.has(links)) continue;
+    seen.add(links);
+    const english = links.find((link) => link.lang === HREFLANG_BY_LANG.en);
+    if (english && !links.some((link) => link.lang === 'x-default')) {
+      links.push({ url: english.url, lang: 'x-default' });
+    }
+  }
 }
 
 /**
@@ -304,8 +336,19 @@ export function getBuiltTagSlugs(): Set<string> {
   return slugs;
 }
 
+/** True when a series page should be hidden from search engines (see SERIES_INDEX_MIN_POSTS). */
+export function isThinSeries(seriesId: string): boolean {
+  return (loadSitemapMeta().seriesPostCount.get(seriesId) ?? 0) < SERIES_INDEX_MIN_POSTS;
+}
+
 /** isThinTag for a sitemap URL; false for anything that is not a tag page. */
 export function isThinTagUrl(pageUrl: string): boolean {
   const match = new URL(pageUrl).pathname.match(/^\/tag\/([^/]+)\/?$/);
   return match ? isThinTag(decodeURIComponent(match[1])) : false;
+}
+
+/** isThinSeries for a sitemap URL; false for anything that is not a series page. */
+export function isThinSeriesUrl(pageUrl: string): boolean {
+  const match = new URL(pageUrl).pathname.match(/^\/series\/([^/]+)\/?$/);
+  return match ? isThinSeries(decodeURIComponent(match[1])) : false;
 }

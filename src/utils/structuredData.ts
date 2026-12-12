@@ -79,7 +79,8 @@ export function generateStructuredData(options: StructuredDataOptions) {
     name: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: SITE_URL,
-    inLanguage: 'en-US',
+    // The site publishes in English and Puerto Rican Spanish.
+    inLanguage: ['en-US', 'es-PR'],
     publisher: authorRef,
   });
 
@@ -152,7 +153,9 @@ export function generateStructuredData(options: StructuredDataOptions) {
             author: authorRef,
             image: generateImageUrl(post.data.heroImage),
             keywords: post.data.tags?.join(', '),
-            articleSection: post.data.category?.map((id) => categoryName(id, 'en-US')).join(', '),
+            articleSection: post.data.category?.[0]
+              ? categoryName(post.data.category[0], 'en-US')
+              : undefined,
             timeRequired: (() => {
               if (post.data.minutesRead && typeof post.data.minutesRead === 'string') {
                 // Extract minutes from "X min read" format
@@ -177,7 +180,7 @@ export function generateStructuredData(options: StructuredDataOptions) {
             '@type': 'ListItem',
             position: 2,
             name: 'Browse',
-            item: generateCanonicalUrl(type === 'category' ? '/browse' : '/browse#topics'),
+            item: generateCanonicalUrl('/browse'),
           },
           {
             '@type': 'ListItem',

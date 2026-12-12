@@ -9,6 +9,27 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.18.0] — 2026-12-12
+
+Second search review (four parallel audits of the built site, the live site, structured data, and the Spanish side). Code only; no post text changed.
+
+### Fixed
+
+- Meta descriptions that were too long got cut mid-sentence ("…a third of the way in, the"), lost their punctuation, and sometimes kept double spaces; 27 posts were affected. They now keep whole sentences, or cut at a word with "…", and never pass 160 characters.
+- Links to Notes pages written with a trailing slash (`/p/good-sheep/`) now point at the canonical slashless URL, in pages and in the feeds, instead of a redirect.
+- The 404 page no longer declares a canonical URL.
+- The Spanish feed's channel link points at `/es`, not the English home page.
+- Tag pages' breadcrumb JSON-LD points at `/browse` instead of a `#topics` fragment.
+
+### Changed
+
+- Every page with a generated social card says its size (`og:image:width` 1200, `og:image:height` 630, `og:image:type`), so link previews can render before downloading it. Twitter tags use `name=`.
+- The site-wide `WebSite` JSON-LD says it publishes in `en-US` and `es-PR` (it said `en-US` on Spanish pages too).
+- Collection pages give each listed post one `articleSection` (its main category), the same as the post page.
+- Series pages follow the tag rule: fewer than three parts and the page stays up for readers but is `noindex` and out of the sitemap (all three current series have two parts). Series pages and `/es` now carry a sitemap `lastmod`.
+- Sitemap `xhtml:link` alternates include `x-default` (the English page), matching each page head.
+- `/series` redirects to `/browse` instead of 404ing. `robots.txt` disallows `/api/`.
+
 ## [7.17.7] — 2026-12-12
 
 ### Changed
