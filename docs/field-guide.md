@@ -12,6 +12,10 @@ Notes (`src/content/p`) are Antonio's: dated, finished, and arguing something. T
 
 Shelf names, URL segments, and blurbs live in `src/data/fieldGuide.ts`.
 
+## Search engines
+
+Since December 12, 2026, single entries are `noindex, follow` and stay out of the sitemap. About 590 short entries outnumbered the essays five to one, and Google stopped indexing most of the site. The cover and the three shelves, in both languages, stay indexable and link to every entry, so nothing changes for a reader. One switch controls both the robots tag and the sitemap: `FIELD_GUIDE_ENTRIES_INDEXABLE` in `src/data/fieldGuide.ts`. Flip it to `true` to bring entries back.
+
 ## Adding an entry
 
 Every entry is hand-crafted, usually from a note in Panda. Nothing syncs from the vault.

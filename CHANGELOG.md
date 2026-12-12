@@ -9,6 +9,12 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.17.7] — 2026-12-12
+
+### Changed
+
+- Field Guide entries are `noindex, follow` and leave the sitemap, which goes from about 775 addresses to about 190, led by the essays. Google had stopped indexing most of the site after 586 short entries arrived at once. The cover and the three shelves stay indexable in both languages and still link to every entry. One switch, `FIELD_GUIDE_ENTRIES_INDEXABLE` in `src/data/fieldGuide.ts`, brings them back.
+
 ## [7.17.6] — 2026-12-12
 
 ### Fixed

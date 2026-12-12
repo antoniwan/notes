@@ -5,6 +5,7 @@ import Container from '../Container.astro';
 import FormattedDate from '../FormattedDate.astro';
 import {
   FIELD_GUIDE_COPY,
+  FIELD_GUIDE_ENTRIES_INDEXABLE,
   FIELD_GUIDE_ROOT,
   FIELD_GUIDE_SHELVES,
   fieldGuideShelfPath,
@@ -96,6 +97,7 @@ const schemas = [
   locale={lang === 'es' ? 'es_PR' : undefined}
   inLanguage={lang === 'es' ? 'es-PR' : 'en-US'}
   hreflangAlternates={hreflangAlternates}
+  robots={FIELD_GUIDE_ENTRIES_INDEXABLE ? undefined : 'noindex, follow'}
 >
   <Container class="guide-entry-shell field-guide">
     <div class="guide-entry">
