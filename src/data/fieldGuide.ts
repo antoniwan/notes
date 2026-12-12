@@ -136,6 +136,25 @@ export function fieldGuideShelfPath(kind: FieldGuideKind, lang: FieldGuideLang) 
   return `${FIELD_GUIDE_ROOT[lang]}/${FIELD_GUIDE_SHELVES[kind][lang].segment}`;
 }
 
+/**
+ * Whether search engines may index single entries. Off since December 12, 2026: about 590
+ * short entries outnumbered the essays five to one in the sitemap, and Google stopped
+ * indexing most of the site. The cover and the three shelves stay indexable and still link
+ * to every entry, so readers lose nothing. Set to true to bring entries back to the sitemap.
+ */
+export const FIELD_GUIDE_ENTRIES_INDEXABLE = false;
+
+/** True for an entry's own page, in either language. Covers and shelves are not entries. */
+export function isFieldGuideEntryPath(pathname: string): boolean {
+  const clean = pathname.replace(/\/+$/, '');
+  return (Object.keys(FIELD_GUIDE_ROOT) as FieldGuideLang[]).some((lang) =>
+    fieldGuideKinds.some((kind) => {
+      const shelf = `${fieldGuideShelfPath(kind, lang)}/`;
+      return clean.startsWith(shelf) && !clean.slice(shelf.length).includes('/');
+    }),
+  );
+}
+
 // Articles don't count when sorting, so "La empatía" files under E and "The anchor" under A.
 const LEADING_ARTICLE = /^(the|a|an|el|la|los|las|un|una)\s+/i;
 

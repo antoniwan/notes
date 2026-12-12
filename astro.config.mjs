@@ -15,6 +15,7 @@ import { rehypeExternalLinks } from './src/utils/rehypeExternalLinks.mjs';
 import { rehypePoemLines } from './src/utils/rehypePoemLines.mjs';
 import { buildSeoRedirects, shouldIncludeInSitemap } from './src/utils/seoRouting';
 import { indexNowIntegration } from './src/utils/indexNow';
+import { FIELD_GUIDE_ENTRIES_INDEXABLE, isFieldGuideEntryPath } from './src/data/fieldGuide';
 import {
   getSitemapLastmodByUrl,
   getSitemapTranslationLinksByUrl,
@@ -105,8 +106,12 @@ export default defineConfig({
     mdx(),
     sitemap({
       // Thin tag and series pages (fewer than 3 essays) are noindex; keep them out too.
+      // Field Guide entries are noindex while FIELD_GUIDE_ENTRIES_INDEXABLE is off.
       filter: (page) =>
-        shouldIncludeInSitemap(page) && !isThinTagUrl(page) && !isThinSeriesUrl(page),
+        shouldIncludeInSitemap(page) &&
+        !isThinTagUrl(page) &&
+        !isThinSeriesUrl(page) &&
+        (FIELD_GUIDE_ENTRIES_INDEXABLE || !isFieldGuideEntryPath(new URL(page).pathname)),
       // Slug-based EN/ES pairs (translationGroup) — not path-prefix i18n.
       // lastmod + links maps are filesystem-derived (safe to import at config load).
       serialize(item) {
