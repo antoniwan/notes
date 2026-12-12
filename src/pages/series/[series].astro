@@ -5,6 +5,8 @@ import { getCollection } from 'astro:content';
 import { series, type Series } from '../../data/series';
 import { isCollectionListed } from '../../utils/publishFilters';
 import { seriesPosts } from '../../utils/series';
+import { generateOptimizedDescription } from '../../utils/seo';
+import { SERIES_INDEX_MIN_POSTS } from '../../utils/sitemapTranslations';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => isCollectionListed(data));
@@ -20,13 +22,16 @@ interface Props {
 }
 
 const { entry, parts } = Astro.props;
+// Same rule as tag pages: a two-part series stays up for readers but out of search.
+const robots = parts.length < SERIES_INDEX_MIN_POSTS ? 'noindex, follow' : undefined;
 ---
 
 <PageLayout
   title={entry.title}
   description={entry.description}
-  metaDescription={`A series on Notes: ${entry.description}`.slice(0, 160)}
+  metaDescription={generateOptimizedDescription(entry.description)}
   path={`/series/${entry.id}`}
+  robots={robots}
   structuredDataType="website"
   mode="chrome"
 >

@@ -27,6 +27,7 @@
  * @property {string[]} category
  * @property {string[]} tags
  * @property {string | null} translationGroup
+ * @property {string | null} series
  *
  * @typedef {object} EligibilityOptions
  * @property {Date} [now] Override "now" for tests and deterministic builds.
@@ -72,6 +73,7 @@ export function normalizePostMeta(raw) {
       typeof source.translationGroup === 'string' && source.translationGroup
         ? source.translationGroup
         : null,
+    series: typeof source.series === 'string' && source.series ? source.series : null,
   };
 }
 

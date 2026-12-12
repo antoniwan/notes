@@ -85,6 +85,14 @@ export function generateImageUrl(heroImage?: string): string {
   return new URL(socialPath, SITE_URL).href;
 }
 
+/** Generated social cards (scripts/generate-social-images.js) are always this size. */
+export const SOCIAL_CARD_SIZE = { width: 1200, height: 630 } as const;
+
+/** True when the URL is one of the generated 1200×630 social JPEGs. */
+export function isSocialCardUrl(url: string): boolean {
+  return new URL(url).pathname.startsWith('/social/images/');
+}
+
 // Detect Open Graph type
 export function detectOGType(pubDate?: Date, type?: string): 'article' | 'website' {
   return pubDate || type === 'article' ? 'article' : 'website';
@@ -162,42 +170,32 @@ export function generateImageAlt(title: string): string {
 
 export const META_DESCRIPTION_MAX_LENGTH = 160;
 
-// Generate enhanced meta description with better length optimization
+// Shorten a meta description to fit search snippets. Prefer whole sentences
+// (keeping their own punctuation); otherwise cut at a word boundary and end
+// with an ellipsis. The result never exceeds maxLength.
 export function generateOptimizedDescription(
   description: string,
   maxLength: number = META_DESCRIPTION_MAX_LENGTH,
 ): string {
-  if (description.length <= maxLength) return description;
+  const text = description.replace(/\s+/g, ' ').trim();
+  if (text.length <= maxLength) return text;
 
-  // Try to break at sentence boundaries
-  const sentences = description.split(/[.!?]+/);
-  let optimized = '';
-
+  const sentences = text.match(/[^.!?]+[.!?]+["'’”)]*(\s+|$)/g) ?? [];
+  let bySentence = '';
   for (const sentence of sentences) {
-    const testLength = optimized.length + sentence.length + 1;
-    if (testLength <= maxLength) {
-      optimized += (optimized ? '. ' : '') + sentence;
-    } else {
-      break;
-    }
+    const next = bySentence + sentence;
+    if (next.trimEnd().length > maxLength) break;
+    bySentence = next;
   }
+  bySentence = bySentence.trim();
+  if (bySentence.length >= maxLength * 0.6) return bySentence;
 
-  // If we still don't have a good length, truncate at word boundary
-  if (optimized.length < maxLength * 0.7) {
-    const words = description.split(' ');
-    optimized = '';
-
-    for (const word of words) {
-      const testLength = optimized.length + word.length + 1;
-      if (testLength <= maxLength) {
-        optimized += (optimized ? ' ' : '') + word;
-      } else {
-        break;
-      }
-    }
-  }
-
-  return optimized || description.substring(0, maxLength - 3) + '...';
+  const budget = maxLength - 1; // room for the ellipsis
+  let cut = text.slice(0, budget + 1);
+  const lastSpace = cut.lastIndexOf(' ');
+  cut = lastSpace > 0 ? cut.slice(0, lastSpace) : text.slice(0, budget);
+  cut = cut.replace(/[\s,;:–—-]+$/u, '');
+  return `${cut}…`;
 }
 
 // Constants for consistent usage

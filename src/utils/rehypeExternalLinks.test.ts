@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   EXTERNAL_LINK_CLASS,
+  canonicalNotesHref,
   isExternalHref,
   rehypeExternalLinks,
 } from './rehypeExternalLinks.mjs';
@@ -59,5 +60,23 @@ describe('rehypeExternalLinks', () => {
     rehypeExternalLinks()(tree);
 
     expect(imageLink.properties?.className).toBeUndefined();
+  });
+});
+
+describe('canonicalNotesHref', () => {
+  it('drops the trailing slash from Notes links', () => {
+    expect(canonicalNotesHref('https://notes.antoniwan.online/p/good-sheep/')).toBe(
+      'https://notes.antoniwan.online/p/good-sheep',
+    );
+    expect(canonicalNotesHref('/p/good-sheep/#part-2')).toBe('/p/good-sheep#part-2');
+  });
+
+  it('leaves canonical, root, and outside links alone', () => {
+    expect(canonicalNotesHref('https://notes.antoniwan.online/p/good-sheep')).toBeNull();
+    expect(canonicalNotesHref('https://notes.antoniwan.online/')).toBeNull();
+    expect(canonicalNotesHref('/')).toBeNull();
+    expect(canonicalNotesHref('https://example.com/a/')).toBeNull();
+    expect(canonicalNotesHref('#notes')).toBeNull();
+    expect(canonicalNotesHref('relative/')).toBeNull();
   });
 });

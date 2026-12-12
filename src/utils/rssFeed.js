@@ -1,12 +1,17 @@
 import rss from '@astrojs/rss';
-import { SITE_TITLE, SITE_URL, AUTHOR } from '../consts';
+import { SITE_URL, AUTHOR } from '../consts';
 import { buildFeedItemHtml, enclosureMimeType, feedImagePath, feedImageUrl } from './feedContent';
 
 /**
  * The channel and items shared by the English feed and the Spanish one
  * (`/es/rss.xml`), so the two never drift apart.
  */
-export async function buildRssFeed(publishedPosts, { title, description, selfPath, language }) {
+export async function buildRssFeed(
+  publishedPosts,
+  { title, description, selfPath, language, homePath = '/' },
+) {
+  // The channel <link> is the feed's own front page: `/` for English, `/es` for Spanish.
+  const homeUrl = homePath === '/' ? SITE_URL : `${SITE_URL}${homePath}`;
   const sortedPosts = publishedPosts.sort(
     (a, b) => new Date(b.data.pubDate).valueOf() - new Date(a.data.pubDate).valueOf(),
   );
@@ -44,7 +49,8 @@ export async function buildRssFeed(publishedPosts, { title, description, selfPat
   return rss({
     title,
     description,
-    site: SITE_URL,
+    site: homeUrl,
+    trailingSlash: false,
     // @astrojs/rss only knows title, description, site and items at the channel
     // level; everything else has to go through customData or it is dropped.
     xmlns: { atom: 'http://www.w3.org/2005/Atom' },
@@ -55,7 +61,7 @@ export async function buildRssFeed(publishedPosts, { title, description, selfPat
       '<ttl>60</ttl>',
       `<managingEditor>${AUTHOR.email} (${AUTHOR.name})</managingEditor>`,
       `<webMaster>${AUTHOR.email} (${AUTHOR.name})</webMaster>`,
-      `<image><url>${feedImageUrl()}</url><title>${SITE_TITLE}</title><link>${SITE_URL}</link></image>`,
+      `<image><url>${feedImageUrl()}</url><title>${title}</title><link>${homeUrl}</link></image>`,
     ].join(''),
     items,
   });

@@ -11,7 +11,7 @@ import {
   resolveHeroImage,
 } from '../utils/heroImages';
 import { SITE_TITLE, SITE_DESCRIPTION, AUTHOR, SEO_CONFIG } from '../consts';
-import { generateMetaTags, DEFAULT_LOCALE } from '../utils/seo';
+import { generateMetaTags, DEFAULT_LOCALE, SOCIAL_CARD_SIZE, isSocialCardUrl } from '../utils/seo';
 import { ogLocaleAlternatesFromHreflang } from '../utils/ogLocale';
 import { assetConfig } from '../config/assets';
 
@@ -186,7 +186,9 @@ const updatedDateISO = updatedDate?.toISOString();
 <meta name="generator" content={Astro.generator} />
 
 <!-- Canonical URL -->
-<link rel="canonical" href={metaTags.canonical} />
+{new URL(metaTags.canonical).pathname !== '/404' && (
+  <link rel="canonical" href={metaTags.canonical} />
+)}
 
 {hreflangAlternates.map((alternate) => (
   <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
@@ -246,6 +248,13 @@ const updatedDateISO = updatedDate?.toISOString();
 <meta property="og:title" content={metaTags.ogTitle} />
 <meta property="og:description" content={metaTags.description} />
 <meta property="og:image" content={metaTags.ogImage} />
+{isSocialCardUrl(metaTags.ogImage) && (
+  <>
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content={String(SOCIAL_CARD_SIZE.width)} />
+    <meta property="og:image:height" content={String(SOCIAL_CARD_SIZE.height)} />
+  </>
+)}
 <meta property="og:image:alt" content={metaTags.ogImageAlt} />
 <meta property="og:locale" content={metaTags.locale} />
 {ogLocaleAlternates.map((ogLocale) => (
@@ -254,12 +263,12 @@ const updatedDateISO = updatedDate?.toISOString();
 <meta property="og:site_name" content={SITE_TITLE} />
 
 <!-- Twitter -->
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content={metaTags.canonical} />
-<meta property="twitter:title" content={metaTags.ogTitle} />
-<meta property="twitter:description" content={metaTags.description} />
-<meta property="twitter:image" content={metaTags.ogImage} />
-<meta property="twitter:image:alt" content={metaTags.ogImageAlt} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:url" content={metaTags.canonical} />
+<meta name="twitter:title" content={metaTags.ogTitle} />
+<meta name="twitter:description" content={metaTags.description} />
+<meta name="twitter:image" content={metaTags.ogImage} />
+<meta name="twitter:image:alt" content={metaTags.ogImageAlt} />
 <meta name="twitter:creator" content={SEO_CONFIG.twitterHandle} />
 <meta name="twitter:site" content={SEO_CONFIG.twitterHandle} />
 

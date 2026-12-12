@@ -18,6 +18,7 @@ import { indexNowIntegration } from './src/utils/indexNow';
 import {
   getSitemapLastmodByUrl,
   getSitemapTranslationLinksByUrl,
+  isThinSeriesUrl,
   isThinTagUrl,
 } from './src/utils/sitemapTranslations';
 
@@ -103,8 +104,9 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      // Thin tag pages (fewer than TAG_INDEX_MIN_POSTS essays) are noindex; keep them out too.
-      filter: (page) => shouldIncludeInSitemap(page) && !isThinTagUrl(page),
+      // Thin tag and series pages (fewer than 3 essays) are noindex; keep them out too.
+      filter: (page) =>
+        shouldIncludeInSitemap(page) && !isThinTagUrl(page) && !isThinSeriesUrl(page),
       // Slug-based EN/ES pairs (translationGroup) — not path-prefix i18n.
       // lastmod + links maps are filesystem-derived (safe to import at config load).
       serialize(item) {

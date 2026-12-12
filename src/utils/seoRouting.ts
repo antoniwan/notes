@@ -45,6 +45,8 @@ export const PAGE_REDIRECTS: Record<string, string> = {
   '/everything': '/archive',
   '/tag': '/browse',
   '/category': '/browse',
+  // December 12, 2026: series live under /series/<id>; the bare folder had no page.
+  '/series': '/browse',
   '/guided-path': '/browse',
   // Tag Management was an author overview of tag usage, not for readers.
   '/tag-management': '/browse',

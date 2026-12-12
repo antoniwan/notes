@@ -4,6 +4,8 @@ Allow: /
 # Non-content dirs (utility pages use meta noindex so Google can see the directive)
 Disallow: /temp/
 Disallow: /dev/
+# JSON endpoints (quotes, comments proxy) are not pages
+Disallow: /api/
 
 # Allow feeds explicitly
 Allow: /rss.xml
