@@ -9,6 +9,26 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.19.0] — 2026-12-23
+
+Interface smoothing pass (four parallel audits: site chrome, post reading, home and listings, Field Guide). Bug and rule fixes only; the bigger visual proposals wait for mocks. No post text changed.
+
+### Fixed
+
+- Review score cards were about 100px too tall: an unlayered prose rule beat their type sizes and paragraph margins leaked in. `.post-prose` paragraphs now skip `.not-prose` blocks, and the verdict uses the aside token for its width.
+- Focus is drawn once: a keyboard-only outline. Mouse clicks no longer leave a purple box on links, and cards, search results and the logo no longer show two rings.
+- Tag chips and counts on tag pages now pass 4.5:1 in light mode (island and becoming inks darkened, count opacity removed).
+- Card images on Home and tag pages were 400px files stretched into cards up to 750px wide; the card `sizes` hint now asks for the right file.
+- Search: the field is 16px so iPhones stop zooming on focus, and result badges use neutral tokens instead of Tailwind orange, blue and grey.
+- Field Guide: an entry no longer lists itself under "Also on …"; the horizontal rule above the topic list on smaller screens is gone; the search box loses its blue plugin ring and its placeholder passes contrast in dark mode; the eyebrow diamond is gold, not marigold.
+- Lantern no longer dims the whole poem when the pointer rests between stanzas.
+
+### Changed
+
+- Links inside posts get a faint 1px purple underline, so they no longer rely on color alone.
+- Post descriptions under the title are Fraunces italic, as the design system says.
+- Code blocks use `github-dark-default`, whose comments pass contrast.
+
 ## [7.18.0] — 2026-12-12
 
 Second search review (four parallel audits of the built site, the live site, structured data, and the Spanish side). Code only; no post text changed.

@@ -132,7 +132,7 @@ export default defineConfig({
   markdown: {
     syntaxHighlight: 'shiki',
     shikiConfig: {
-      theme: 'github-dark',
+      theme: 'github-dark-default',
       wrap: true,
     },
     // `processor: unified({...})` is the current API. The flat

@@ -103,6 +103,17 @@ const { label, placeholder, empty, target, reveal = false } = Astro.props;
     font-size: 1rem;
   }
 
+  .guide-search__input::placeholder {
+    color: rgb(var(--color-text-muted));
+    opacity: 1;
+  }
+
+  /* The forms plugin adds a blue ring; the gold outline is the only focus mark. */
+  .guide-search__input:focus {
+    border-color: rgb(var(--color-accent));
+    box-shadow: none;
+  }
+
   .guide-search__input:focus-visible {
     outline: 2px solid rgb(var(--color-accent));
     outline-offset: 2px;

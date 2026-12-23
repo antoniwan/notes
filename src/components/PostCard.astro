@@ -421,9 +421,15 @@ const hasSpanishTwin =
     transform: scale(1.03);
   }
 
-  article.postcard:focus-within {
+  /* One ring, keyboard only, following the image's corners. */
+  article.postcard:has(.postcard-link:focus-visible) {
     outline: 2px solid rgb(var(--color-accent));
     outline-offset: 4px;
+    border-radius: var(--radius-lg);
+  }
+
+  article.postcard .postcard-link:focus-visible {
+    outline: none;
   }
 
   :global(.postcards-grid) {

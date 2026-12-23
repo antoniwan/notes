@@ -67,8 +67,9 @@ export const HERO_QUALITY = 45;
  * derived from the measured layout rather than guessed.
  */
 export const HERO_SIZES = {
-  /** PostCard thumbnails: full width on phones, then a fixed card column. */
-  card: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 420px',
+  /** PostCard thumbnails: full width on phones, then up to the widest card slot (Home's lead
+   * cards, ~750px), so the browser never upscales a 400w file into a big card. */
+  card: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 760px',
   /** Article hero: full width up to the prose column's maximum. */
   article: '(max-width: 1024px) 100vw, 1024px',
 } as const;
