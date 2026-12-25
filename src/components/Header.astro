@@ -58,10 +58,24 @@ const t = siteStrings(lang);
       </div>
     </div>
   </Container>
-  <div id="mobile-search-container" class="site-header__search-panel" hidden>
-    <Container>
+  <div
+    id="mobile-search-container"
+    class="site-header__search-panel"
+    role="dialog"
+    aria-modal="true"
+    aria-label={t.searchNotes}
+    hidden
+  >
+    <div class="site-header__search-sheet-bar">
       <SearchBar placeholder={t.searchPlaceholderLong} lang={lang} />
-    </Container>
+      <button type="button" class="site-header__search-cancel" data-search-cancel>
+        {t.cancelSearch}
+      </button>
+    </div>
+    <a class="site-header__search-all" href="/browse" data-search-all>
+      {t.seeAllResults}
+      <span aria-hidden="true">↵</span>
+    </a>
   </div>
 </header>
 
@@ -70,9 +84,13 @@ const t = siteStrings(lang);
   const searchPanel = document.getElementById('mobile-search-container');
   const desktopQuery = window.matchMedia('(min-width: 1280px)');
 
+  const searchAll = searchPanel?.querySelector<HTMLAnchorElement>('[data-search-all]');
+  const searchInput = searchPanel?.querySelector<HTMLInputElement>('input');
+
   function closeSearch(restoreFocus = false) {
     if (!searchPanel || !searchToggle) return;
     searchPanel.hidden = true;
+    document.documentElement.classList.remove('search-sheet-open');
     searchToggle.setAttribute('aria-expanded', 'false');
     if (restoreFocus) searchToggle.focus();
   }
@@ -80,9 +98,21 @@ const t = siteStrings(lang);
   function openSearch() {
     if (!searchPanel || !searchToggle || desktopQuery.matches) return;
     searchPanel.hidden = false;
+    document.documentElement.classList.add('search-sheet-open');
     searchToggle.setAttribute('aria-expanded', 'true');
     searchPanel.querySelector('input')?.focus();
   }
+
+  searchPanel
+    ?.querySelector('[data-search-cancel]')
+    ?.addEventListener('click', () => closeSearch(true));
+
+  // The footer row always leads to Browse with whatever is typed.
+  searchInput?.addEventListener('input', () => {
+    if (!searchAll) return;
+    const query = searchInput.value.trim();
+    searchAll.href = query ? `/browse?q=${encodeURIComponent(query)}` : '/browse';
+  });
 
   searchToggle?.addEventListener('click', () => {
     if (searchPanel?.hidden) openSearch();
@@ -188,13 +218,94 @@ const t = siteStrings(lang);
     outline-offset: 3px;
   }
 
+  /* Phones and tablets: search is a full sheet, not a panel floating over the article. */
   .site-header__search-panel {
-    position: absolute;
-    top: 100%;
-    inset-inline: 0;
-    padding-block: 0.5rem 1rem;
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
     background: rgb(var(--color-bg));
-    box-shadow: 0 12px 24px rgb(0 0 0 / 0.06);
+  }
+
+  .site-header__search-panel[hidden] {
+    display: none;
+  }
+
+  :global(html.search-sheet-open) {
+    overflow: hidden;
+  }
+
+  /* backdrop-filter makes the header the containing block for fixed children, which would
+     shrink the sheet to the header's height; drop it while the sheet is open. */
+  :global(html.search-sheet-open) .site-header {
+    z-index: 70; /* above the floating Contents and back-to-top buttons */
+    backdrop-filter: none;
+  }
+
+  .site-header__search-sheet-bar {
+    position: relative;
+    display: flex;
+    flex: 1;
+    align-items: flex-start;
+    gap: 0.5rem;
+    min-height: 0;
+    padding: 1rem 1rem 0;
+  }
+
+  /* Static, so the results list spans the whole sheet, under the Cancel button too. */
+  .site-header__search-sheet-bar :global(.search-container) {
+    position: static;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .site-header__search-panel :global(.search-dropdown) {
+    position: absolute;
+    inset: 4.5rem 0 0;
+    max-height: none;
+    margin: 0;
+    padding: 0.5rem 0.5rem 1rem;
+    border: 0;
+    border-top: 1px solid rgb(var(--color-border));
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .site-header__search-cancel {
+    min-height: 2.75rem;
+    padding-inline: 0.5rem;
+    border: 0;
+    background: none;
+    color: rgb(var(--color-accent));
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  .site-header__search-cancel:hover {
+    color: rgb(var(--color-accent-hover));
+  }
+
+  .site-header__search-all {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 3.5rem;
+    padding: 0 1.5rem;
+    border-top: 1px solid rgb(var(--color-border));
+    color: rgb(var(--color-accent));
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .site-header__search-all:hover {
+    color: rgb(var(--color-accent-hover));
   }
 
   @media (min-width: 640px) {

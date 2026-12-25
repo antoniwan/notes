@@ -265,23 +265,23 @@ const count = (n: number) =>
     }
   }
   @media (min-width: 768px) {
-    .archive-entry :global(article.postcard) {
+    .archive-list .archive-entry :global(article.postcard) {
       display: grid;
       grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
       align-items: start;
       gap: 2rem;
     }
 
-    .archive-entry :global(article.postcard .postcard-body) {
+    .archive-list .archive-entry :global(article.postcard .postcard-body) {
       padding: 0.25rem 0 0;
     }
 
-    .archive-entry :global(article.postcard .postcard-description) {
+    .archive-list .archive-entry :global(article.postcard .postcard-description) {
       max-width: var(--measure);
       -webkit-line-clamp: 4;
     }
 
-    .archive-entry :global(article.postcard .read-indicator) {
+    .archive-list .archive-entry :global(article.postcard .read-indicator) {
       top: 0.75rem;
       right: auto;
       left: 0.75rem;
@@ -305,7 +305,7 @@ const count = (n: number) =>
       gap: 0.75rem;
     }
 
-    .archive-entry :global(article.postcard) {
+    .archive-list .archive-entry :global(article.postcard) {
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
       gap: 2.5rem;
     }

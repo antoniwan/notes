@@ -14,8 +14,7 @@ const { class: className = '', lang = 'en' } = Astro.props;
   data-umami-event-label="back-to-top"
   type="button"
   class:list={[
-    'group invisible fixed right-8 bottom-8 z-50 inline-flex translate-y-4 items-center justify-center rounded-full bg-[rgb(var(--color-primary))] p-3 text-[rgb(var(--color-on-primary))] opacity-0 shadow-lg transition-all duration-300 hover:bg-[rgb(var(--color-primary-hover))]',
-    'border border-white/20',
+    'group invisible fixed z-50 inline-flex h-11 w-11 translate-y-4 items-center justify-center rounded-full opacity-0 transition-all duration-300',
     className,
   ]}
   aria-label={siteStrings(lang).backToTop}
@@ -23,7 +22,7 @@ const { class: className = '', lang = 'en' } = Astro.props;
 >
   <!-- Main icon -->
   <svg
-    class="h-6 w-6"
+    class="h-5 w-5"
     fill="none"
     stroke="currentColor"
     viewBox="0 0 24 24"
@@ -33,7 +32,7 @@ const { class: className = '', lang = 'en' } = Astro.props;
     <path
       stroke-linecap="round"
       stroke-linejoin="round"
-      stroke-width="2.5"
+      stroke-width="1.75"
       d="M5 10l7-7m0 0l7 7m-7-7v18"
     ></path>
   </svg>
@@ -93,17 +92,24 @@ const { class: className = '', lang = 'en' } = Astro.props;
 </script>
 
 <style>
+  /* Quiet: page-colored with a hairline and a purple arrow, so it never shouts over the text. */
   #back-to-top {
     right: max(1rem, env(safe-area-inset-right));
-    bottom: calc(1rem + env(safe-area-inset-bottom));
+    bottom: calc(1.5rem + env(safe-area-inset-bottom));
+    border: 1px solid rgb(var(--color-border));
+    background: rgb(var(--color-bg));
+    color: rgb(var(--color-accent));
+    box-shadow: var(--shadow-lift);
     transition:
       opacity 0.3s ease,
       transform 0.3s ease,
-      background-color 0.2s ease;
+      background-color 0.2s ease,
+      color 0.2s ease;
   }
 
   #back-to-top:hover {
-    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.2);
+    background: rgb(var(--color-bg-alt));
+    color: rgb(var(--color-accent-hover));
   }
 
   @keyframes fade-in {
