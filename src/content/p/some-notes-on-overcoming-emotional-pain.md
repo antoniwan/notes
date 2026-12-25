@@ -8,8 +8,9 @@ language:
   - en
 heroImage: /images/2024/some-notes-on-overcoming-emotional-pain.avif
 imageAlt: >-
-  Purple rain streaks across a dark indigo night onto a small two-leaf gold
-  sprout glowing above a speckled ground, with faint ripples where drops land
+  Rain falls on a still pond at night where a lantern glows on a wet shore
+  stone, its gold reflection shimmering across the water and the ripples nearest
+  the light turning gold, while a small paper boat drifts nearby
 category:
   - integration-growth
   - parenting

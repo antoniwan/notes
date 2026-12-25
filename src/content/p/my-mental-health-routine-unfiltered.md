@@ -8,9 +8,9 @@ language:
   - en
 heroImage: /images/2025/my-mental-health-routine-unfiltered.avif
 imageAlt: >-
-  A half-risen gold sun sits on a dark, still horizon, ringed by an arc of
-  thirteen small glowing gold beads, with faint gold reflections on the water
-  below and purple specks in the night sky
+  A gold sun rises between misty hills over a still lake, ringed by an arc of
+  thirteen glowing gold beads on a thread, its light rippling across the water
+  toward dark grassy banks dotted with dew
 category:
   - integration-growth
   - psychology

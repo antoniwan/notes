@@ -9,9 +9,10 @@ language:
   - en
 heroImage: /images/2025/forging-stronghand-terminal.avif
 imageAlt: >-
-  A gold-outlined anvil holds a glowing bar of hot metal as a spray of gold
-  sparks rises into a dark indigo night, with purple and gold dots scattered
-  along the ground
+  A dark iron anvil on a tree stump holds a glowing bar of hot metal that throws
+  up a spray of gold sparks, with tongs and a hammer leaning against the stump,
+  a forge glowing in the brick wall behind, and a starry arched window to the
+  right
 category:
   - diy-creation
   - systems-strategy

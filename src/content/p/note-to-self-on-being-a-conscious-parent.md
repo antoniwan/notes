@@ -8,9 +8,9 @@ language:
   - en
 heroImage: /images/2024/note-to-self-on-being-a-conscious-parent.avif
 imageAlt: >-
-  A tall gold candle and a smaller gold candle stand side by side against a dark
-  indigo night, with an arc of tiny gold sparks carrying the flame from the tall
-  candle to the small one
+  A tall, dripping candle in a brass chamberstick passes its flame along a faint
+  trail of sparks to a small new candle on a wooden table, with a spent match
+  trailing smoke nearby and a moonlit window in the dark background
 category:
   - parenting
   - integration-growth

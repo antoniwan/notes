@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2025/why-i-built-buildssoftware-and-what-im-building-next.avif
 imageAlt: >-
-  A small gold-outlined brick cottage stands alone on a dark hill at night, its
-  window and open door glowing warmly as embers drift up from the chimney into a
-  sky of purple stars
+  A small brick workshop with a shingled roof sits on a hilltop under a full
+  moon, its open door and window glowing warmly to show a workbench and hanging
+  tools inside, with a stone path winding down the hill, a woodpile by the wall,
+  and embers drifting from the chimney
 category:
   - systems-strategy
   - learning-projects

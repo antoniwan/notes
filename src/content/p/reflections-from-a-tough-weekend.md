@@ -9,9 +9,9 @@ language:
   - en
 heroImage: /images/2024/reflections-from-a-tough-weekend.avif
 imageAlt: >-
-  A winding line of gold stepping stones leads across a dark field speckled with
-  purple toward a single small point of warm light glowing on the horizon under
-  a starry indigo sky
+  A winding path of mottled stepping stones, lit gold from behind, crosses a
+  misty night meadow and a small stream toward a single lantern glowing on a
+  distant rise under a starry indigo sky
 category:
   - integration-growth
   - psychology

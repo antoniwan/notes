@@ -10,9 +10,9 @@ language:
   - en
 heroImage: /images/2025/toddler-internet-safety.avif
 imageAlt: >-
-  A small gold seedling with two leaves grows under a clear glass bell jar on a
-  gold base, surrounded by a dense field of purple and gold dots that stay
-  outside the glass
+  A small gold seedling in a clay pot grows under a glass bell jar on a wooden
+  table, while streams of purple and gold specks flow past and part around the
+  glass, and a child's stacking-ring toy stands nearby
 category:
   - parenting
   - systems-strategy

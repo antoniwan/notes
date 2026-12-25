@@ -9,9 +9,10 @@ language:
   - en
 heroImage: /images/2024/conquering-imposter-syndrome-with-evidence-based-journaling.avif
 imageAlt: >-
-  An open golden notebook glows against a dark indigo sky, its ruled pages
-  filled with tidy rows of gold dots as a thin trail of gold specks drifts down
-  onto the right-hand page
+  An open journal lies on a wooden desk under the warm light of a brass lamp,
+  its ruled pages filled with rows of gold dots as a fountain pen adds one
+  glowing new dot, beside a stack of closed journals, a steaming mug and a
+  starry night window
 category:
   - integration-growth
   - psychology

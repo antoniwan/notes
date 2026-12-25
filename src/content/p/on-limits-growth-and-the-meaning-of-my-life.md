@@ -8,8 +8,9 @@ language:
   - en
 heroImage: /images/2024/on-limits-growth-and-the-meaning-of-my-life.avif
 imageAlt: >-
-  A golden ladder rises from a dark hill into a starry indigo sky, its upper
-  rungs dissolving into scattered gold and purple dots
+  A wooden ladder with gold fittings stands on a grassy hilltop at night beside
+  a small lantern, its top rungs breaking into gold sparks that rise and become
+  stars over layered violet hills
 category:
   - integration-growth
   - psychology

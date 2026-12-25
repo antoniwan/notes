@@ -8,8 +8,9 @@ language:
   - en
 heroImage: /images/2024/on-feeling-overpowered.avif
 imageAlt: >-
-  A balanced stack of six smooth gold stones glows softly against a deep indigo
-  night, above a ground of scattered purple and gold dots
+  A cairn of six textured gold-lit stones stands on a rocky knoll above a misty
+  violet valley at dusk, with small pebbles at its base and fireflies drifting
+  under a starry sky
 category:
   - integration-growth
   - psychology

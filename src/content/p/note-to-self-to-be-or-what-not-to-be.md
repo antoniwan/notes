@@ -8,9 +8,9 @@ language:
   - en
 heroImage: /images/2024/note-to-self-to-be-or-what-not-to-be.avif
 imageAlt: >-
-  A glowing gold orb circled by faint gold rings sits on the left of a dark
-  indigo sky, while a cloud of small purple dots on the right thins out and
-  fades away toward the edge
+  A calm gold full moon shines over still water and lays a path of light toward
+  reeds and stones in the foreground, while a dark purple storm front breaks
+  apart and drifts away to the right
 category:
   - metaspace
   - integration-growth

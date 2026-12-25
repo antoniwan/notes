@@ -8,7 +8,8 @@ language:
   - en
 heroImage: /images/2026/ill-take-that-w.avif
 imageAlt: >-
-  An empty lectern with a microphone stands in a soft spotlight on a dark purple
+  An empty wooden lectern with a brass seal, a gooseneck microphone and a page
+  of a speech left on top stands in a soft gold spotlight on a dark purple
   stage, while hundreds of small gold and lavender lights fill the floor around
   it like a crowd that stayed after the speaker left
 category:

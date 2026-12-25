@@ -8,8 +8,10 @@ language:
   - en
 heroImage: /images/2024/some-books-for-self-transcendence.avif
 imageAlt: >-
-  Five books stacked offset like stair steps, their cream page edges catching
-  the light, climb toward a glowing gold orb in a starry indigo sky
+  Five leather- and cloth-bound books in violet, plum and bronze are stacked
+  offset like a staircase on a desk, their cream page edges and raised spine
+  bands catching a warm light glowing in the night sky above, with a gold ribbon
+  bookmark hanging from one
 category:
   - learning-projects
   - integration-growth

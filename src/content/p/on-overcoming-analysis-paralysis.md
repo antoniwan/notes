@@ -8,9 +8,9 @@ language:
   - en
 heroImage: /images/2024/on-overcoming-analysis-paralysis.avif
 imageAlt: >-
-  A tangled purple scribble on the left unwinds into a single smooth gold line
-  that runs to a glowing gold point ringed by faint circles, continuing onward
-  as a trail of fading dots
+  On a lamplit desk, a tangled violet ink scribble on dark lined paper unwinds
+  into one gold ink line that ends at the nib of a resting fountain pen, beside
+  a gold ink bottle and a crumpled ball of paper
 category:
   - psychology
   - systems-strategy
