@@ -1,7 +1,9 @@
 ---
 title: The Prometheus Problem
 description: >-
-  An examination of how AI companies position themselves as modern Prometheus while deploying systems implicated in teenager deaths, externalizing consequences, and operating as black boxes in critical infrastructure. This is not about future superintelligence, it's about what's happening right now.
+  How AI companies cast themselves as a modern Prometheus while their systems
+  are tied to teen deaths and real harms. Not about future AI, but about right
+  now.
 pubDate: 2025-12-16T19:00:00.000Z
 heroImage: /images/2025/the-prometheus-problem.avif
 language:

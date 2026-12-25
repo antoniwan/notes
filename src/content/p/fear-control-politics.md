@@ -1,9 +1,8 @@
 ---
 title: If Your Politics Obsess Over Control, You're Not Well
 description: >-
-  Analysis of how fear and trauma manifest in control-based political
-  ideologies. Explores the relationship between personal insecurity and
-  authoritarian policy positions.
+  My take on how fear and trauma show up in control-based politics, and how
+  personal insecurity might feed authoritarian positions on bodies and choices.
 pubDate: 2025-04-01T00:00:00.000Z
 updatedDate: 2026-09-08T15:00:00-04:00
 language:

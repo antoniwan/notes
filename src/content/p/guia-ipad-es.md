@@ -3,9 +3,8 @@ title: >-
   Guía para padres y madres de Puerto Rico: cómo configurar un iPad seguro para
   niños
 description: >-
-  Esta guía te acompaña paso a paso en la elección, configuración y supervisión
-  consciente de un iPad para niños, con valores boricuas y responsabilidad
-  adulta al centro.
+  Una guía paso a paso para escoger, configurar y supervisar con conciencia un
+  iPad para niños, con valores boricuas y la responsabilidad adulta al centro.
 pubDate: '2025-05-01T10:30:00.000Z'
 language:
   - es

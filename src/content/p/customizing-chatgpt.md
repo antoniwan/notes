@@ -1,9 +1,8 @@
 ---
 title: 'Customizing ChatGPT: Crafting a Mirror, Not a Mirrorball'
 description: >-
-  Approach to AI customization focused on integrity and reflection rather than
-  productivity. Shows how to configure ChatGPT based on personal values for
-  authentic self-expression.
+  How I set up ChatGPT around my values instead of productivity hacks, aiming
+  for integrity and honest reflection rather than a flattering mirrorball.
 pubDate: '2025-05-01T18:16:00.000Z'
 language:
   - en

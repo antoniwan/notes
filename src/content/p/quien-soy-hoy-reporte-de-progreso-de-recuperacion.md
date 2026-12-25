@@ -2,8 +2,7 @@
 title: 'Quién soy hoy: un reporte de progreso de recuperación'
 description: >-
   Por qué escribo, por qué necesito marcos sistemáticos para funciones humanas
-  básicas,  y cómo se ve la recuperación del narcisismo y codependencia en la
-  práctica.
+  básicas y cómo se ve recuperarme del narcisismo y la codependencia.
 pubDate: '2025-08-06T11:00:00.000Z'
 language:
   - es

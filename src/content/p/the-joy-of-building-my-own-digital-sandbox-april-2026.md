@@ -1,9 +1,9 @@
 ---
 title: 'The Joy of Building My Own Digital Sandbox — April 2026 Update'
 description: >-
-  Eight months, 550 commits, 26 new posts, and a full transformation of how I
-  build this site — with AI pair-programming, spec-driven workflows, and the
-  same stubborn love for artisanal code.
+  Eight months, 550 commits, 26 new posts, and a new way of building this site:
+  AI pair-programming, spec-driven workflows, and the same love for artisanal
+  code.
 pubDate: '2026-04-10T12:00:00.000Z'
 language:
   - en

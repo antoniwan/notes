@@ -1,9 +1,8 @@
 ---
 title: La felicidad son momentos
 description: >-
-  Una reflexión sobre la felicidad como momentos y no como estado permanente:
-  la apreciación, el descanso, el cafecito de la mañana, y la meditación de
-  agradecimiento al final del día.
+  Una reflexión sobre la felicidad como momentos y no como un estado permanente:
+  el descanso, el cafecito de la mañana y agradecer al final del día.
 pubDate: '2026-05-20T23:18:01.000Z'
 language:
   - es

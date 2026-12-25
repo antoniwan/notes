@@ -1,8 +1,8 @@
 ---
 title: The Feeling Is Not the Problem
 description: >-
-  Feelings are not instructions—they are information. On integration as the third
-  option between suppression and indulgence, and why the space between feeling and action is where character lives.
+  Feelings are information, not instructions. On integration as a third option
+  between suppression and indulgence, and the space between feeling and action.
 pubDate: '2026-02-22T23:28:00.000Z'
 updatedDate: '2026-02-27T16:00:00.000Z'
 language:

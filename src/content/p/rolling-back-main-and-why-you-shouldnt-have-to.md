@@ -1,9 +1,9 @@
 ---
 title: Rolling Back Main (And Why You Shouldn't Have to)
 description: >-
-  Practical guide for solo developers who need to undo bad commits on main,
-  followed by an honest reflection on why it happened and how to avoid it when
-  vibecoding with AI tools.
+  A practical guide for solo developers undoing bad commits on main, and an
+  honest look at why it happened and how to avoid it when vibecoding with AI
+  tools.
 pubDate: '2026-03-09T16:30:00.000Z'
 language:
   - en
