@@ -108,11 +108,11 @@ const headingId = `review-verdict-${String(snapped).replace('.', '-')}`;
     'mx-auto mb-6 w-full max-w-aside',
     'shrink-0',
     'rounded-lg border border-[rgb(var(--color-border))] bg-[rgb(var(--color-bg-alt))]',
-    'px-4 py-3 shadow-xs sm:mx-0 sm:mb-3 sm:w-[min(13.5rem,calc(100%-0px))]',
+    'px-4 py-3 shadow-xs sm:mx-0 sm:mb-3 sm:w-[min(var(--size-aside),100%)]',
   ]}
   aria-label={`${eyebrow}: ${scoreLine(snapped)} out of ${SCALE}. ${label}.`}
 >
-  <p class="text-body-muted mb-1 text-[0.65rem] font-semibold tracking-[0.28em] uppercase">
+  <p class="text-body-muted mt-0 mb-1 font-sans text-xs font-semibold tracking-[0.12em] uppercase">
     {eyebrow}
   </p>
   <div class="flex flex-wrap items-end gap-x-2 gap-y-0" aria-hidden="true">
@@ -125,11 +125,11 @@ const headingId = `review-verdict-${String(snapped).replace('.', '-')}`;
     </span>
   </div>
   {showOutOfFive && alternateFive !== null ? (
-    <p class="text-body-muted mt-1 text-xs tabular-nums">{alternateFive}</p>
+    <p class="text-body-muted mt-1 mb-0 font-sans text-xs tabular-nums">{alternateFive}</p>
   ) : (
     ''
   )}
-  <p class="mt-3 border-t border-[rgb(var(--color-border))] pt-3 font-serif text-lg leading-snug font-semibold tracking-tight text-[rgb(var(--color-text))]">
+  <p class="mt-3 mb-0 border-t border-[rgb(var(--color-border))] pt-3 font-serif text-lg leading-snug font-semibold tracking-tight text-[rgb(var(--color-text))]">
     {label}
   </p>
 </aside>

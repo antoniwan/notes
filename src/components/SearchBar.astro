@@ -541,8 +541,8 @@ const searchId = `search-${Math.random().toString(36).slice(2, 11)}`;
           icon: `<svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
 					</svg>`,
-          bgClass: 'bg-blue-50 dark:bg-blue-900/30',
-          badgeClass: 'bg-blue-100 text-blue-800 dark:bg-blue-900/40 dark:text-blue-200',
+          bgClass: 'bg-[rgb(var(--color-bg-alt))]',
+          badgeClass: 'bg-[rgb(var(--color-bg-alt))] text-[rgb(var(--color-text-muted))]',
         },
 
         category: {
@@ -550,32 +550,32 @@ const searchId = `search-${Math.random().toString(36).slice(2, 11)}`;
           icon: `<svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
 					</svg>`,
-          bgClass: 'bg-purple-50 dark:bg-purple-900/30',
-          badgeClass: 'bg-purple-100 text-purple-800 dark:bg-purple-900/40 dark:text-purple-200',
+          bgClass: 'bg-[rgb(var(--color-bg-alt))]',
+          badgeClass: 'bg-[rgb(var(--color-bg-alt))] text-[rgb(var(--color-text-muted))]',
         },
         tag: {
           label: this.spanish ? 'Tema' : 'Topic',
           icon: `<svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z"/>
 					</svg>`,
-          bgClass: 'bg-orange-50 dark:bg-orange-900/30',
-          badgeClass: 'bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-200',
+          bgClass: 'bg-[rgb(var(--color-bg-alt))]',
+          badgeClass: 'bg-[rgb(var(--color-bg-alt))] text-[rgb(var(--color-text-muted))]',
         },
         guide: {
           label: this.spanish ? 'Guía de campo' : 'Field Guide',
           icon: `<svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
 					</svg>`,
-          bgClass: 'bg-gray-50 dark:bg-gray-900/30',
-          badgeClass: 'bg-gray-100 text-gray-800 dark:bg-gray-900/40 dark:text-gray-200',
+          bgClass: 'bg-[rgb(var(--color-bg-alt))]',
+          badgeClass: 'bg-[rgb(var(--color-bg-alt))] text-[rgb(var(--color-text-muted))]',
         },
         page: {
           label: this.spanish ? 'Página' : 'Page',
           icon: `<svg class="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
 					</svg>`,
-          bgClass: 'bg-gray-50 dark:bg-gray-900/30',
-          badgeClass: 'bg-gray-100 text-gray-800 dark:bg-gray-900/40 dark:text-gray-200',
+          bgClass: 'bg-[rgb(var(--color-bg-alt))]',
+          badgeClass: 'bg-[rgb(var(--color-bg-alt))] text-[rgb(var(--color-text-muted))]',
         },
       };
 
@@ -779,7 +779,7 @@ const searchId = `search-${Math.random().toString(36).slice(2, 11)}`;
     background: rgb(var(--color-accent) / 0.055);
     color: rgb(var(--color-text));
     font: inherit;
-    font-size: 0.875rem;
+    font-size: 1rem; /* 16px: below this iOS zooms the page on focus */
     line-height: var(--leading-normal);
     box-shadow: none;
     transition:
@@ -794,7 +794,7 @@ const searchId = `search-${Math.random().toString(36).slice(2, 11)}`;
     background: rgb(var(--color-accent) / 0.08);
   }
   .search-input:focus {
-    border-color: rgb(var(--color-accent) / 0.45);
+    border-color: transparent;
     outline: 2px solid rgb(var(--color-accent));
     outline-offset: 2px;
   }

@@ -304,10 +304,10 @@
        Buttons still use --color-primary. Inner reuses UV violet. */
     --tag-kinship: 176 48 72;
     --tag-kitchen: 140 80 0;
-    --tag-island: 8 128 118;
+    --tag-island: 0 112 104;
     --tag-inner: var(--color-accent);
     --tag-repair: 56 108 72;
-    --tag-becoming: 180 82 16;
+    --tag-becoming: 160 70 8;
     --tag-public: 156 32 48;
     --tag-craft: 40 80 156;
     --tag-rest: var(--color-text-muted);
@@ -524,10 +524,6 @@
     @apply text-[rgb(var(--color-accent))] no-underline hover:text-[rgb(var(--color-accent-hover))];
   }
 
-  a:focus {
-    @apply ring-2 ring-[rgb(var(--color-accent))] ring-offset-2 ring-offset-[rgb(var(--color-bg))] outline-hidden;
-  }
-
   /* Forms */
   input,
   textarea,
@@ -655,8 +651,10 @@
   }
 
   /* Focus outline */
+  /* One focus system: an outline, keyboard only. Components may restyle it, never add a second ring. */
   :focus-visible {
-    @apply ring-2 ring-[rgb(var(--color-accent))] ring-offset-2 ring-offset-[rgb(var(--color-bg))] outline-hidden;
+    outline: 2px solid rgb(var(--color-accent));
+    outline-offset: 2px;
   }
 
   .theme-transition {
@@ -1056,7 +1054,7 @@
 
 /* Reading paragraphs follow their prose measure's type size. The global p
    rule otherwise overrides the larger size set on the article container. */
-.post-prose :where(p) {
+.post-prose :where(p:not(.not-prose *)) {
   font-size: inherit;
 }
 
@@ -1228,13 +1226,14 @@
 }
 
 /* Lantern: on devices with a pointer, the line under it stays full ink and the rest
-   rest at the muted text tone, which still passes WCAG AA in both themes. */
+   rest at the muted text tone, which still passes WCAG AA in both themes. Only while a line
+   is under the pointer, so the gap between stanzas never dims the whole poem. */
 @media (hover: hover) {
   .prose .a-poem .poem-line {
     transition: color 0.35s ease;
   }
 
-  .prose .a-poem:hover .poem-line {
+  .prose .a-poem:has(.poem-line:hover) .poem-line {
     color: rgb(var(--color-text-muted));
   }
 

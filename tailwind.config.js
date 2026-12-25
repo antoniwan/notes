@@ -239,9 +239,15 @@ export default {
             color: 'rgb(var(--color-text))',
             a: {
               color: 'rgb(var(--color-accent))',
-              textDecoration: 'none',
+              textDecorationLine: 'underline',
+              textDecorationColor: 'rgb(var(--color-accent) / 0.35)',
+              textDecorationThickness: '1px',
+              textUnderlineOffset: '0.2em',
               fontWeight: '500',
-              transition: 'color 0.2s ease',
+              transition: 'color 0.2s ease, text-decoration-color 0.2s ease',
+            },
+            'a:hover': {
+              textDecorationColor: 'currentColor',
             },
             strong: {
               color: 'inherit',

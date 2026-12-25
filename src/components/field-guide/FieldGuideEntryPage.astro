@@ -38,7 +38,8 @@ const next = index < shelfItems.length - 1 ? shelfItems[index + 1] : undefined;
 const topic = 'topic' in entry.data ? entry.data.topic : undefined;
 const sameTopic = topic
   ? shelfItems.filter(
-      (other) => 'topic' in other.entry.data && other.entry.data.topic === topic && other !== item,
+      (other) =>
+        'topic' in other.entry.data && other.entry.data.topic === topic && other.path !== path,
     )
   : [];
 const shelfPath = fieldGuideShelfPath(kind, lang);
@@ -240,7 +241,7 @@ const schemas = [
   .guide-entry__mark {
     width: 0.5rem;
     height: 0.5rem;
-    background: rgb(var(--color-primary));
+    background: rgb(var(--color-accent));
     transform: rotate(45deg);
   }
 
@@ -420,8 +421,6 @@ const schemas = [
   .guide-entry__sidebar {
     grid-row: 3;
     margin-top: 3rem;
-    padding-top: 2rem;
-    border-top: 1px solid rgb(var(--color-border));
     font-family: var(--font-sans);
     font-size: 0.9375rem;
   }
@@ -561,7 +560,6 @@ const schemas = [
       align-self: start;
       margin-top: 0;
       padding-top: 0.25rem;
-      border-top: 0;
     }
   }
 </style>
