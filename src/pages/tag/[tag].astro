@@ -6,7 +6,6 @@ import Container from '../../components/Container.astro';
 import TagCard from '../../components/TagCard.astro';
 import { getCollection } from 'astro:content';
 import { tagMetaDescription } from '../../data/pageMeta';
-import { getTagFamily } from '../../data/tagFamilies';
 import { getTagMetadata } from '../../data/tags';
 import { filterPostsByTag, getAllUniqueTags, getTagStatistics } from '../../utils/tagProcessing';
 import { canonicalizeTag } from '../../utils/tagVocabulary';
@@ -31,7 +30,6 @@ const canonicalTag = canonicalizeTag(tag);
 const tagMeta = getTagMetadata(canonicalTag);
 const tagLabel = tagMeta.name;
 const tagBlurb = tagMeta.description;
-const tagFamily = getTagFamily(canonicalTag);
 
 const posts = await getCollection('blog', (entry) => isTagListedPost(entry));
 const { totalPosts, relatedTags } = getTagStatistics(canonicalTag, posts);
@@ -54,109 +52,195 @@ const pageTitle = categories.some((category) => category.name === tagLabel)
   posts={tagPosts}
 >
   <Container>
-    <Container maxWidth="container" padding="none" class="tag-page">
-      {/* Tag Header with Stats */}
-      <div class="mb-8">
-        <PageHeader title={tagLabel} description={tagBlurb} />
-        <div class="mt-4 md:mt-6">
-          <a
-            href="/browse#topics"
-            class="theme-transition inline-flex items-center gap-2 rounded-full border border-[rgb(var(--color-border))]/30 bg-[rgb(var(--color-bg-alt))] px-4 py-2 text-sm font-medium text-[rgb(var(--color-text))] hover:border-[rgb(var(--color-primary))]/40 hover:bg-[rgb(var(--color-primary))]/10 hover:text-[rgb(var(--color-accent))] focus:ring-2 focus:ring-[rgb(var(--color-accent))] focus:ring-offset-1 focus:outline-hidden"
-          >
-            Every idea
-          </a>
-        </div>
-
+    <div class="subject-page tag-page">
+      <PageHeader title={tagLabel} description={tagBlurb} descriptionClass="subject-subtitle" />
+      <div class="subject-navigation">
+        <a class="subject-back" href="/browse#topics">
+          <span aria-hidden="true">←</span>
+          Every topic
+        </a>
         {(totalPosts > 0 || relatedTags.length > 0) && (
-          <div class="mt-6 flex flex-wrap items-center gap-4">
+          <p class="subject-summary">
             {totalPosts > 0 && (
-              <div
-                class="tag-chip flex items-center gap-2 rounded-lg border px-4 py-2"
-                data-tag-family={tagFamily}
-              >
-                <span class="text-base leading-relaxed font-medium">
-                  {totalPosts === 1 ? `${totalPosts} writing` : `${totalPosts} writings`}
-                </span>
-              </div>
+              <span>{totalPosts === 1 ? '1 writing' : `${totalPosts} writings, newest first`}</span>
             )}
-
+            {totalPosts > 0 && relatedTags.length > 0 && <span aria-hidden="true"> · </span>}
             {relatedTags.length > 0 && (
-              <div class="flex items-center gap-2 rounded-lg border border-[rgb(var(--color-border))] bg-[rgb(var(--color-bg-alt))] px-4 py-2">
-                <span class="text-base leading-relaxed font-medium text-[rgb(var(--color-text))]">
-                  {relatedTags.length} related topics
-                </span>
-              </div>
+              <a href="#related-heading">
+                {relatedTags.length === 1
+                  ? '1 related topic'
+                  : `${relatedTags.length} related topics`}
+              </a>
             )}
-          </div>
+          </p>
         )}
       </div>
 
-      {/* Tag Posts */}
-      {tagPosts.length > 0 && (
-        <div class="space-y-6">
-          <div class="mb-6 flex items-center justify-end">
-            <div class="text-body-muted text-base leading-relaxed">Newest first</div>
-          </div>
+      <div class="subject-collections">
+        {tagPosts.length > 0 ? (
+          <section class="subject-collection" aria-labelledby="writings-heading">
+            <div class="collection-heading">
+              <h2 id="writings-heading">Writings</h2>
+            </div>
+            <div class="postcards-grid subject-grid">
+              {tagPosts.map((post, index) => (
+                <PostCard
+                  post={post}
+                  featured={post.data.featured}
+                  headingAs="h3"
+                  imageLoading={index === 0 ? 'eager' : 'lazy'}
+                />
+              ))}
+            </div>
+          </section>
+        ) : (
+          <section class="subject-collection" aria-labelledby="writings-heading">
+            <div class="collection-heading">
+              <h2 id="writings-heading">Writings</h2>
+            </div>
+            <p class="subject-empty">No writings live in {tagLabel} yet.</p>
+          </section>
+        )}
 
-          <div class="postcards-grid grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-8">
-            {tagPosts.map((post) => (
-              <PostCard post={post} featured={post.data.featured} />
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* Related Tags */}
-      {relatedTags.length > 0 && (
-        <div class="mt-8">
-          <h2 class="text-subheading mb-4 text-[rgb(var(--color-text))]">Related topics</h2>
-          <div class="flex flex-wrap gap-2">
-            {relatedTags.map(({ tag: relatedTag, count }: { tag: string; count: number }) => (
-              <TagCard tag={relatedTag} count={count} size="sm" showCount={true} />
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* Empty State */}
-      {tagPosts.length === 0 && (
-        <div class="py-12 text-center">
-          <div class="mx-auto max-w-md">
-            <h3 class="text-subheading mb-2 text-[rgb(var(--color-text))]">No writings found</h3>
-            <p class="text-body-large text-body-muted mb-6 leading-relaxed">
-              No writings live in {tagLabel} yet.
-            </p>
-            <a
-              href="/browse#topics"
-              class="theme-transition inline-flex items-center gap-2 rounded-lg bg-[rgb(var(--color-accent))] px-4 py-2 text-base leading-relaxed text-[rgb(var(--color-on-accent))] hover:bg-[rgb(var(--color-accent-hover))]"
-            >
-              <span>←</span>
-              <span>Every idea</span>
-            </a>
-          </div>
-        </div>
-      )}
-    </Container>
+        {relatedTags.length > 0 && (
+          <section class="subject-collection" aria-labelledby="related-heading">
+            <div class="collection-heading">
+              <h2 id="related-heading" tabindex="-1">
+                Related topics
+              </h2>
+            </div>
+            <div class="related-topics">
+              {relatedTags.map(({ tag: relatedTag, count }: { tag: string; count: number }) => (
+                <TagCard tag={relatedTag} count={count} size="sm" showCount={true} />
+              ))}
+            </div>
+          </section>
+        )}
+      </div>
+    </div>
   </Container>
 </BaseLayout>
 
 <style>
-  /* Room above the footer, as on Archive and Browse. Without it, Related topics touched the footer. */
-  :global(.tag-page) {
+  /* Same "subject page" shape as category pages: no boxes, a plain count line, the shared grid. */
+  .subject-page {
     padding-bottom: round(nearest, clamp(4rem, 7vw, 7rem), 4px);
   }
 
-  /* Smooth transitions for dark mode */
-  main {
-    transition:
-      background-color 0.2s ease,
-      color 0.2s ease;
+  .subject-page :global(.subject-subtitle) {
+    font-family: var(--font-heading);
+    font-size: clamp(1.125rem, 1rem + 0.4vw, 1.375rem);
+    font-style: italic;
+    line-height: var(--leading-relaxed);
   }
 
-  /* Respect reduced motion preferences */
-  @media (prefers-reduced-motion: reduce) {
-    main {
-      transition: none !important;
+  .subject-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+  }
+
+  .subject-back,
+  .subject-summary a {
+    color: rgb(var(--color-accent));
+    font-family: var(--font-sans);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: rgb(var(--color-accent) / 0.35);
+    text-underline-offset: 0.2em;
+  }
+
+  .subject-back {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1rem;
+    line-height: var(--leading-normal);
+  }
+
+  .subject-back:hover,
+  .subject-summary a:hover {
+    color: rgb(var(--color-accent-hover));
+    text-decoration-color: currentColor;
+  }
+
+  .subject-summary {
+    margin: 0;
+    color: rgb(var(--color-text-muted));
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    line-height: var(--leading-normal);
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .subject-collections {
+    display: grid;
+    gap: round(nearest, clamp(4rem, 7vw, 6rem), 4px);
+    margin-top: 2.5rem;
+  }
+
+  .subject-collection {
+    min-width: 0;
+    scroll-margin-top: calc(var(--site-header-height, 4rem) + 2rem);
+  }
+
+  .collection-heading {
+    margin-bottom: 2rem;
+  }
+
+  .collection-heading h2 {
+    margin: 0;
+    scroll-margin-top: calc(var(--site-header-height, 4rem) + 2rem);
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 2.4vw, 2rem);
+    font-weight: 600;
+    line-height: var(--leading-tight);
+    letter-spacing: -0.025em;
+  }
+
+  .subject-empty {
+    max-width: var(--measure);
+    margin: 0;
+    color: rgb(var(--color-text-muted));
+    font-size: 1.125rem;
+    line-height: var(--leading-relaxed);
+  }
+
+  .subject-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
+  .related-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  @media (min-width: 768px) {
+    .subject-collections {
+      margin-top: 3rem;
+    }
+
+    .collection-heading {
+      margin-bottom: 2.5rem;
+    }
+
+    .subject-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 2.5rem var(--grid-gap);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .subject-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
     }
   }
 </style>

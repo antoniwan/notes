@@ -365,7 +365,7 @@ const viewCounts = Object.fromEntries(views.map((view) => [view.id, view.posts.l
     min-width: 0;
   }
 
-  .highlights-lead :global(article.postcard .image-container) {
+  .highlights-opening .highlights-lead :global(article.postcard .image-container) {
     aspect-ratio: 4 / 3;
   }
 
@@ -456,7 +456,7 @@ const viewCounts = Object.fromEntries(views.map((view) => [view.id, view.posts.l
       grid-column: span 3;
     }
 
-    .highlights-lead :global(article.postcard .image-container) {
+    .highlights-opening .highlights-lead :global(article.postcard .image-container) {
       aspect-ratio: 4 / 5;
     }
 
@@ -464,17 +464,18 @@ const viewCounts = Object.fromEntries(views.map((view) => [view.id, view.posts.l
       padding-top: 5rem;
     }
 
-    .highlights-lead--second :global(article.postcard .image-container) {
+    .highlights-opening .highlights-lead--second :global(article.postcard .image-container) {
       aspect-ratio: 1 / 1;
     }
 
-    .highlights-lead :global(article.postcard .postcard-title) {
+    .highlights-opening .highlights-lead :global(article.postcard .postcard-title) {
       font-size: clamp(1.4rem, 2vw, 1.85rem);
     }
 
-    .highlights-lead :global(article.postcard .postcard-description) {
+    .highlights-opening .highlights-lead :global(article.postcard .postcard-description) {
       display: block;
       overflow: visible;
+      -webkit-line-clamp: unset;
     }
   }
 

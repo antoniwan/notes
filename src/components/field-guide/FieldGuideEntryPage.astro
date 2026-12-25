@@ -132,6 +132,17 @@ const schemas = [
             </a>
           )}
         </p>
+        {sameTopic.length > 0 && (
+          <p class="guide-entry__also">
+            {copy.sameTopic} {topic}:{' '}
+            {sameTopic.map((other, index) => (
+              <>
+                {index > 0 && ', '}
+                <a href={other.path}>{other.entry.data.title}</a>
+              </>
+            ))}
+          </p>
+        )}
       </header>
 
       <nav
@@ -283,6 +294,28 @@ const schemas = [
 
   .guide-entry__byline :global(time) {
     color: inherit;
+    white-space: nowrap;
+  }
+
+  /* Phones and tablets: the topic's other entries, in the margin-index voice. */
+  .guide-entry__also {
+    margin: 0.75rem 0 0;
+    color: rgb(var(--color-text-muted));
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-style: italic;
+    line-height: var(--leading-relaxed);
+  }
+
+  .guide-entry__also a {
+    color: rgb(var(--color-accent));
+    text-decoration: underline;
+    text-decoration-color: rgb(var(--color-accent) / 0.4);
+    text-underline-offset: 0.2em;
+  }
+
+  .guide-entry__also a:hover {
+    text-decoration-color: currentColor;
   }
 
   .guide-entry__byline a {
@@ -300,9 +333,15 @@ const schemas = [
     min-width: 0;
   }
 
+  /* Long-form reading serif, like a pocket dictionary, at one size for paragraphs and lists. */
   .guide-entry__prose {
+    font-family: var(--font-serif);
     font-size: clamp(1.125rem, 1.025rem + 0.35vw, 1.25rem);
     line-height: var(--leading-relaxed);
+  }
+
+  .guide-entry__prose :global(p) {
+    font-size: inherit;
   }
 
   /* Section names are small gold labels, so the writing leads. */
@@ -513,27 +552,17 @@ const schemas = [
     font-weight: 600;
   }
 
-  /* Below the sidebar breakpoint the page turn does the moving; keep only a belief's topic list. */
+  /* Below the sidebar breakpoint the page turn does the moving, and a belief's topic list
+     is the italic line under the byline. */
   @media (max-width: 1199px) {
     .guide-entry__sidebar {
       display: none;
     }
-
-    .guide-entry__sidebar--topic {
-      display: block;
-    }
-
-    .guide-entry__sidebar--topic > :not(.guide-entry__shelf) {
-      display: none;
-    }
-
-    .guide-entry__shelf {
-      margin-top: 0;
-    }
   }
 
   @media (min-width: 1200px) {
-    .guide-entry__turn {
+    .guide-entry__turn,
+    .guide-entry__also {
       display: none;
     }
 

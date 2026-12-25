@@ -12,11 +12,156 @@ const existingTags = getAllUniqueTags(posts);
 
 <PageLayout
   title="Page not found"
-  description="A random line from the quote archive."
+  description="This page moved or never existed. Here are a few ways back in."
+  descriptionClass="not-found-subtitle"
   metaDescription={PAGE_META['/404']}
   robots="noindex, follow"
+  mode="chrome"
 >
-  <div class="not-prose mx-auto max-w-3xl">
+  <div class="not-found">
+    <form class="not-found-search" action="/browse" method="get" role="search">
+      <label for="not-found-q">Search the notebook</label>
+      <div class="not-found-search__field">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <circle
+            cx="11"
+            cy="11"
+            r="7"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+          ></circle>
+          <path
+            d="M20 20 16 16"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+          ></path>
+        </svg>
+        <input
+          id="not-found-q"
+          name="q"
+          type="search"
+          autocomplete="off"
+          placeholder="Try fatherhood, Puerto Rico, a game title…"
+        />
+      </div>
+    </form>
+
+    <nav class="not-found-links" aria-label="Ways back in">
+      <a href="/browse">Browse topics ↗</a>
+      <a href="/archive">Archive ↗</a>
+      <a href="/field-guide">Field Guide ↗</a>
+      <a href="/">Home ↗</a>
+    </nav>
+
     <NotFoundQuote existingTags={existingTags} />
+
+    <p class="not-found-es" lang="es">
+      ¿Buscabas algo en español? <a href="/es/">Ve a la portada en español</a>.
+    </p>
   </div>
 </PageLayout>
+
+<style>
+  :global(.not-found-subtitle) {
+    font-family: var(--font-heading);
+    font-size: clamp(1.125rem, 1rem + 0.5vw, 1.5rem);
+    font-style: italic;
+    line-height: var(--leading-relaxed);
+  }
+
+  .not-found {
+    display: grid;
+    gap: 2.5rem;
+    padding-bottom: round(nearest, clamp(4rem, 7vw, 7rem), 4px);
+  }
+
+  .not-found-search {
+    display: grid;
+    gap: 0.5rem;
+    max-width: var(--measure);
+  }
+
+  .not-found-search label {
+    color: rgb(var(--color-text-muted));
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: var(--leading-normal);
+  }
+
+  .not-found-search__field {
+    position: relative;
+    color: rgb(var(--color-text-muted));
+  }
+
+  .not-found-search__field svg {
+    position: absolute;
+    top: 50%;
+    left: 1rem;
+    transform: translateY(-50%);
+  }
+
+  .not-found-search input {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 3.25rem;
+    padding: 0 1rem 0 3rem;
+    border: 1px solid rgb(var(--color-text-muted) / 0.6);
+    border-radius: var(--radius-md);
+    background: rgb(var(--color-bg-alt));
+    color: rgb(var(--color-text));
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: var(--leading-normal);
+    box-shadow: none;
+  }
+
+  .not-found-search input::placeholder {
+    color: rgb(var(--color-text-muted));
+    opacity: 1;
+  }
+
+  .not-found-search input:focus {
+    border-color: rgb(var(--color-accent));
+    box-shadow: none;
+  }
+
+  .not-found-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+  }
+
+  .not-found-links a,
+  .not-found-es a {
+    color: rgb(var(--color-accent));
+    font-family: var(--font-sans);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: rgb(var(--color-accent) / 0.35);
+    text-underline-offset: 0.2em;
+  }
+
+  .not-found-links a {
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    font-size: 1.125rem;
+  }
+
+  .not-found-links a:hover,
+  .not-found-es a:hover {
+    color: rgb(var(--color-accent-hover));
+    text-decoration-color: currentColor;
+  }
+
+  .not-found-es {
+    margin: 0;
+    color: rgb(var(--color-text-muted));
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: var(--leading-relaxed);
+  }
+</style>

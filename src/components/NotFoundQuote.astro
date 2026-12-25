@@ -3,7 +3,7 @@
  * Random quote for the 404 page. The pool is baked into the page at build
  * time and picked in the browser, so a missing page never waits on (or fails
  * on) a server function.
- * Visual language: left-border callout + topic chips.
+ * Visual language: a plain pull-quote under the 404's ways back in; no box.
  */
 import { PREFERRED_TAGS } from '../data/tagVocabulary';
 import { getTagFamily } from '../data/tagFamilies';
@@ -27,16 +27,10 @@ const quotes = quotesData.quotes.map((q) => ({
 }));
 ---
 
-<section
-  class="not-found-quote not-prose theme-transition mt-6 rounded-md border border-l-4 border-[rgb(var(--color-border))] border-l-[rgb(var(--color-primary))] bg-[rgb(var(--color-bg-alt))]/60 shadow-xs md:mt-8"
-  aria-labelledby="nfq-label"
->
-  <div class="px-4 py-5 md:px-6 md:py-6">
-    <p
-      id="nfq-label"
-      class="text-body-muted mb-4 font-mono text-xs font-semibold tracking-[0.12em] uppercase"
-    >
-      From the archive
+<section class="not-found-quote not-prose" aria-labelledby="nfq-label">
+  <div>
+    <p id="nfq-label" class="text-body-muted mt-0 mb-3 font-sans text-sm font-semibold">
+      While you're here, a line from the archive
     </p>
 
     <div id="nfq-content">
@@ -48,7 +42,7 @@ const quotes = quotesData.quotes.map((q) => ({
           <cite id="nfq-author">Marcus Aurelius</cite>
           <span id="nfq-work" class="nfq-work hidden"></span>
         </footer>
-        <p id="nfq-source-wrap" class="nfq-source-wrap hidden">
+        <p id="nfq-source-wrap" class="nfq-source-wrap hidden not-italic">
           <a
             id="nfq-source-link"
             href="#"
@@ -59,10 +53,7 @@ const quotes = quotesData.quotes.map((q) => ({
         </p>
       </blockquote>
 
-      <div
-        id="nfq-themes-wrap"
-        class="mt-5 hidden border-t border-[rgb(var(--color-border))]/80 pt-5"
-      >
+      <div id="nfq-themes-wrap" class="mt-5 hidden">
         <p class="text-body-muted mt-0 mb-2 text-xs font-semibold tracking-wider uppercase">
           Related topics
         </p>
@@ -136,11 +127,17 @@ const quotes = quotesData.quotes.map((q) => ({
     padding: 0;
   }
 
+  .not-found-quote {
+    max-width: var(--measure);
+    margin-top: 1.5rem;
+  }
+
   .not-found-quote .nfq-quote-text {
     margin: 0 0 1rem;
     font-family: var(--font-heading);
     font-size: clamp(1.25rem, 2.5vw, 1.75rem);
-    font-weight: 600;
+    font-style: italic;
+    font-weight: 500;
     line-height: var(--leading-snug);
     letter-spacing: -0.02em;
     color: rgb(var(--color-text));

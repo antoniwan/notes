@@ -9,6 +9,25 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.20.0] — 2026-12-25
+
+The approved mocks from the interface smoothing pass (design canvas, 2026-12-23), built. No post text changed.
+
+### Changed
+
+- Home: the two lead highlights finally show as designed (a tall 4:5 card and a square one, with their full descriptions). A specificity tie with PostCard had hidden that layout since it was written.
+- Tag pages are subject pages like category pages: "← Every topic", an italic subtitle, one plain count line, a Writings heading over the shared 1–2–3 column grid on `--grid-gap`, and Related topics as its own section. No boxes, no fake controls.
+- Series pages list parts as rows (image beside the words) instead of full-width posters, with room above the footer and a sans "Part" label.
+- The 404 page has ways back in: a search field (to Browse), links to Browse, Archive, Field Guide and Home, the archive quote as a plain pull-quote (no marigold box), and a line for Spanish readers.
+- Phone and tablet search opens as a full sheet with Cancel and a "See all results in Browse" row, instead of a panel floating over the article.
+- Field Guide entries: body text in Source Serif at one size for paragraphs and lists; on phones and tablets the topic's other entries sit as an italic line under the byline; the date no longer breaks.
+- Back to top is quiet: page-colored, a hairline, a purple arrow, 44px.
+
+### Fixed
+
+- Archive's side-by-side cards now get their intended 4-line description and alignment (same specificity tie).
+- `astro check` crashed after the Astro 7.5 bump (#132) because a beta `@emnapi/runtime` paired with an older `@emnapi/core`; a scoped pnpm override restores it.
+
 ## [7.19.0] — 2026-12-23
 
 Interface smoothing pass (four parallel audits: site chrome, post reading, home and listings, Field Guide). Bug and rule fixes only; the bigger visual proposals wait for mocks. No post text changed.
