@@ -7,6 +7,11 @@ description: >-
 pubDate: '2024-07-24T16:21:33.037Z'
 language:
   - en
+heroImage: /images/2024/conquering-imposter-syndrome-with-evidence-based-journaling.avif
+imageAlt: >-
+  An open golden notebook glows against a dark indigo sky, its ruled pages
+  filled with tidy rows of gold dots as a thin trail of gold specks drifts down
+  onto the right-hand page
 category:
   - integration-growth
   - psychology

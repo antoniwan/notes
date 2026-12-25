@@ -6,6 +6,10 @@ description: >-
 pubDate: '2024-05-14'
 language:
   - en
+heroImage: /images/2024/on-limits-growth-and-the-meaning-of-my-life.avif
+imageAlt: >-
+  A golden ladder rises from a dark hill into a starry indigo sky, its upper
+  rungs dissolving into scattered gold and purple dots
 category:
   - integration-growth
   - psychology

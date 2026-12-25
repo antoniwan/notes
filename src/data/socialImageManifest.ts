@@ -9,9 +9,29 @@ export const SOCIAL_IMAGE_MANIFEST: Record<string, string> = {
   '/images/1_wjEXa_8z9DI8Wq4zMCBqig.png': '/social/images/1_wjEXa_8z9DI8Wq4zMCBqig-social.jpg',
   '/images/2023/eres-magia.avif': '/social/images/2023/eres-magia-social.jpg',
   '/images/2024/carrot-cake-portions.avif': '/social/images/2024/carrot-cake-portions-social.jpg',
+  '/images/2024/conquering-imposter-syndrome-with-evidence-based-journaling.avif':
+    '/social/images/2024/conquering-imposter-syndrome-with-evidence-based-journaling-social.jpg',
   '/images/2024/learning-construction-self.avif':
     '/social/images/2024/learning-construction-self-social.jpg',
+  '/images/2024/note-to-self-on-being-a-conscious-parent.avif':
+    '/social/images/2024/note-to-self-on-being-a-conscious-parent-social.jpg',
+  '/images/2024/note-to-self-to-be-or-what-not-to-be.avif':
+    '/social/images/2024/note-to-self-to-be-or-what-not-to-be-social.jpg',
+  '/images/2024/on-feeling-overpowered.avif':
+    '/social/images/2024/on-feeling-overpowered-social.jpg',
+  '/images/2024/on-limits-growth-and-the-meaning-of-my-life.avif':
+    '/social/images/2024/on-limits-growth-and-the-meaning-of-my-life-social.jpg',
+  '/images/2024/on-overcoming-analysis-paralysis.avif':
+    '/social/images/2024/on-overcoming-analysis-paralysis-social.jpg',
+  '/images/2024/reflections-from-a-tough-weekend.avif':
+    '/social/images/2024/reflections-from-a-tough-weekend-social.jpg',
+  '/images/2024/some-books-for-self-transcendence.avif':
+    '/social/images/2024/some-books-for-self-transcendence-social.jpg',
+  '/images/2024/some-notes-on-overcoming-emotional-pain.avif':
+    '/social/images/2024/some-notes-on-overcoming-emotional-pain-social.jpg',
   '/images/2025/broken-signals.avif': '/social/images/2025/broken-signals-social.jpg',
+  '/images/2025/forging-stronghand-terminal.avif':
+    '/social/images/2025/forging-stronghand-terminal-social.jpg',
   '/images/2025/hands-touching-each-other.avif':
     '/social/images/2025/hands-touching-each-other-social.jpg',
   '/images/2025/intelligence-burn.avif': '/social/images/2025/intelligence-burn-social.jpg',
@@ -19,11 +39,17 @@ export const SOCIAL_IMAGE_MANIFEST: Record<string, string> = {
     '/social/images/2025/intelligence-burns-conversation-social.jpg',
   '/images/2025/light-and-shadow.avif': '/social/images/2025/light-and-shadow-social.jpg',
   '/images/2025/line-on-sand.avif': '/social/images/2025/line-on-sand-social.jpg',
+  '/images/2025/my-mental-health-routine-unfiltered.avif':
+    '/social/images/2025/my-mental-health-routine-unfiltered-social.jpg',
   '/images/2025/on-doom-scrolling.avif': '/social/images/2025/on-doom-scrolling-social.jpg',
   '/images/2025/shadows.avif': '/social/images/2025/shadows-social.jpg',
   '/images/2025/the-prometheus-problem.avif':
     '/social/images/2025/the-prometheus-problem-social.jpg',
+  '/images/2025/toddler-internet-safety.avif':
+    '/social/images/2025/toddler-internet-safety-social.jpg',
   '/images/2025/trillion.avif': '/social/images/2025/trillion-social.jpg',
+  '/images/2025/why-i-built-buildssoftware-and-what-im-building-next.avif':
+    '/social/images/2025/why-i-built-buildssoftware-and-what-im-building-next-social.jpg',
   '/images/2026/alphas.avif': '/social/images/2026/alphas-social.jpg',
   '/images/2026/am-i-a-witch.avif': '/social/images/2026/am-i-a-witch-social.jpg',
   '/images/2026/arepas-de-calabaza.avif': '/social/images/2026/arepas-de-calabaza-social.jpg',

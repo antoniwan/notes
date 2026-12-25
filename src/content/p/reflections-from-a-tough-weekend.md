@@ -7,6 +7,11 @@ description: >-
 pubDate: '2024-05-14'
 language:
   - en
+heroImage: /images/2024/reflections-from-a-tough-weekend.avif
+imageAlt: >-
+  A winding line of gold stepping stones leads across a dark field speckled with
+  purple toward a single small point of warm light glowing on the horizon under
+  a starry indigo sky
 category:
   - integration-growth
   - psychology

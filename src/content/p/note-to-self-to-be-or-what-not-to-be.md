@@ -6,6 +6,11 @@ description: >-
 pubDate: '2024-05-31T15:55:06.032Z'
 language:
   - en
+heroImage: /images/2024/note-to-self-to-be-or-what-not-to-be.avif
+imageAlt: >-
+  A glowing gold orb circled by faint gold rings sits on the left of a dark
+  indigo sky, while a cloud of small purple dots on the right thins out and
+  fades away toward the edge
 category:
   - metaspace
   - integration-growth

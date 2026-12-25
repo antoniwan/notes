@@ -6,6 +6,11 @@ description: >-
 pubDate: '2024-12-04T15:25:09.221Z'
 language:
   - en
+heroImage: /images/2024/on-overcoming-analysis-paralysis.avif
+imageAlt: >-
+  A tangled purple scribble on the left unwinds into a single smooth gold line
+  that runs to a glowing gold point ringed by faint circles, continuing onward
+  as a trail of fading dots
 category:
   - psychology
   - systems-strategy

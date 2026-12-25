@@ -6,6 +6,10 @@ description: >-
 pubDate: '2024-05-24'
 language:
   - en
+heroImage: /images/2024/some-books-for-self-transcendence.avif
+imageAlt: >-
+  Five books stacked offset like stair steps, their cream page edges catching
+  the light, climb toward a glowing gold orb in a starry indigo sky
 category:
   - learning-projects
   - integration-growth

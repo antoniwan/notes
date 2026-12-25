@@ -8,6 +8,11 @@ description: >-
 pubDate: 2025-05-01T00:00:00.000Z
 language:
   - en
+heroImage: /images/2025/toddler-internet-safety.avif
+imageAlt: >-
+  A small gold seedling with two leaves grows under a clear glass bell jar on a
+  gold base, surrounded by a dense field of purple and gold dots that stay
+  outside the glass
 category:
   - parenting
   - systems-strategy

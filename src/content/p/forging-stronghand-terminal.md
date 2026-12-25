@@ -7,6 +7,11 @@ description: >-
 pubDate: '2025-04-28'
 language:
   - en
+heroImage: /images/2025/forging-stronghand-terminal.avif
+imageAlt: >-
+  A gold-outlined anvil holds a glowing bar of hot metal as a spray of gold
+  sparks rises into a dark indigo night, with purple and gold dots scattered
+  along the ground
 category:
   - diy-creation
   - systems-strategy

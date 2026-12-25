@@ -6,6 +6,10 @@ description: >-
 pubDate: '2024-05-01'
 language:
   - en
+heroImage: /images/2024/some-notes-on-overcoming-emotional-pain.avif
+imageAlt: >-
+  Purple rain streaks across a dark indigo night onto a small two-leaf gold
+  sprout glowing above a speckled ground, with faint ripples where drops land
 category:
   - integration-growth
   - parenting

@@ -6,6 +6,10 @@ description: >-
 pubDate: '2024-05-29T14:41:25.408Z'
 language:
   - en
+heroImage: /images/2024/on-feeling-overpowered.avif
+imageAlt: >-
+  A balanced stack of six smooth gold stones glows softly against a deep indigo
+  night, above a ground of scattered purple and gold dots
 category:
   - integration-growth
   - psychology

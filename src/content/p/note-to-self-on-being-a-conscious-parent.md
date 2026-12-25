@@ -6,6 +6,11 @@ description: >-
 pubDate: '2024-05-05'
 language:
   - en
+heroImage: /images/2024/note-to-self-on-being-a-conscious-parent.avif
+imageAlt: >-
+  A tall gold candle and a smaller gold candle stand side by side against a dark
+  indigo night, with an arc of tiny gold sparks carrying the flame from the tall
+  candle to the small one
 category:
   - parenting
   - integration-growth

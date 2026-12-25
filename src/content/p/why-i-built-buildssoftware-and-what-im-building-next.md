@@ -6,6 +6,11 @@ description: >-
 pubDate: '2025-04-30T18:11:38.423Z'
 language:
   - en
+heroImage: /images/2025/why-i-built-buildssoftware-and-what-im-building-next.avif
+imageAlt: >-
+  A small gold-outlined brick cottage stands alone on a dark hill at night, its
+  window and open door glowing warmly as embers drift up from the chimney into a
+  sky of purple stars
 category:
   - systems-strategy
   - learning-projects
