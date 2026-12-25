@@ -1,9 +1,9 @@
 ---
 title: Briefly, on the Tao
 description: >-
-  A quote in my morning coffee books told me that the further I search the less
-  I know, so I went and checked the Chinese, found it was not quite Lao Tzu, and
-  spent the rest of the day proving its point.
+  A Lao Tzu quote in my morning books said the more I search the less I know, so
+  I checked the Chinese, found it wasn't quite his, and spent the day proving
+  it.
 pubDate: '2026-09-15T09:40:00-04:00'
 language:
   - en

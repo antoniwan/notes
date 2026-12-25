@@ -1,9 +1,9 @@
 ---
 title: Why Creating a Life Statement Has Helped Me So Much
 description: >-
-  After my daughter was born, I noticed a gap between the "family first" man
-  I thought I was and where my time actually went. Writing a personal
-  mission statement is how I closed it.
+  After my daughter was born, I saw a gap between the "family first" man I
+  thought I was and where my time went. Writing a mission statement helped me
+  close it.
 pubDate: '2024-04-27T08:50:00.000Z'
 language:
   - en

@@ -1,9 +1,9 @@
 ---
 title: The Rhythm of Grief - Summer Days and Letting Go
 description: >-
-  A reflection on the profound grief that accompanies co-parenting transitions,
-  the deepening love that makes goodbyes harder, and finding strength through
-  the rhythm of seasonal separation.
+  On the grief that comes with co-parenting transitions, the deepening love that
+  makes goodbyes harder, and finding strength in the rhythm of summer
+  separation.
 pubDate: '2025-08-23T11:20:00-04:00'
 language:
   - en

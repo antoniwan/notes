@@ -1,9 +1,8 @@
 ---
 title: 'The Underrated Superfood: Why Beef Heart Should Be on Your Plate'
 description: >-
-  Nutritional comparison of beef heart with common meats, showing its iron, B12,
-  zinc, and CoQ10 content. Includes cooking methods and ways to add it to your
-  diet.
+  Beef heart compared with chicken, salami and ham for iron, B12, zinc and
+  CoQ10, plus a few cooking methods and simple ways to add it to your meals.
 pubDate: '2025-05-01T16:45:00.000Z'
 language:
   - en

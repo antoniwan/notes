@@ -1,10 +1,9 @@
 ---
 title: 'The Paradox of Modernity: Progress Without Peace'
 description: >-
-  We are living in the most advanced moment in human history. And yet, we are
-  also arguably the most confused, alienated, addicted, manipulated, and
-  emotionally starved generation ever to exist. This is the paradox I cannot
-  stop thinking about.
+  The most advanced moment in history, and maybe the most alienated,
+  manipulated, emotionally starved generation yet. A paradox I can't stop
+  thinking about.
 pubDate: '2025-07-16T20:00:00.000Z'
 language:
   - en

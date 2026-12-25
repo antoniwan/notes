@@ -1,7 +1,8 @@
 ---
 title: Love Is the Final Revolution
 description: >-
-  After nearly losing myself to global chaos, I found the most radical act isn't outrage — it's love. A reflection on politics, fear, and why building a home rooted in kindness may be the ultimate rebellion.
+  After nearly losing myself to the world's chaos, I found the most radical act
+  might be love. On politics, fear, and building a home rooted in kindness.
 pubDate: '2025-08-13T12:20:00.000Z'
 language:
   - en

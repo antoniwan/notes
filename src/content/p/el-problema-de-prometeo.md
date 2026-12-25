@@ -1,7 +1,9 @@
 ---
 title: El Problema de Prometeo
 description: >-
-  Un examen de cómo las empresas de IA se posicionan como el Prometeo moderno mientras despliegan sistemas implicados en muertes de adolescentes, externalizan consecuencias y operan como cajas negras en infraestructura crítica. Esto no es sobre superinteligencia futura, es sobre lo que está pasando ahora mismo.
+  Las empresas de IA se venden como el Prometeo moderno mientras sus sistemas
+  están implicados en muertes de jóvenes y operan como cajas negras. Esto es
+  ahora.
 pubDate: 2025-12-16T19:00:00.000Z
 heroImage: /images/2025/the-prometheus-problem.avif
 language:

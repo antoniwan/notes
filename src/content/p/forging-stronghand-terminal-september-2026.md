@@ -1,9 +1,8 @@
 ---
 title: "Forging the 'Stronghand' Terminal — September 2026 Update"
 description: >-
-  Sixteen months after building an elaborate Windows terminal, almost none of it
-  is left. What sixteen months of actual usage revealed about this machine, and
-  the small setup that survived.
+  Sixteen months after I built an elaborate Windows terminal, almost none of it
+  is left. What real use taught me, and the small setup that stayed.
 pubDate: '2026-09-08T12:00:00.000Z'
 language:
   - en

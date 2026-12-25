@@ -1,9 +1,8 @@
 ---
 title: Good Sheep
 description: >-
-  How we've been conditioned to love our own systematic exploitation - from
-  theme parks to algorithmic playlists, we pay premium prices to be herded
-  through corporate processing systems while calling it freedom.
+  From theme park lines to algorithmic playlists, a look at how we pay premium
+  prices to be herded through corporate systems and learn to call it freedom.
 pubDate: '2025-08-03T17:25:00.000Z'
 language:
   - en

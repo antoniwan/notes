@@ -4,8 +4,8 @@ title: >-
   (4–8)
 description: >-
   Una guía para madres y padres sobre cómo responder a la curiosidad sexual
-  infantil con respuestas apropiadas para cada edad y un lenguaje que protege.
-  Basada en la teoría del apego y la psicología del desarrollo.
+  infantil con respuestas para cada edad y un lenguaje que protege, desde el
+  apego.
 pubDate: '2025-05-06T16:30:00.000Z'
 language:
   - es
