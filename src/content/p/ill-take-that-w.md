@@ -8,10 +8,11 @@ language:
   - en
 heroImage: /images/2026/ill-take-that-w.avif
 imageAlt: >-
-  An empty wooden lectern with a brass seal, a gooseneck microphone and a page
-  of a speech left on top stands in a soft gold spotlight on a dark purple
-  stage, while hundreds of small gold and lavender lights fill the floor around
-  it like a crowd that stayed after the speaker left
+  A hand-drawn wooden lectern stands off-center in a slanting gold spotlight on
+  a dark purple stage, its small microphone bent toward the audience, while the
+  pages of a speech blow off the top and drift down onto a floor of streaking
+  gold and lavender lights that gather around them, and one small light stands
+  alone in the spotlight beside the lectern
 category:
   - politics
   - culture

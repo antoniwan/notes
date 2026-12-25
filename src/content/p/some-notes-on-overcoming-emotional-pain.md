@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2024/some-notes-on-overcoming-emotional-pain.avif
 imageAlt: >-
-  Rain falls on a still pond at night where a lantern glows on a wet shore
-  stone, its gold reflection shimmering across the water and the ripples nearest
-  the light turning gold, while a small paper boat drifts nearby
+  A large brass lantern glows on a wet stone at the edge of a rain-lashed pond
+  at night, an empty cicada shell clinging to its glass, while wind drives
+  sheets of rain across the water and the lantern's gold light spills over the
+  ripples
 category:
   - integration-growth
   - parenting

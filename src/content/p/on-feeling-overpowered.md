@@ -8,9 +8,9 @@ language:
   - en
 heroImage: /images/2024/on-feeling-overpowered.avif
 imageAlt: >-
-  A cairn of six textured gold-lit stones stands on a rocky knoll above a misty
-  violet valley at dusk, with small pebbles at its base and fireflies drifting
-  under a starry sky
+  A cairn of gold-lit stones stands on a tilted hillside in a strong wind, an
+  egg wobbling on its top stone, as gold dust streams off the stack toward the
+  right beneath a brushy violet sky and a low sun setting on the ridge
 category:
   - integration-growth
   - psychology

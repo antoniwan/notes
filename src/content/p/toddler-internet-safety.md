@@ -10,9 +10,10 @@ language:
   - en
 heroImage: /images/2025/toddler-internet-safety.avif
 imageAlt: >-
-  A small gold seedling in a clay pot grows under a glass bell jar on a wooden
-  table, while streams of purple and gold specks flow past and part around the
-  glass, and a child's stacking-ring toy stands nearby
+  A glowing seedling in a chipped clay pot sits under a glass bell jar smudged
+  with two small fingerprints, while a swirling flood of violet and gold streaks
+  parts around the glass and a stacking-ring toy, stacked largest ring on top,
+  leans on the tilted table nearby
 category:
   - parenting
   - systems-strategy

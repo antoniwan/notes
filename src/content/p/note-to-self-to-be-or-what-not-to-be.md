@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2024/note-to-self-to-be-or-what-not-to-be.avif
 imageAlt: >-
-  A calm gold full moon shines over still water and lays a path of light toward
-  reeds and stones in the foreground, while a dark purple storm front breaks
-  apart and drifts away to the right
+  A large gold moon hangs low over a lake on a tilted horizon and lays a broken
+  path of light across the water, where a small corked glass bottle with a
+  rolled note inside floats on its side while a dark scribbled storm in the
+  upper left frays apart into wind-blown violet streaks
 category:
   - metaspace
   - integration-growth

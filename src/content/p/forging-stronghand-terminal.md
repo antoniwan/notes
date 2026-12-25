@@ -9,10 +9,10 @@ language:
   - en
 heroImage: /images/2025/forging-stronghand-terminal.avif
 imageAlt: >-
-  A dark iron anvil on a tree stump holds a glowing bar of hot metal that throws
-  up a spray of gold sparks, with tongs and a hammer leaning against the stump,
-  a forge glowing in the brick wall behind, and a starry arched window to the
-  right
+  A huge dark anvil in a tilted, hand-painted smithy holds a white-hot bar
+  beneath a raised hammer, its sparks swirling to the right and settling into
+  neat gold lines that end in a glowing cursor block, while a small paper boat
+  burns on the floor
 category:
   - diy-creation
   - systems-strategy

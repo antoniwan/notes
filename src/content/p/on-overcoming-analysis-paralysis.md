@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2024/on-overcoming-analysis-paralysis.avif
 imageAlt: >-
-  On a lamplit desk, a tangled violet ink scribble on dark lined paper unwinds
-  into one gold ink line that ends at the nib of a resting fountain pen, beside
-  a gold ink bottle and a crumpled ball of paper
+  On a tilted desk, a furious violet scribble fills a sheet of lined paper until
+  one gold ink line escapes it, crosses the page, and turns into small gold
+  footprints walking off the edge onto the wood, beside a dropped fountain pen
+  and a spilled ink bottle
 category:
   - psychology
   - systems-strategy

@@ -8,10 +8,10 @@ language:
   - en
 heroImage: /images/2025/why-i-built-buildssoftware-and-what-im-building-next.avif
 imageAlt: >-
-  A small brick workshop with a shingled roof sits on a hilltop under a full
-  moon, its open door and window glowing warmly to show a workbench and hanging
-  tools inside, with a stone path winding down the hill, a woodpile by the wall,
-  and embers drifting from the chimney
+  A tiny lit brick workshop on a windswept hilltop sends a long ribbon of ember-
+  filled smoke across the night sky past the moon, with a half-built timber
+  frame, a ladder and a flapping tarp beside it and a small wolf asleep in the
+  gold light of the open doorway
 category:
   - systems-strategy
   - learning-projects

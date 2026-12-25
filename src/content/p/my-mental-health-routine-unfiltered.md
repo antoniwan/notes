@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2025/my-mental-health-routine-unfiltered.avif
 imageAlt: >-
-  A gold sun rises between misty hills over a still lake, ringed by an arc of
-  thirteen glowing gold beads on a thread, its light rippling across the water
-  toward dark grassy banks dotted with dew
+  A huge gold sun rises over a tilted lake horizon under swirling brushstroke
+  skies as a frayed thread of thirteen gold beads whips through the wind, while
+  bare footprints in dewy grass lead to the water past a pair of abandoned
+  headphones
 category:
   - integration-growth
   - psychology

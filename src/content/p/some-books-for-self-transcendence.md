@@ -8,10 +8,10 @@ language:
   - en
 heroImage: /images/2024/some-books-for-self-transcendence.avif
 imageAlt: >-
-  Five leather- and cloth-bound books in violet, plum and bronze are stacked
-  offset like a staircase on a desk, their cream page edges and raised spine
-  bands catching a warm light glowing in the night sky above, with a gold ribbon
-  bookmark hanging from one
+  A tall, leaning stack of violet, plum and bronze books rises on the right of a
+  windy night sky, its top book open and shedding pages that swirl up toward a
+  glowing light and break into gold flecks, with a pair of folded reading
+  glasses left on one of the lower books
 category:
   - learning-projects
   - integration-growth

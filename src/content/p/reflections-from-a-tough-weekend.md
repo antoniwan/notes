@@ -9,9 +9,9 @@ language:
   - en
 heroImage: /images/2024/reflections-from-a-tough-weekend.avif
 imageAlt: >-
-  A winding path of mottled stepping stones, lit gold from behind, crosses a
-  misty night meadow and a small stream toward a single lantern glowing on a
-  distant rise under a starry indigo sky
+  Wet gold-lit stepping stones curve through a windswept, rain-streaked meadow
+  and across a swollen stream toward a small lantern glowing on a distant rise,
+  with a snail on one of the nearest stones heading the same way
 category:
   - integration-growth
   - psychology

@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2024/note-to-self-on-being-a-conscious-parent.avif
 imageAlt: >-
-  A tall, dripping candle in a brass chamberstick passes its flame along a faint
-  trail of sparks to a small new candle on a wooden table, with a spent match
-  trailing smoke nearby and a moonlit window in the dark background
+  A tall, crooked candle dripping wax over its brass holder sends a curling gust
+  of gold sparks across a tilted wooden table to a small new candle that leans
+  the same crooked way, with a spent match and a wooden spoon nearby against a
+  hazy violet wall
 category:
   - parenting
   - integration-growth

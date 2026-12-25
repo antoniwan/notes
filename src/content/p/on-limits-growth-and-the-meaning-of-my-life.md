@@ -8,9 +8,10 @@ language:
   - en
 heroImage: /images/2024/on-limits-growth-and-the-meaning-of-my-life.avif
 imageAlt: >-
-  A wooden ladder with gold fittings stands on a grassy hilltop at night beside
-  a small lantern, its top rungs breaking into gold sparks that rise and become
-  stars over layered violet hills
+  A small wooden ladder leans on a dark hillside under a vast night sky, its top
+  coming apart into a river of gold sparks that arcs across the sky and cools
+  into violet stars, with a bitten pear resting on one rung and a tiny lantern
+  at its foot
 category:
   - integration-growth
   - psychology
