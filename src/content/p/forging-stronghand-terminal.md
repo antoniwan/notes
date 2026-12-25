@@ -7,6 +7,12 @@ description: >-
 pubDate: '2025-04-28'
 language:
   - en
+heroImage: /images/2025/forging-stronghand-terminal.avif
+imageAlt: >-
+  A huge dark anvil in a tilted, hand-painted smithy holds a white-hot bar
+  beneath a raised hammer, its sparks swirling to the right and settling into
+  neat gold lines that end in a glowing cursor block, while a small paper boat
+  burns on the floor
 category:
   - diy-creation
   - systems-strategy

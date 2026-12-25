@@ -6,6 +6,12 @@ description: >-
 pubDate: '2025-04-21T00:26:07.406Z'
 language:
   - en
+heroImage: /images/2025/my-mental-health-routine-unfiltered.avif
+imageAlt: >-
+  A huge gold sun rises over a tilted lake horizon under swirling brushstroke
+  skies as a frayed thread of thirteen gold beads whips through the wind, while
+  bare footprints in dewy grass lead to the water past a pair of abandoned
+  headphones
 category:
   - integration-growth
   - psychology

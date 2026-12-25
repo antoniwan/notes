@@ -6,6 +6,12 @@ description: >-
 pubDate: '2025-04-30T18:11:38.423Z'
 language:
   - en
+heroImage: /images/2025/why-i-built-buildssoftware-and-what-im-building-next.avif
+imageAlt: >-
+  A tiny lit brick workshop on a windswept hilltop sends a long ribbon of ember-
+  filled smoke across the night sky past the moon, with a half-built timber
+  frame, a ladder and a flapping tarp beside it and a small wolf asleep in the
+  gold light of the open doorway
 category:
   - systems-strategy
   - learning-projects

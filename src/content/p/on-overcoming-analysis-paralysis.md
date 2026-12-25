@@ -6,6 +6,12 @@ description: >-
 pubDate: '2024-12-04T15:25:09.221Z'
 language:
   - en
+heroImage: /images/2024/on-overcoming-analysis-paralysis.avif
+imageAlt: >-
+  On a tilted desk, a furious violet scribble fills a sheet of lined paper until
+  one gold ink line escapes it, crosses the page, and turns into small gold
+  footprints walking off the edge onto the wood, beside a dropped fountain pen
+  and a spilled ink bottle
 category:
   - psychology
   - systems-strategy

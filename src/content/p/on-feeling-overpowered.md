@@ -6,6 +6,11 @@ description: >-
 pubDate: '2024-05-29T14:41:25.408Z'
 language:
   - en
+heroImage: /images/2024/on-feeling-overpowered.avif
+imageAlt: >-
+  A cairn of gold-lit stones stands on a tilted hillside in a strong wind, an
+  egg wobbling on its top stone, as gold dust streams off the stack toward the
+  right beneath a brushy violet sky and a low sun setting on the ridge
 category:
   - integration-growth
   - psychology

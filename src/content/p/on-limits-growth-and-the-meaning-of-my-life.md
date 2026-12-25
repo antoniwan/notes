@@ -6,6 +6,12 @@ description: >-
 pubDate: '2024-05-14'
 language:
   - en
+heroImage: /images/2024/on-limits-growth-and-the-meaning-of-my-life.avif
+imageAlt: >-
+  A small wooden ladder leans on a dark hillside under a vast night sky, its top
+  coming apart into a river of gold sparks that arcs across the sky and cools
+  into violet stars, with a bitten pear resting on one rung and a tiny lantern
+  at its foot
 category:
   - integration-growth
   - psychology

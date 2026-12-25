@@ -6,6 +6,12 @@ description: >-
 pubDate: '2024-05-05'
 language:
   - en
+heroImage: /images/2024/note-to-self-on-being-a-conscious-parent.avif
+imageAlt: >-
+  A tall, crooked candle dripping wax over its brass holder sends a curling gust
+  of gold sparks across a tilted wooden table to a small new candle that leans
+  the same crooked way, with a spent match and a wooden spoon nearby against a
+  hazy violet wall
 category:
   - parenting
   - integration-growth

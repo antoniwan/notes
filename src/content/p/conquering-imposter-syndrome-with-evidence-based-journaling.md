@@ -7,6 +7,12 @@ description: >-
 pubDate: '2024-07-24T16:21:33.037Z'
 language:
   - en
+heroImage: /images/2024/conquering-imposter-syndrome-with-evidence-based-journaling.avif
+imageAlt: >-
+  A glowing open journal sits tilted on a dark desk as its pages flip up in a
+  gust and its gold dots stream off the paper in a swirling trail toward a
+  bright star, beside a fountain pen, an ink blot topped with a gold dot, and a
+  mug wearing a crooked paper crown
 category:
   - integration-growth
   - psychology

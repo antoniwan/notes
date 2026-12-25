@@ -8,6 +8,12 @@ description: >-
 pubDate: 2025-05-01T00:00:00.000Z
 language:
   - en
+heroImage: /images/2025/toddler-internet-safety.avif
+imageAlt: >-
+  A glowing seedling in a chipped clay pot sits under a glass bell jar smudged
+  with two small fingerprints, while a swirling flood of violet and gold streaks
+  parts around the glass and a stacking-ring toy, stacked largest ring on top,
+  leans on the tilted table nearby
 category:
   - parenting
   - systems-strategy

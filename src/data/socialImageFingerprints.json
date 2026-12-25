@@ -37,13 +37,53 @@
       "sha256": "341aba6c62e994b719157e9585abf05b2a3bf50c81ddace2e3a34badda5f2a8d",
       "social": "/social/images/2024/carrot-cake-portions-social.jpg"
     },
+    "/images/2024/conquering-imposter-syndrome-with-evidence-based-journaling.avif": {
+      "sha256": "1fa261939ab3437134fddd209276055f88c600ad4e8a29230f39c4477db252e0",
+      "social": "/social/images/2024/conquering-imposter-syndrome-with-evidence-based-journaling-social.jpg"
+    },
     "/images/2024/learning-construction-self.avif": {
       "sha256": "ae484bd6d43f1f230979e2441e6931c13f7aaed2b458169285548002e1be3af1",
       "social": "/social/images/2024/learning-construction-self-social.jpg"
     },
+    "/images/2024/note-to-self-on-being-a-conscious-parent.avif": {
+      "sha256": "ff596c679be006328954e0f9e78a31e2f1ce01e3d37a2748e0955fa26163727e",
+      "social": "/social/images/2024/note-to-self-on-being-a-conscious-parent-social.jpg"
+    },
+    "/images/2024/note-to-self-to-be-or-what-not-to-be.avif": {
+      "sha256": "155d7e1f398ba1e54773ed2d6f1931c6de6c46b695538bc9bf58d7198976589c",
+      "social": "/social/images/2024/note-to-self-to-be-or-what-not-to-be-social.jpg"
+    },
+    "/images/2024/on-feeling-overpowered.avif": {
+      "sha256": "f83ab02c29c2e3c0b56fe064e2567bb12500961ea9b2663003d199c652ab3536",
+      "social": "/social/images/2024/on-feeling-overpowered-social.jpg"
+    },
+    "/images/2024/on-limits-growth-and-the-meaning-of-my-life.avif": {
+      "sha256": "d243fca63578b06e39a0756f5994470fa42ded3d32f3bfe5a2dce9a392f37cda",
+      "social": "/social/images/2024/on-limits-growth-and-the-meaning-of-my-life-social.jpg"
+    },
+    "/images/2024/on-overcoming-analysis-paralysis.avif": {
+      "sha256": "2400513169d5717193f12f32680a8631741c1ab75791cd515686a3b65ac8cc94",
+      "social": "/social/images/2024/on-overcoming-analysis-paralysis-social.jpg"
+    },
+    "/images/2024/reflections-from-a-tough-weekend.avif": {
+      "sha256": "e156313d44b34b8bc9331025ff7664271622d2a793a4ba59d70436346dafc0ba",
+      "social": "/social/images/2024/reflections-from-a-tough-weekend-social.jpg"
+    },
+    "/images/2024/some-books-for-self-transcendence.avif": {
+      "sha256": "987a79da63fc642424b93ba58b97274dc1013b23cc9008986e55c418a2442767",
+      "social": "/social/images/2024/some-books-for-self-transcendence-social.jpg"
+    },
+    "/images/2024/some-notes-on-overcoming-emotional-pain.avif": {
+      "sha256": "4dfce9eaf368a69fb5dc7cf61d96e6ee9199b76b0c69cff3b1a73f2e569bf175",
+      "social": "/social/images/2024/some-notes-on-overcoming-emotional-pain-social.jpg"
+    },
     "/images/2025/broken-signals.avif": {
       "sha256": "fb2e7434bda74a3a05ad385fb21cef4c0ccc477a7434ac5f67011203d235ff79",
       "social": "/social/images/2025/broken-signals-social.jpg"
+    },
+    "/images/2025/forging-stronghand-terminal.avif": {
+      "sha256": "55745c2c123c2134f3ea694e2af33a27df619d8560e68f3d5cf856cf8744e150",
+      "social": "/social/images/2025/forging-stronghand-terminal-social.jpg"
     },
     "/images/2025/hands-touching-each-other.avif": {
       "sha256": "229905cfbe31fe9cd33ef843e7aaea3cbc0fa90ef1ef90e11d5d72a61efcc422",
@@ -65,6 +105,10 @@
       "sha256": "b9c79e3b8c4d011b305c790b10795ae8d4b2ce58a71c7ffc7261d63ed5709a06",
       "social": "/social/images/2025/line-on-sand-social.jpg"
     },
+    "/images/2025/my-mental-health-routine-unfiltered.avif": {
+      "sha256": "4a1a215b595d70538e6fe2c340b3968a335ae259ff4a46f44b9cce632bd58921",
+      "social": "/social/images/2025/my-mental-health-routine-unfiltered-social.jpg"
+    },
     "/images/2025/on-doom-scrolling.avif": {
       "sha256": "56ebf28e23de0db29667e87a0efe4ed550ae97801cafda5a03851ff05c651c10",
       "social": "/social/images/2025/on-doom-scrolling-social.jpg"
@@ -77,9 +121,17 @@
       "sha256": "d1c55a171977da2f3ea0e36473253c51c131922a131e144b85101de3a73b850c",
       "social": "/social/images/2025/the-prometheus-problem-social.jpg"
     },
+    "/images/2025/toddler-internet-safety.avif": {
+      "sha256": "914ad599a8979157178a38ecf982a9d09b0430b0efabb37197ecba71faad4673",
+      "social": "/social/images/2025/toddler-internet-safety-social.jpg"
+    },
     "/images/2025/trillion.avif": {
       "sha256": "c837ece1b868709d02ec38fdcc12c40610bcd33d0dae321b876af9382c6d8e77",
       "social": "/social/images/2025/trillion-social.jpg"
+    },
+    "/images/2025/why-i-built-buildssoftware-and-what-im-building-next.avif": {
+      "sha256": "2b3a214a530f2c9bdebae81d046acfa6042867aa238249d08a46627cbbe8b661",
+      "social": "/social/images/2025/why-i-built-buildssoftware-and-what-im-building-next-social.jpg"
     },
     "/images/2026/alphas.avif": {
       "sha256": "a1e33e0e6a33adba50321be761a85927c8d1c9c4e1cf06b2bc34c32163b43806",
@@ -518,7 +570,7 @@
       "social": "/social/images/2026/if-i-separate-the-art-from-the-artist-social.jpg"
     },
     "/images/2026/ill-take-that-w.avif": {
-      "sha256": "2bf128dc649c8eb3a9c5b7853d775a17eef4a5d434ac891a0e41c328161ca3b9",
+      "sha256": "6b33072d2c49aaf4d8ea783f187b9863e9af40fb76f25139e801a9a45a526f0c",
       "social": "/social/images/2026/ill-take-that-w-social.jpg"
     },
     "/images/2026/in-my-feelings.avif": {

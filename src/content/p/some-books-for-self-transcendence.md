@@ -6,6 +6,12 @@ description: >-
 pubDate: '2024-05-24'
 language:
   - en
+heroImage: /images/2024/some-books-for-self-transcendence.avif
+imageAlt: >-
+  A tall, leaning stack of violet, plum and bronze books rises on the right of a
+  windy night sky, its top book open and shedding pages that swirl up toward a
+  glowing light and break into gold flecks, with a pair of folded reading
+  glasses left on one of the lower books
 category:
   - learning-projects
   - integration-growth
