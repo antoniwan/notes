@@ -9,6 +9,12 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.20.1] — 2026-12-26
+
+### Changed
+
+- Home's two lead highlights are back to the constrained 16:10 cards with a 3-line description; the tall 4:5 and 1:1 crops from 7.20.0 are gone, and the dead overrides behind them removed. `docs/design-system.md` now records the choice.
+
 ## [7.20.0] — 2026-12-25
 
 The approved mocks from the interface smoothing pass (design canvas, 2026-12-23), built. No post text changed.
