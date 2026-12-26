@@ -3,7 +3,7 @@ title: 'Disciplina sin drama'
 summary: 'Disciplinar es enseñar. Primero conecta con el niño, luego redirige.'
 language: es
 translationGroup: no-drama-discipline
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Daniel J. Siegel y Tina Payne Bryson, No-Drama Discipline (2014)'
 ---
 
@@ -17,7 +17,7 @@ Le pide a los padres tomar en cuenta la edad del niño, el desarrollo de su cere
 
 Conectar primero es lo más difícil para mí, porque mi instinto es arreglar la conducta de inmediato. Cuando me tiro al piso y conecto primero, redirigir toma una fracción del tiempo.
 
-Conozco el libro más por su resumen y sus reseñas que por una lectura detallada.
+En 2020 le dije a un colega que yo era demasiado fuerte y gritaba demasiado, y que este libro me ayudó a ser mucho más efectivo sin tener que levantar la voz. Le mandé una copia. Fue un libro que me cambió la vida. Lo cambió todo, y todavía lo hace.
 
 ## Para seguir
 

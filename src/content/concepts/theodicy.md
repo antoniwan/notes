@@ -3,15 +3,15 @@ title: 'Theodicy'
 summary: 'The attempt to explain why a good and all-powerful God would allow evil.'
 language: en
 translationGroup: theodicy
-revised: 2026-10-27
-origin: 'Stanford Encyclopedia of Philosophy, "The Problem of Evil"'
+revised: 2026-12-26
+origin: 'Gottfried Wilhelm Leibniz, Théodicée (1710); Stanford Encyclopedia of Philosophy, "The Problem of Evil"'
 ---
 
 ## What it is
 
 The problem of evil asks whether the suffering in the world counts as an argument against God: if God is all-powerful, all-knowing and wholly good, why is there evil?
 
-A theodicy answers by giving the reason: for each evil, it describes what would justify God in allowing it. A defense claims less. It only tries to show that God and evil aren't logically contradictory, without claiming to know God's actual reasons.
+Gottfried Wilhelm Leibniz coined the word in 1710, from the Greek for "God" and "justice." A theodicy answers by giving the reason: for each evil, it describes what would justify God in allowing it. A defense claims less. It only tries to show that God and evil aren't logically contradictory, without claiming to know God's actual reasons.
 
 ## How it shows up for me
 
