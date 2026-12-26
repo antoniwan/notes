@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## What it is
 
-Owning what's yours to answer for: your choices, your messes, and the people who depend on you. It also points forward. Responsibility isn't only cleaning up after the past, it's preparing for what comes next.
+There are two ways to get responsibility wrong. You can carry less than is yours, or you can carry everything, including what belongs to other people.
+
+Responsibility is owning what's yours to answer for: your choices, your messes, and the people who depend on you. It also points forward. Responsibility isn't only cleaning up after the past, it's preparing for what comes next.
+
+The second mistake is the sneaky one, because it looks like virtue. Taking on more than your share can feel generous. Often it's control, and it wears you out.
+
+Here's a question that cuts both ways: what are you carrying that isn't yours, and what's yours that you've left for someone else?
 
 Hans Jonas's _The Imperative of Responsibility_ (1979) argues for responsibility that looks forward, to what our actions will cause.
 

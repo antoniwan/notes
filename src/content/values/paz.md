@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Un estado asentado, por dentro y alrededor de ti, donde nada necesita arreglo ahora mismo.
+Por fin la casa se queda en silencio. No hay nada pendiente, nadie te necesita. Y al minuto ya estás buscando el celular.
+
+La paz es un estado asentado, por dentro y alrededor de ti, donde nada necesita arreglo ahora mismo. Para muchos de nosotros lo difícil no es encontrarla. Es quedarse en ella sin salir a buscar un problema.
+
+Eso no quiere decir que todo silencio sea bueno. A veces el silencio es solo una conversación que nadie quiere tener. La paz de verdad es la que puedes habitar porque no estás evitando nada.
+
+La próxima vez que todo se calme, fíjate cuánto tardas en buscar algo que hacer.
 
 Pascal escribió que nuestros problemas vienen de no poder quedarnos tranquilos solos en un cuarto. En un estudio de 2014 (Wilson y colegas), mucha gente prefirió un choque eléctrico leve a quince minutos a solas con sus pensamientos.
 

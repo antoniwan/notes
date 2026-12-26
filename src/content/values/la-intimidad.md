@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Para mí, la intimidad es la capacidad de estar cerca de alguien de verdad: confianza, comunicación, vulnerabilidad, paciencia y contención. A veces hasta significa darle espacio a la otra persona, porque el espacio puede ser parte de la cercanía, no su final.
+Puedes compartir una casa con alguien por años y nunca estar cerca de verdad. Y puedes estar cerca de alguien que ves dos veces al año.
+
+Para mí, la intimidad es la capacidad de estar cerca de alguien de verdad: confianza, comunicación, vulnerabilidad, paciencia y contención. Nada de eso llega solo. Se construye poco a poco, casi siempre en momentos pequeños.
+
+A veces hasta significa darle espacio a la otra persona, porque el espacio puede ser parte de la cercanía, no su final. Querer estar cerca de alguien no quiere decir que esa persona te deba su tiempo.
+
+Una pregunta para quedarse con ella: con la persona más cercana a ti, ¿cuándo fue la última vez que le dejaste ver algo que todavía no tenías resuelto?
 
 _Yo y tú_ de Martin Buber (1923) describe lo mismo: encontrarte con una persona entera, no como objeto ni como uso.
 

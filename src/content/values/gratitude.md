@@ -8,9 +8,15 @@ revised: 2026-12-26
 
 ## What it is
 
-Noticing what other people do for you, and telling them.
+Someone made your week a little easier. Maybe they covered for you, or remembered something you forgot, or just did their part without being asked. Did you tell them?
+
+Gratitude is noticing what other people do for you, and telling them. The feeling counts for less than the saying. And it matters most with the people you're having a hard time with, because that's when it's least expected.
+
+It can be misused. "Be grateful you have a job" is a way to shut down a fair complaint. Thanks shouldn't replace fairness.
 
 Cicero called gratitude the parent of all the other virtues, and Emmons and McCullough (2003) found that simple gratitude practices raised well-being.
+
+Who did something for you this week that you haven't named to them yet?
 
 ## How it shows up for me
 

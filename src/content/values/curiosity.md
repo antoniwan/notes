@@ -8,9 +8,13 @@ revised: 2026-12-26
 
 ## What it is
 
-Wanting to know how something works, why someone did what they did, or what happens if you try it another way. It's not the same as collecting information. Curiosity asks the next question and then goes and looks.
+Curiosity is easiest to lose right when you think you already know. That's the moment people stop looking.
+
+It's wanting to know how something works, why someone did what they did, or what happens if you try it another way. It's not the same as collecting information. Curiosity asks the next question and then goes and looks.
 
 George Loewenstein described curiosity as an information gap (1994): the itch of noticing something you don't know.
+
+When was the last time you changed your mind because you actually went and checked?
 
 ## How it shows up for me
 

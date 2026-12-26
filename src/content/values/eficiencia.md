@@ -8,9 +8,15 @@ revised: 2026-12-26
 
 ## Qué es
 
-Lograr el resultado con el menor desperdicio de tiempo, dinero o esfuerzo. En el trabajo y en los sistemas, es un regalo.
+Antes de acelerar algo, vale la pena preguntarte: ¿quiero que esto esté hecho, o quiero hacerlo?
+
+La eficiencia es lograr el resultado con el menor desperdicio de tiempo, dinero o esfuerzo. Cuando lo que importa es el resultado, en el trabajo, en un sistema, en una diligencia, es un regalo. Cuando lo que importa es el tiempo mismo, es un error. Una cena sin prisa, una caminata con un amigo, una conversación que se va por las ramas: terminar más rápido no es ganar.
+
+También corta para el otro lado. Ser lento donde la rapidez importa le gasta el tiempo a otra persona.
 
 Aristóteles separó el hacer, que busca un producto, del actuar, que vale por sí mismo. La eficiencia le pertenece al primero.
+
+¿Qué estás optimizando ahora mismo que nunca fue hecho para terminarse rápido?
 
 ## Cómo se ve en mí
 

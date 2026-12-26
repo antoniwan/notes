@@ -1,6 +1,6 @@
 ---
 title: 'Questions are the root of knowledge'
-summary: 'Every piece of human knowledge started as a question. Without questions there is no progress.'
+summary: 'Every piece of human knowledge started as a question, and the question matters most when you think you already know.'
 language: en
 translationGroup: questions-are-the-root-of-knowledge
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'learning'
 
 ## The belief
 
-The root of all human knowledge is questions. Every answer we have started as somebody asking something. Without questions there's no progress, and in a way, no humanity.
+When did you last ask a question about something you were sure of?
+
+Every answer we have started as somebody asking something. The root of all human knowledge is questions. Without them there's no progress, and in a way, no humanity. And the question matters most right when it feels unnecessary, when you think you already know.
+
+Pick one thing you've been certain about for years and ask it one more question. "How do I know that?" is a good place to start.
 
 ## Where it comes from
 

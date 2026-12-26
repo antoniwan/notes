@@ -8,9 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Pasar de pensar a hacer. Casi todo en la vida cambia porque alguien actuó, no porque alguien entendió.
+¿Qué llevas meses entendiendo y todavía no has hecho? Casi todos tenemos algo. Una llamada, un cambio, una conversación que ya sabemos que hace falta. Entenderlo una vez más no lo va a mover.
+
+La acción es pasar de saber a hacer. Casi todo en la vida cambia porque alguien actuó, no porque alguien entendió. Entender importa. Pero solo, no cambia nada.
 
 Aristóteles decía que nos volvemos justos haciendo actos justos: la virtud es una práctica, no una creencia (_Ética a Nicómaco_ II).
+
+Escoge el pedacito más pequeño de eso y hazlo hoy. Después fíjate en cómo lo hiciste, no solo en si lo hiciste.
 
 ## Cómo se ve en mí
 

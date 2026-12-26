@@ -9,11 +9,15 @@ topic: 'el trabajo'
 
 ## La creencia
 
-El feedback es rey en todo lo que hago. Traer a gente que sabe de un tema más que yo, y escuchar lo que piensan, halagador o no, positivo o negativo, siempre sube el nivel de lo que tocan.
+Alguien lee tu trabajo y te dice lo que tiene mal. Por como un minuto, todo en ti quiere explicarle por qué el equivocado es él.
+
+Deja pasar ese minuto, porque el feedback es rey. Traer a gente que sabe de un tema más que tú, y escuchar lo que piensan, halagador o no, positivo o negativo, siempre sube el nivel de lo que tocan. La crítica es el regalo. El minuto es el precio.
+
+¿Quién sabe más que tú sobre lo que estás haciendo ahora mismo? ¿Y por qué todavía no lo ha visto?
 
 ## De dónde viene
 
-Me lo enseñó el trabajo, una y otra vez. Algunos de los mejores saltos que he dado salieron de un solo comentario de un colega que vio algo que yo no veía. Últimamente estoy aprendiendo de compañeros más jóvenes y más viejos en el mismo trabajo, y sigo preguntándome qué cambió: ¿soy más sabio, o simplemente escucho mejor?
+Es rey en todo lo que hago, y me lo enseñó el trabajo, una y otra vez. Algunos de los mejores saltos que he dado salieron de un solo comentario de un colega que vio algo que yo no veía. Últimamente estoy aprendiendo de compañeros más jóvenes y más viejos en el mismo trabajo, y sigo preguntándome qué cambió: ¿soy más sabio, o simplemente escucho mejor?
 
 Las investigaciones de Anders Ericsson sobre práctica deliberada encontraron que mejorar requiere feedback específico, y John Stuart Mill argumentó en _Sobre la libertad_ que solo conoces tu postura cuando has oído la del otro lado.
 

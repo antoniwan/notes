@@ -8,7 +8,11 @@ revised: 2026-12-26
 
 ## What it is
 
-Knowing you're one person among many, and being able to laugh at yourself about it. The two go together: it's hard to be humble without humor, and humor without humility turns mean.
+When did you last laugh at yourself, and not at someone else?
+
+Humility is knowing you're one person among many, and that you might be the one who's wrong. Humor is what lets you hold that without getting defensive. The two go together: it's hard to be humble without humor, and humor without humility turns mean.
+
+There's a fake version of both. Putting yourself down so someone will rush to disagree isn't humility. It's fishing. The real thing is lighter than that. You can be wrong, say so, and still enjoy the rest of the day.
 
 Iris Murdoch defined humility as "selfless respect for reality." Socrates' only claim to wisdom was knowing that he didn't know.
 

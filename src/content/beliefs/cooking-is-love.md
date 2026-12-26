@@ -9,7 +9,11 @@ topic: 'cooking'
 
 ## The belief
 
-Cooking is love. If loving is living, and cooking is life, then cooking is love. You bring the family together with food: a snack, a cookie, something sweet. People grab a plate, sit at the table, and talk.
+Feeding people is one of the oldest ways to love them. Put out a snack, a cookie, something sweet, and watch what happens. People drift in, grab a plate, sit at the table, and talk.
+
+That's the whole idea. Cooking is love. If loving is living, and cooking is life, then cooking is love. The food brings people to the same table, and the table is where they find each other.
+
+When did you last eat at one table with the people you live with, with no screens in sight?
 
 ## Where it comes from
 

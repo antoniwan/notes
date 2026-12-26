@@ -9,7 +9,11 @@ topic: la dignidad
 
 ## La creencia
 
-Todo ser humano merece dignidad desde el momento en que nace. No una dignidad que hay que ganarse, ni la versión cortés y falsa. La básica, la real, la misma para todos.
+Fíjate en cómo alguien le habla a la cajera, al mesero, a la persona que limpia el baño. Aprendes mucho sobre lo que esa persona cree que vale un ser humano.
+
+Esto es lo que creo: todo ser humano merece dignidad desde el momento en que nace. No una dignidad que hay que ganarse, ni la versión cortés y falsa. La básica, la real, la misma para todos.
+
+Vale la pena preguntarte, con honestidad: ¿a quién pasas por alto sin darte cuenta?
 
 ## De dónde viene
 

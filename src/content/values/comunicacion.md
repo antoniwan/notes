@@ -3,12 +3,20 @@ title: 'Comunicación'
 summary: 'Casi todos los problemas son problemas de comunicación disfrazados.'
 language: es
 translationGroup: communication
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
-Hacerte entender, y entender a los demás: hablar, escuchar, dar feedback, pedir ayuda. Le demuestra a la otra persona que te importa lo suficiente como para ser claro.
+Cuando un equipo se estanca, o una familia sigue teniendo la misma pelea, es fácil echarle la culpa a la gente. Muchas veces la gente está bien. Lo que se rompió fue lo que se dijo, o lo que nunca se dijo.
+
+Comunicarse es hacerte entender, y entender a los demás: hablar, escuchar, dar feedback, pedir ayuda. Ser claro es una forma de cuidar. Le dice a la otra persona que vale el esfuerzo.
+
+No todo problema es de comunicación. A veces dos personas se entienden perfectamente y aun así quieren cosas distintas. Pero eso no lo sabes hasta que lo dices claro.
+
+La _comunicación no violenta_ de Marshall Rosenberg se reduce a cuatro partes sencillas: lo que ves, lo que sientes, lo que necesitas y lo que estás pidiendo.
+
+Piensa en un conflicto que tengas ahora mismo. ¿Has dicho, en palabras sencillas, qué necesitas y qué estás pidiendo?
 
 ## Cómo se ve en mí
 

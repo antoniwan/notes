@@ -8,7 +8,11 @@ revised: 2026-12-26
 
 ## Qué es
 
-Saber que eres una persona entre muchas, y poder reírte de ti mismo por eso. Las dos van juntas: es difícil ser humilde sin humor, y el humor sin humildad se pone cruel.
+¿Cuándo fue la última vez que te reíste de ti mismo, y no de otra persona?
+
+La humildad es saber que eres una persona entre muchas, y que el equivocado puedes ser tú. El humor es lo que te deja aguantar eso sin ponerte a la defensiva. Las dos van juntas: es difícil ser humilde sin humor, y el humor sin humildad se pone cruel.
+
+Hay una versión falsa de las dos. Echarte abajo para que alguien corra a decirte que no es así no es humildad. Es pescar. Lo de verdad es más liviano. Puedes estar equivocado, decirlo, y seguir disfrutando el resto del día.
 
 Iris Murdoch definió la humildad como "respeto desinteresado por la realidad". La única sabiduría que reclamaba Sócrates era saber que no sabía.
 

@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Un contento que no necesita razón. Puede venir de hacer algo bien, y puede venir de no hacer nada.
+La alegría es un contento que no necesita razón. Puede venir de hacer algo bien, y puede venir de no hacer nada.
+
+Es fácil ver la alegría como un premio, lo que te ganas cuando terminas el trabajo. Yo creo que funciona al revés. La alegría es parte de lo que te mantiene bien para poder trabajar. Una tarde de descanso de verdad no es tiempo perdido, y tampoco lo es una hora en algo que no tiene más propósito que gustarte.
+
+La alegría tampoco es estar contento todo el tiempo. Puede estar al lado de un día difícil sin hacerse de la vista larga.
+
+Piensa en la última vez que te sentiste contento sin razón. ¿Qué estabas haciendo, o qué no estabas haciendo?
 
 C. S. Lewis separó la alegría tanto de la felicidad como del placer (_Cautivado por la alegría_), y las investigaciones de Barbara Fredrickson muestran que las emociones positivas amplían lo que notamos y lo que podemos hacer.
 

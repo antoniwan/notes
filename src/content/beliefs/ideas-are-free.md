@@ -9,7 +9,11 @@ topic: 'learning'
 
 ## The belief
 
-Ideas are free. Frameworks are free. Writing like this should be free. What someone can fairly sell you is a product you actually use, not access to a thought.
+An idea isn't used up when you share it. You can hand me everything you know about bread, or grief, or code, and you still have all of it.
+
+So ideas are free. Frameworks are free. Writing like this should be free. What someone can fairly sell you is a product you actually use, not access to a thought.
+
+What do you know that you learned for free? And what have you given away in return?
 
 ## Where it comes from
 

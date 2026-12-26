@@ -9,7 +9,11 @@ topic: 'work'
 
 ## The belief
 
-Hard work polishes a person. Long, honest effort almost always turns into something good, even when you fail at the thing you were working on, because you come out of it sharper than you went in.
+What did your last failed project make you better at? Most people can answer that faster than they expect.
+
+That's because hard work polishes a person. Long, honest effort almost always turns into something good, even when you fail at the thing you were working on, because you come out of it sharper than you went in.
+
+The catch is the dose. The same work that polishes you can also wear you down, and nobody hands you the measure.
 
 ## Where it comes from
 

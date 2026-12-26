@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Estar completamente donde estás, con la persona o la tarea que tienes al frente, en vez de estar a medias en otro sitio.
+Casi todos tenemos algo ordinario que hacemos a la carrera con alguien que queremos, con media cabeza ya en lo próximo.
+
+La presencia es estar completamente donde estás, con la persona o la tarea que tienes al frente, en vez de estar a medias en otro sitio. No te pide cambiar la tarea. Te pide estar ahí para ella. Muchas veces eso basta para cambiar cómo se siente el momento.
+
+Nadie lo logra todo el tiempo, y planificar o soñar despierto no son fallas. La presencia no es un examen que pasas. Es algo a lo que sigues volviendo.
+
+¿Cuál es esa tarea que llevas haciendo a la carrera con alguien que quieres?
 
 Simone Weil escribió que "la atención es la forma más rara y más pura de la generosidad".
 

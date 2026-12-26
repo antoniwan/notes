@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Cuando el orgullo y lo práctico no están de acuerdo, escoger lo práctico. El orgullo pregunta "¿cómo me hace ver esto?". El pragmatismo pregunta "¿qué ayuda de verdad?".
+El orgullo pregunta "¿cómo me hace ver esto?". El pragmatismo pregunta "¿qué ayuda de verdad?". Casi siempre están de acuerdo. Cuando no, escoge lo que ayuda.
+
+Suena fácil hasta que estás en medio de una discusión que podrías ganar. Tener la razón se siente como que debería valer algo. Muchas veces no vale nada, y sale caro.
+
+No todo orgullo es el enemigo. Parte de él es respeto propio, o un estándar que vale la pena sostener. Y el pragmatismo se puede convertir en soltar tus principios cada vez que estorban. La prueba es más pequeña que eso: ¿esto es sobre el problema, o sobre mi imagen?
+
+Entonces, sobre tu última discusión: ¿ganarla le habría ayudado a alguien?
 
 Agustín y Tomás de Aquino trataban el orgullo como el vicio raíz, y C. S. Lewis le llamó "el gran pecado" (_Mero cristianismo_).
 

@@ -1,6 +1,6 @@
 ---
 title: 'Soy humano y voy a cometer errores'
-summary: 'Soy humano y voy a cometer errores. Y está bien.'
+summary: 'Todo el mundo comete errores. Verlos como información, no como un veredicto, es lo que te deja seguir intentando.'
 language: es
 translationGroup: im-human-and-im-going-to-make-mistakes
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'los errores'
 
 ## La creencia
 
-Soy humano y voy a cometer errores. Y está bien.
+Todo el mundo sabe que va a cometer errores. Y aun así, después de uno, casi todos nos hablamos como si nos hubieran cogido en algo imperdonable.
+
+La versión sencilla es corta. Soy humano y voy a cometer errores. Y está bien. Un error es información, no un veredicto.
+
+Piensa en lo que te dijiste después del último. ¿Se lo dirías a un amigo?
 
 ## De dónde viene
 
@@ -19,7 +23,7 @@ Alexander Pope: "Errar es humano, perdonar es divino". Las investigaciones de Kr
 
 ## Cómo se ve en mí
 
-Es lo que me deja escribir en público, sacar cosas antes de que estén perfectas, y pedir perdón sin desmoronarme. Un error es información, no un veredicto.
+Es lo que me deja escribir en público, sacar cosas antes de que estén perfectas, y pedir perdón sin desmoronarme.
 
 También es la línea que más necesito decirme y que menos logro decirme. Soy mucho más amable con los errores de otros que con los míos.
 

@@ -9,7 +9,11 @@ topic: 'el trabajo'
 
 ## La creencia
 
-El trabajo duro pule a la persona. El esfuerzo largo y honesto casi siempre se convierte en algo bueno, aunque fracases en lo que estabas haciendo, porque sales de ahí más afilado de lo que entraste.
+¿En qué te hizo mejor tu último proyecto fracasado? Casi todo el mundo lo contesta más rápido de lo que espera.
+
+Es que el trabajo duro pule a la persona. El esfuerzo largo y honesto casi siempre se convierte en algo bueno, aunque fracases en lo que estabas haciendo, porque sales de ahí más afilado de lo que entraste.
+
+El detalle está en la dosis. El mismo trabajo que te pule también te puede desgastar, y nadie te da la medida.
 
 ## De dónde viene
 

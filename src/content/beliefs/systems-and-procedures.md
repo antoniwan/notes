@@ -1,6 +1,6 @@
 ---
 title: 'Systems and procedures'
-summary: 'With systems and procedures, plus willpower, consistency, time and energy, you can do almost anything.'
+summary: "A good system keeps working on the days talent and motivation don't show up."
 language: en
 translationGroup: systems-and-procedures
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'work'
 
 ## The belief
 
-Systems and procedures, as a law of life. If you have them, you can do whatever you want with enough willpower, consistency, time, effort and energy. Talent helps. A system keeps working on the days talent doesn't show up.
+The same thing goes wrong for the third time. The usual move is to find who messed up and tell them to try harder. That rarely fixes it for long. More often the problem isn't the person. There's no procedure, or the procedure has a hole in it.
+
+I hold this as a law of life: systems and procedures. If you have them, you can do almost anything with enough willpower, consistency, time, effort and energy. Talent helps. A system keeps working on the days talent doesn't show up.
+
+Think of what keeps breaking in your week. What's the procedure, and where does it break?
 
 ## Where it comes from
 

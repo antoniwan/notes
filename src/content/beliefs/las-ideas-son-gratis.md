@@ -9,7 +9,11 @@ topic: 'aprender'
 
 ## La creencia
 
-Las ideas son gratis. Los marcos de pensamiento son gratis. Escritos como estos deben ser gratis. Lo que alguien te puede vender con justicia es un producto que de verdad usas, no el acceso a un pensamiento.
+Una idea no se gasta cuando la compartes. Me puedes dar todo lo que sabes de pan, o de duelo, o de código, y te sigues quedando con todo.
+
+Por eso las ideas son gratis. Los marcos de pensamiento son gratis. Escritos como estos deben ser gratis. Lo que alguien te puede vender con justicia es un producto que de verdad usas, no el acceso a un pensamiento.
+
+¿Qué sabes que aprendiste gratis? ¿Y qué has regalado tú a cambio?
 
 ## De dónde viene
 

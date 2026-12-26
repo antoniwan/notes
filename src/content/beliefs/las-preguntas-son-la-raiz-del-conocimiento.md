@@ -1,6 +1,6 @@
 ---
 title: 'Las preguntas son la raíz del conocimiento'
-summary: 'Todo conocimiento humano empezó como una pregunta. Sin preguntas no hay progreso.'
+summary: 'Todo conocimiento humano empezó como una pregunta, y la pregunta importa más cuando crees que ya sabes.'
 language: es
 translationGroup: questions-are-the-root-of-knowledge
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'aprender'
 
 ## La creencia
 
-La raíz de todo el conocimiento humano son las preguntas. Cada respuesta que tenemos empezó con alguien preguntando algo. Sin preguntas no hay progreso, y de cierta manera, no hay humanidad.
+¿Cuándo fue la última vez que le hiciste una pregunta a algo de lo que estabas seguro?
+
+Cada respuesta que tenemos empezó con alguien preguntando algo. La raíz de todo el conocimiento humano son las preguntas. Sin ellas no hay progreso, y de cierta manera, no hay humanidad. Y la pregunta importa más justo cuando parece innecesaria, cuando crees que ya sabes.
+
+Escoge algo de lo que llevas años seguro y hazle una pregunta más. "¿Cómo sé eso?" es buen sitio para empezar.
 
 ## De dónde viene
 

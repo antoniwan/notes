@@ -8,9 +8,15 @@ revised: 2026-12-26
 
 ## What it is
 
-Getting the result with the least wasted time, money, or effort. At work and in systems, it's a gift.
+Before you speed something up, it's worth asking: do I want this done, or do I want to do it?
+
+Efficiency is getting the result with the least wasted time, money, or effort. When the result is the point, at work, in a system, on an errand, it's a gift. When the time itself is the point, it's a mistake. A slow dinner, a walk with a friend, a conversation that wanders: finishing faster isn't winning.
+
+It cuts the other way too. Being slow where speed matters spends someone else's time.
 
 Aristotle separated making, done for a product, from acting, done for its own sake. Efficiency belongs to the first.
+
+What are you optimizing right now that was never meant to be finished quickly?
 
 ## How it shows up for me
 

@@ -9,7 +9,11 @@ topic: 'el sentido'
 
 ## La creencia
 
-No soy especial, pero estoy consciente. Darme cuenta de lo que hago y por qué no me hace mejor que nadie. Es algo que puedo practicar, y cualquiera puede.
+Darte cuenta de lo que haces, y por qué, no te hace mejor que nadie. No es un rango. Es una práctica, y cualquiera la puede empezar.
+
+Eso es lo que quiero decir con "no soy especial, pero estoy consciente". Casi todo lo que hacemos lo hacemos en piloto automático, hasta las cosas que decimos que más nos importan. Estar consciente es simplemente darte cuenta, y regresar.
+
+Lo puedes probar en los próximos diez segundos. ¿Qué estás haciendo ahora mismo, y por qué?
 
 ## De dónde viene
 

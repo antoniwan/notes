@@ -8,9 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Querer saber cómo funciona algo, por qué alguien hizo lo que hizo, o qué pasa si lo intentas de otra manera. No es lo mismo que acumular información. La curiosidad hace la próxima pregunta y después va y busca.
+La curiosidad se pierde más fácil justo cuando crees que ya sabes. Ese es el momento en que la gente deja de buscar.
+
+Es querer saber cómo funciona algo, por qué alguien hizo lo que hizo, o qué pasa si lo intentas de otra manera. No es lo mismo que acumular información. La curiosidad hace la próxima pregunta y después va y busca.
 
 George Loewenstein describió la curiosidad como una brecha de información (1994): la picazón de notar algo que no sabes.
+
+¿Cuándo fue la última vez que cambiaste de opinión porque de verdad fuiste y verificaste?
 
 ## Cómo se ve en mí
 

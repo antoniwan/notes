@@ -1,6 +1,6 @@
 ---
 title: "I'm human and I'm going to make mistakes"
-summary: "I'm human, and I'm going to make mistakes. And that's okay."
+summary: 'Everyone makes mistakes. Treating one as information, not a verdict, is what lets you keep trying.'
 language: en
 translationGroup: im-human-and-im-going-to-make-mistakes
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'mistakes'
 
 ## The belief
 
-I'm human, and I'm going to make mistakes. And that's okay.
+Everyone knows they'll make mistakes. And still, after one, most of us talk to ourselves like we just got caught at something unforgivable.
+
+The plain version is short. I'm human, and I'm going to make mistakes. And that's okay. A mistake is information, not a verdict.
+
+Think about what you said to yourself after your last one. Would you say that to a friend?
 
 ## Where it comes from
 
@@ -19,7 +23,7 @@ Alexander Pope: "To err is human, to forgive divine." Kristin Neff's research on
 
 ## How it shows up for me
 
-It's what lets me write in public, ship things before they're perfect, and apologize without falling apart. A mistake is information, not a verdict.
+It's what lets me write in public, ship things before they're perfect, and apologize without falling apart.
 
 It's also the line I most need to say to myself and least manage to. I'm much kinder to other people's mistakes than to mine.
 

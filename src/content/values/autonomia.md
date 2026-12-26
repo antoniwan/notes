@@ -8,9 +8,13 @@ revised: 2026-12-26
 
 ## Qué es
 
-Ser el autor de tus propias decisiones. No "nadie me dice qué hacer", sino "me hago responsable de lo que hago con mi vida".
+Casi todos queremos llevar nuestra propia vida. Pocos nos damos cuenta de cuántas veces tratamos de llevar la de los demás.
+
+La autonomía es ser el autor de tus propias decisiones. No "nadie me dice qué hacer", sino "me hago responsable de lo que hago con mi vida". Y la libertad que quieres para ti es la misma que los demás esperan de ti.
 
 Kant construyó la ética sobre darse a uno mismo la ley, y en psicología la teoría de la autodeterminación de Deci y Ryan pone la autonomía como necesidad humana básica.
+
+¿Dónde defiendes tu libertad con uñas y dientes, y a la vez manejas callaíto la de otra persona?
 
 ## Cómo se ve en mí
 

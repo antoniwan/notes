@@ -9,7 +9,11 @@ topic: dignity
 
 ## The belief
 
-Every human being deserves dignity from the moment they are born. Not dignity you earn, and not the polite fake kind. The basic, real kind, the same for everyone.
+Watch how someone talks to the cashier, the waiter, the person cleaning the bathroom. You learn a lot about what they think a person is worth.
+
+Here's what I believe: every human being deserves dignity from the moment they are born. Not dignity you earn, and not the polite fake kind. The basic, real kind, the same for everyone.
+
+It's worth asking yourself, honestly: who do you look past without meaning to?
 
 ## Where it comes from
 

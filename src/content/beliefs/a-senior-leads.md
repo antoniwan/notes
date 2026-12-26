@@ -9,7 +9,11 @@ topic: 'leading'
 
 ## The belief
 
-A senior leads. Holding a title, an age, or a position isn't holding anything. The questions that matter are what you're actually holding: action? inspiration? joy? warmth? strength with restraint? intelligence with empathy and intention? kindness?
+Think of someone you'd follow into a hard week. Chances are it isn't because of their title.
+
+A senior leads. Holding a title, an age, or a position isn't holding anything. Rank is a label. What matters is what you actually bring to people: action, inspiration, joy, warmth, strength with restraint, intelligence with empathy and intention, kindness.
+
+So here's a question worth sitting with. If your title disappeared tomorrow, who would still follow you, and why?
 
 ## Where it comes from
 

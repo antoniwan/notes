@@ -8,9 +8,13 @@ revised: 2026-12-26
 
 ## What it is
 
-Being the author of your own choices. Not "nobody tells me what to do," but "I take responsibility for what I do with my life."
+Most of us want to run our own lives. Fewer of us notice how often we try to run other people's.
+
+Autonomy is being the author of your own choices. Not "nobody tells me what to do," but "I take responsibility for what I do with my life." And the freedom you want for yourself is the same freedom everyone else wants from you.
 
 Kant built ethics on self-legislation, and in psychology Deci and Ryan's self-determination theory lists autonomy as a basic human need.
+
+Where do you defend your own freedom hard, and quietly manage someone else's?
 
 ## How it shows up for me
 

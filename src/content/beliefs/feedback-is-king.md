@@ -9,11 +9,15 @@ topic: 'work'
 
 ## The belief
 
-Feedback is king for everything I do. Bringing in people who know a topic better than I do, and hearing what they think, flattering or not, positive or negative, always levels up whatever they touch.
+Someone reads your work and tells you what's wrong with it. For about a minute, everything in you wants to explain why they're the one who's wrong.
+
+Let that minute pass, because feedback is king. Bringing in people who know a topic better than you, and hearing what they think, flattering or not, positive or negative, always levels up whatever they touch. The note is the gift. The minute is the price.
+
+Who knows more than you about what you're making right now? And why haven't they seen it yet?
 
 ## Where it comes from
 
-Work taught it to me, over and over. Some of the best leaps I've made came from a single comment by a colleague who saw something I couldn't. Lately I've been learning from both younger and older peers at the same job, and I keep asking what changed: am I wiser, or just listening better?
+It's king for everything I do, and work taught it to me, over and over. Some of the best leaps I've made came from a single comment by a colleague who saw something I couldn't. Lately I've been learning from both younger and older peers at the same job, and I keep asking what changed: am I wiser, or just listening better?
 
 Anders Ericsson's research on deliberate practice found that improvement needs specific feedback, and John Stuart Mill argued in _On Liberty_ that you only know your view once you've heard the other side.
 

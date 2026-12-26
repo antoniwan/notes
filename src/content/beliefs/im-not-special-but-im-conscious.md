@@ -9,7 +9,11 @@ topic: 'meaning'
 
 ## The belief
 
-I'm not special, but I'm conscious. Being aware of what I'm doing and why doesn't make me better than anyone. It's just something I can practice, and anyone can.
+Paying attention to what you're doing, and why, doesn't make you better than anyone. It's not a rank. It's a practice, and anyone can start it.
+
+That's what I mean by "I'm not special, but I'm conscious." Most of what we do, we do on autopilot, even the things we say matter most. Consciousness is just noticing, and then coming back.
+
+You can try it in the next ten seconds. What are you doing right now, and why?
 
 ## Where it comes from
 

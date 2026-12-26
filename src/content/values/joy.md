@@ -8,7 +8,13 @@ revised: 2026-12-26
 
 ## What it is
 
-Gladness that doesn't need a reason. It can come from doing something well, and it can come from doing nothing at all.
+Joy is gladness that doesn't need a reason. It can come from doing something well, and it can come from doing nothing at all.
+
+It's easy to treat joy as a reward, the thing you get once the work is done. I think it works the other way around. Joy is part of what keeps you well enough to do the work. An afternoon of real rest isn't wasted, and neither is an hour spent on something with no point except that you like it.
+
+Joy also isn't the same as being cheerful all the time. It can sit next to a hard day without pretending the hard day isn't there.
+
+Think of the last time you felt glad for no reason. What were you doing, or not doing?
 
 C. S. Lewis set joy apart from both happiness and pleasure (_Surprised by Joy_), and Barbara Fredrickson's research shows positive emotions widen what we notice and can do.
 

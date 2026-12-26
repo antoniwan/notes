@@ -8,9 +8,15 @@ revised: 2026-12-26
 
 ## What it is
 
-Doing what you said you'd do, especially when you don't feel like it.
+The alarm goes off and you don't want to get up. You said you'd go. Nobody else will know if you don't.
+
+That's where discipline lives: doing what you said you'd do, especially when you don't feel like it. The promises you make to yourself are the easiest to break, because nobody is watching. They're also the ones the rest of your promises lean on.
+
+It isn't punishment, though. Rest you planned for is a promise kept too.
 
 Aristotle's word was _enkrateia_, self-mastery, the opposite of _akrasia_: knowing better and doing otherwise.
+
+Which small promise to yourself did you let slide this week? And who ended up paying for it?
 
 ## How it shows up for me
 

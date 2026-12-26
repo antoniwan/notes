@@ -1,19 +1,23 @@
 ---
 title: 'Mi fuerza es para amar y construir'
-summary: 'El poder y la fuerza solo valen la pena si se usan para amar, construir y proteger.'
+summary: 'La fuerza solo vale la pena si se usa para amar, construir y proteger.'
 language: es
 translationGroup: my-strength-is-for-love-and-building
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'el liderazgo'
 ---
 
 ## La creencia
 
-¿De qué me sirve todo mi poder y mi fuerza si no los uso para amar, para construir cosas, para proteger a mi familia, para construirles cosas a mis hijos, a mi entorno, y a mí mismo?
+¿Para qué es tu fuerza? No solo los músculos. La energía, el tiempo, el dinero, una mente rápida, una voz fuerte, que te escuchen cuando hablas. Casi todos tenemos más de algún tipo de lo que admitimos.
+
+Creo que solo vale la pena tenerla si va a parar a algo bueno: a querer a la gente, a construir cosas, a proteger lo que importa. La fuerza quiere usarse. Si no la apuntas a algo, ella misma busca a qué darle, y casi siempre es a ganar una discusión.
+
+Mira tu semana. ¿A dónde se fue tu energía: a construir algo, o a tener la razón?
 
 ## De dónde viene
 
-Lo dije al final de una semana larga e intensa construyendo, cuando me di cuenta de que estaba cansado y feliz a la vez. La energía se había ido a un sitio del que me sentía orgulloso.
+Lo dije al final de una semana larga e intensa construyendo, cuando me di cuenta de que estaba cansado y feliz a la vez. La energía se había ido a un sitio del que me sentía orgulloso. Así me salió: "¿De qué me sirve todo mi poder y mi fuerza si no los uso para amar, para construir cosas, para proteger a mi familia, para construirles cosas a mis hijos, a mi entorno, y a mí mismo?"
 
 ## Cómo se ve en mí
 

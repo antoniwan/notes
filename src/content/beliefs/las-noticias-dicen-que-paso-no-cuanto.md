@@ -9,7 +9,11 @@ topic: 'la honestidad'
 
 ## La creencia
 
-Las noticias te pueden decir que algo pasó. No te pueden decir cuánto de eso hay en el mundo. Cuando les damos el trabajo de decirnos cuánto, qué tan amplio, qué tan seguido, terminamos dejando que las noticias decidan cuánto miedo tenemos y qué tan seguros nos sentimos.
+Te sale una historia en el feed. Pasó algo terrible, en un sitio no tan lejos, y es cierto. Por los próximos días el mundo entero se siente un poco más peligroso.
+
+Pero las noticias te pueden decir que algo pasó. No te pueden decir cuánto de eso hay en el mundo. Cuando les damos el trabajo de decirnos cuánto, qué tan amplio, qué tan seguido, terminamos dejando que las noticias decidan cuánto miedo tenemos y qué tan seguros nos sentimos.
+
+Piensa en la última historia que cambió cómo ves a un grupo de personas. ¿Te dijo cuánto, o solo que pasó?
 
 ## De dónde viene
 
