@@ -36,8 +36,10 @@ export interface StructuredDataOptions {
 export const authorRef = {
   '@type': 'Person',
   '@id': AUTHOR.id,
-  name: AUTHOR.name,
-  alternateName: AUTHOR.alternateName,
+  // The accented name, as antoniwan.online and every other site name this @id; the plain
+  // spelling the pages use stays an alternate name.
+  name: 'Antonio Rodríguez Martínez',
+  alternateName: [AUTHOR.name, 'antoniwan'],
   url: AUTHOR.url,
   sameAs: AUTHOR.sameAs,
 };
