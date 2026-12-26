@@ -3,7 +3,7 @@ title: 'El discernimiento'
 summary: 'La capacidad entrenada de notar diferencias finas: la señal del ruido, el oro del oro falso.'
 language: es
 translationGroup: discernment
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 El discernimiento es precisión al percibir. Es la capacidad entrenada de notar distinciones finas: la verdad y la mentira, la señal y el ruido, el oro y el oro falso.
 
 No es lo mismo que el juicio. El juicio es llegar a una conclusión. El discernimiento es el darse cuenta que viene antes. Necesita honestidad con uno mismo, mirar despacio antes de reaccionar, y mucho feedback con el tiempo.
+
+La tradición ignaciana le llama discernimiento de espíritus: notar qué movimientos de adentro llevan hacia la vida y cuáles la alejan.
 
 ## Cómo se ve en mí
 

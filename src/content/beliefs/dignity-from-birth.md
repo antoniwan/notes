@@ -3,7 +3,7 @@ title: Dignity from birth
 summary: Every human being deserves dignity from the moment they are born. Real dignity, not the fake one.
 language: en
 translationGroup: dignity-from-birth
-revised: 2026-12-25
+revised: 2026-12-26
 topic: dignity
 ---
 
@@ -14,6 +14,8 @@ Every human being deserves dignity from the moment they are born. Not dignity yo
 ## Where it comes from
 
 My mom taught me to look people in the eyes when they talk to me. It took me years to understand what she was really teaching: when I look at someone's eyes, I see a person who has needs, just like I do, and who deserves respect, just like I do. Not their clothes, their skin, or their job. A person. A whole human being.
+
+The Universal Declaration of Human Rights opens on the same claim: "All human beings are born free and equal in dignity and rights."
 
 ## How it shows up for me
 

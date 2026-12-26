@@ -3,7 +3,7 @@ title: 'Revealed vs. endorsed preference'
 summary: 'What you actually do versus what you would choose after thinking about it. Apps profit from the gap.'
 language: en
 translationGroup: revealed-vs-endorsed-preference
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Revealed preference: Paul Samuelson (1938)'
 ---
 
@@ -12,6 +12,8 @@ origin: 'Revealed preference: Paul Samuelson (1938)'
 Revealed preference is what your behavior shows you want: what you click, how long you scroll. Endorsed preference is what you'd choose after reflecting. The two often split.
 
 The main defense of engagement optimization treats revealed preference as what people "really" want. Scrolling at 1 a.m. reveals one preference. Wishing the next morning that you'd slept endorses another. A whole business can live in that gap.
+
+The economist Paul Samuelson introduced revealed preference in 1938: what people choose says what they want, whatever they say.
 
 ## How it shows up for me
 

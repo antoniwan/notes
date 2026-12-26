@@ -3,12 +3,14 @@ title: 'Gratitud'
 summary: 'Gratitud que se ve: un gracias en voz alta, un favor devuelto, llegar cuando te toca.'
 language: es
 translationGroup: gratitude
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Darte cuenta de lo que otras personas hacen por ti, y decírselo.
+
+Cicerón llamó a la gratitud la madre de todas las demás virtudes, y Emmons y McCullough (2003) encontraron que prácticas sencillas de gratitud subían el bienestar.
 
 ## Cómo se ve en mí
 

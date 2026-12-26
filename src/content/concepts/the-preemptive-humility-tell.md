@@ -3,12 +3,14 @@ title: 'The preemptive-humility tell'
 summary: 'A joke or a put-down of yourself, right when a sincere want becomes visible, so you never have to own it.'
 language: en
 translationGroup: the-preemptive-humility-tell
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 You're about to say what you actually want, and right then out comes the "lol," the "I'm just another idiot," the "or not." The self-deprecation arrives exactly when the want would become visible. It looks like humility. It's armor: if you never fully say it, nobody can turn it down.
+
+Psychologists call a cousin of this self-handicapping (Berglas and Jones, 1978): setting up an excuse before the attempt.
 
 ## How it shows up for me
 

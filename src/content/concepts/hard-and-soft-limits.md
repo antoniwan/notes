@@ -3,7 +3,7 @@ title: 'Hard and soft limits'
 summary: 'Some limits move with effort. Some never will. Knowing which is which saves you years.'
 language: en
 translationGroup: hard-and-soft-limits
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -17,6 +17,8 @@ A **hard limit** can't be overcome by any amount of effort, skill or will. It's 
 ## The first hard wall
 
 For people who've solved most things with effort, the first hard wall is a shock: a limit that work can't move. Some limits aren't puzzles. They're just facts.
+
+The Stoics drew the same line between what is up to us and what isn't (Epictetus), and Reinhold Niebuhr's Serenity Prayer turned it into a daily practice.
 
 ## How it shows up for me
 

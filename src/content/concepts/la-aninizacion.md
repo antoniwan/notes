@@ -3,7 +3,7 @@ title: 'La aniñización'
 summary: 'Una cultura que mantiene a los adultos como niños, una mecánica de juego a la vez.'
 language: es
 translationGroup: enchildification
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La aniñización (en inglés me inventé _enchildification_) es mi palabra para una cultura que mantiene a los adultos como niños. Todo gamificado, puntos y rachas y medallas, indignación servida como dulce, productos diseñados para el impulso y no para el juicio. Otros le llaman infantilización.
 
 El costo no es que los adultos jueguen. Jugar es bueno. El costo son adultos a los que nunca se les pide que crezcan.
+
+El teórico político Benjamin Barber hizo un argumento parecido en _Consumed_ (2007), sobre mercados que infantilizan a los adultos.
 
 ## Cómo se ve en mí
 

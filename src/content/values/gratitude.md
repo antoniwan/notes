@@ -3,12 +3,14 @@ title: 'Gratitude'
 summary: "Gratitude you can see: a thank-you out loud, a favor returned, showing up when it's your turn."
 language: en
 translationGroup: gratitude
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Noticing what other people do for you, and telling them.
+
+Cicero called gratitude the parent of all the other virtues, and Emmons and McCullough (2003) found that simple gratitude practices raised well-being.
 
 ## How it shows up for me
 

@@ -3,7 +3,7 @@ title: 'Límites duros y blandos'
 summary: 'Algunos límites se mueven con esfuerzo. Otros nunca. Saber cuál es cuál te ahorra años.'
 language: es
 translationGroup: hard-and-soft-limits
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -17,6 +17,8 @@ Un **límite duro** no se supera con ninguna cantidad de esfuerzo, destreza o vo
 ## La primera pared dura
 
 Para la gente que ha resuelto casi todo con esfuerzo, la primera pared dura es un golpe: un límite que el trabajo no puede mover. Algunos límites no son rompecabezas. Son simplemente hechos.
+
+Los estoicos trazaron la misma línea entre lo que depende de nosotros y lo que no (Epicteto), y la Oración de la Serenidad de Reinhold Niebuhr la convirtió en práctica diaria.
 
 ## Cómo se ve en mí
 

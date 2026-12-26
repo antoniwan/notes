@@ -3,12 +3,14 @@ title: 'Diario basado en evidencia'
 summary: 'Contra el síndrome del impostor: escribe lo que de verdad has hecho, con nombre y detalle, y vuelve a leerlo.'
 language: es
 translationGroup: evidence-based-journaling
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Cuando la voz te dice que eres un fraude, contéstale con evidencia. Escribe el trabajo que de verdad has hecho, con nombres, proyectos y destrezas, y vuelve a leerlo. Los sentimientos discuten en voz alta; una lista se queda ahí, siendo cierta.
+
+Pauline Clance y Suzanne Imes le pusieron nombre en 1978 al sentimiento que contesta: el fenómeno del impostor.
 
 ## Cómo se ve en mí
 

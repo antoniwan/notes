@@ -3,7 +3,7 @@ title: 'Head on a swivel'
 summary: 'In public, stay aware of who is around you. No judgment, no theory, just presence.'
 language: en
 translationGroup: head-on-a-swivel
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 When we're out in public, we stay aware of everyone around us. Just a good glimpse. That car driving by: take a look, find a face, the color, the plate's state. In this world, you never know.
 
 But that's it. Stop there. You don't need a judgment or a theory, just awareness. If you ever need it, you have it. If you don't, even better. At home, in private, you can relax.
+
+Jeff Cooper's color code calls this condition yellow: relaxed, alert, not afraid.
 
 ## How it shows up for me
 

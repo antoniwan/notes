@@ -3,7 +3,7 @@ title: 'Clean grief'
 summary: 'Sadness without drama, confusion or fantasy. The pain, named accurately.'
 language: en
 translationGroup: clean-grief
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Clean grief is grief that's allowed to be just grief. No story about whose fault it is, no fantasy about how it could have gone, no performance for anyone watching. The pain gets named for what it is, and that's enough.
 
 It isn't smaller grief. It's often bigger, because nothing is getting in the way of feeling it.
+
+The Buddha's parable of the second arrow makes the same split: the first arrow is the pain, the second is what we add to it.
 
 ## How it shows up for me
 

@@ -15,7 +15,7 @@ It's different from fear-based trauma. The core feeling isn't danger. It's guilt
 
 ## How it shows up for me
 
-In 2025 I said out loud, "I just realized that I'm morally afflicted. That's my problem." Some of what I'd carried for years wasn't fear at all. It was the weight of choices I made to survive that didn't match who I wanted to be. Naming it let me start making amends instead of just feeling bad.
+One day I said out loud, "I just realized that I'm morally afflicted. That's my problem." Some of what I'd carried for years wasn't fear at all. It was the weight of choices I made to survive that didn't match who I wanted to be. Naming it let me start making amends instead of just feeling bad.
 
 ## Go next
 

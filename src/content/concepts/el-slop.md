@@ -3,7 +3,7 @@ title: 'El slop'
 summary: 'Contenido de baja calidad hecho al por mayor con IA. La palabra del año 2025 de Merriam-Webster.'
 language: es
 translationGroup: slop
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Merriam-Webster (2025); Simon Willison (2024)'
 ---
 
@@ -15,7 +15,7 @@ El programador Simon Willison ayudó a popularizarla en 2024, comparándola con 
 
 ## Cómo se ve en mí
 
-Construyo cosas con IA todos los días, así que me ha tocado pensar dónde me paro. Escribí que "el slop sigue siendo arte, solo que descuidado," y lo sigo creyendo. La línea para mí no es si la IA lo tocó. Es si una persona le importó, lo revisó y da la cara por ello.
+Construyo cosas con IA todos los días, así que me ha tocado pensar dónde me paro. Creo que el slop sigue siendo arte, solo que descuidado. La línea para mí no es si la IA lo tocó. Es si una persona le importó, lo revisó y da la cara por ello.
 
 ## Para seguir
 

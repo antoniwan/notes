@@ -3,7 +3,7 @@ title: 'Belonging vs. performance'
 summary: 'Being accepted for what you produce is not the same as being known for who you are.'
 language: en
 translationGroup: belonging-vs-performance
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 **Performance** is showing competence without being present: care used as a technique, an identity built around looking like the right person in the room. **Belonging** is being recognized as you are, without paying that performance tax.
 
 When love was conditional growing up, the brain can learn an equation early on: performance equals love. It works for a while. It's also exhausting, and lonely, because nobody ever meets the person behind the work.
+
+Carl Rogers called the performance kind "conditions of worth": love that has to be earned.
 
 ## How it shows up for me
 

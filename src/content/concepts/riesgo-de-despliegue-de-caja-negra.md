@@ -3,7 +3,7 @@ title: 'Riesgo de despliegue de caja negra'
 summary: 'El daño de la IA que ya podemos ver: sistemas opacos tomando decisiones importantes más rápido de lo que podemos entenderlos.'
 language: es
 translationGroup: black-box-deployment-risk
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Mucha de la preocupación sobre la IA pregunta: "¿qué pasa si estos sistemas se vuelven más inteligentes que nosotros?". El riesgo de despliegue de caja negra pregunta algo que podemos observar hoy: sistemas tomando decisiones que no podemos rastrear, en contextos donde el fallo tiene consecuencias, desplegados más rápido de lo que la comprensión puede desarrollarse.
 
 Creo que predice el daño actual mejor que la especulación sobre capacidades, porque se enfoca en lo que ya podemos ver.
+
+_The Black Box Society_ de Frank Pasquale (2015) es el libro de referencia sobre sistemas que deciden sin enseñar sus razones.
 
 ## Cómo se ve en mí
 

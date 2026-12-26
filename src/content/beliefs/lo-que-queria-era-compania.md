@@ -3,7 +3,7 @@ title: 'Lo que quería era compañía'
 summary: 'A veces lo que llamamos buscar amor es una necesidad más simple y más vieja: alguien al lado.'
 language: es
 translationGroup: what-i-wanted-was-companionship
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'la gente'
 ---
 
@@ -14,6 +14,8 @@ Toda mi vida pensé que buscaba amor. Lo que de verdad buscaba era compañía: a
 ## De dónde viene
 
 Me encanta estar solo. De verdad. Siempre pensé que eso no era del todo natural, que venía de mi crianza, así que me seguía diciendo que necesitaba amor. Entonces empecé a vivir con una perra, una pit bull grande, y una mañana al sol, después de bañarla, por fin tuve palabras para esto. Nos damos compañía, y la vida es mucho mejor.
+
+D. W. Winnicott escribió sobre "la capacidad de estar solo" (1958), que empieza como estar solo en presencia de alguien.
 
 ## Cómo se ve en mí
 

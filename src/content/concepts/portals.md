@@ -3,7 +3,7 @@ title: 'Portals'
 summary: 'Moments when you bend so far you break and come out someone else.'
 language: en
 translationGroup: portals
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Portals are my word for thresholds: "moments in which we bend, pull, or push so much that we break and become someone else, hopefully improved (learned) or realigned." I call them portals because they're obvious when they happen and the change is as clear as glass. You could call them core memories.
 
 You don't always choose them. You do choose what you carry through.
+
+Anthropologists Arnold van Gennep and Victor Turner named the in-between stage liminality: the old self is gone and the new one hasn't formed yet.
 
 ## How it shows up for me
 

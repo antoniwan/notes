@@ -3,7 +3,7 @@ title: "I'm not special, but I'm conscious"
 summary: 'Being aware of what you do is not the same as being better than anyone. It is a practice.'
 language: en
 translationGroup: im-not-special-but-im-conscious
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'meaning'
 ---
 
@@ -14,6 +14,8 @@ I'm not special, but I'm conscious. Being aware of what I'm doing and why doesn'
 ## Where it comes from
 
 One afternoon after basketball, a man handing out flyers about Jesus looked me in the eye and gave me one. About twelve minutes later he came to my car with the same flyer and didn't recognize me. I sat there thinking: you're doing something so important to you. How can you do it so unconsciously?
+
+Socrates said the unexamined life is not worth living, and Buddhist practice calls the same attention _sati_, mindfulness.
 
 ## How it shows up for me
 

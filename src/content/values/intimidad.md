@@ -3,12 +3,14 @@ title: 'Intimidad'
 summary: 'Being near someone for real. My first value, and my hardest.'
 language: en
 translationGroup: intimidad
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 _Intimidad_ is the Spanish word for intimacy, and I use it on purpose. In English, "intimacy" sounds too sexual and "connection" sounds too weak. What I mean is the ability to actually be near someone: trust, communication, vulnerability, patience, and restraint. Sometimes it even means giving someone space, because space can be part of closeness, not the end of it.
+
+Martin Buber's _I and Thou_ (1923) describes the same thing: meeting a person as a whole being, not as an object or a use.
 
 ## How it shows up for me
 

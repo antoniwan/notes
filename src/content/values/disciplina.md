@@ -3,12 +3,14 @@ title: 'Disciplina'
 summary: 'Cumplir conmigo primero, para que alcance para todos.'
 language: es
 translationGroup: discipline
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Hacer lo que dijiste que ibas a hacer, sobre todo cuando no tienes ganas.
+
+La palabra de Aristóteles era _enkrateia_, dominio de uno mismo, lo contrario de la _akrasia_: saber lo correcto y hacer otra cosa.
 
 ## Cómo se ve en mí
 

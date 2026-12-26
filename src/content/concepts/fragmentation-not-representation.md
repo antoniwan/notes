@@ -3,7 +3,7 @@ title: 'Fragmentation, not representation'
 summary: "A system survives when every group explains its failure in a way that protects the group's self-image."
 language: en
 translationGroup: fragmentation-not-representation
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -14,9 +14,11 @@ The same test applies to every group, including the ones who see themselves as t
 
 The risk is that people keep confusing **identity with action**.
 
+Social psychologists call the group version the ultimate attribution error (Thomas Pettigrew, 1979): our side's failures are bad luck, theirs are who they are.
+
 ## How it shows up for me
 
-I wrote it about my island, but I see it in companies and families too. When every team has a story where someone else is the problem, nothing moves. The first step is checking which story I'm telling.
+It started with my island, but I see it in companies and families too. When every team has a story where someone else is the problem, nothing moves. The first step is checking which story I'm telling.
 
 ## Go next
 

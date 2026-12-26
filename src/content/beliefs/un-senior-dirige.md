@@ -3,7 +3,7 @@ title: 'Un senior dirige'
 summary: 'Ser senior no es tener rango. Es lo que de verdad aportas: acción, calidez, fuerza con contención.'
 language: es
 translationGroup: a-senior-leads
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'el liderazgo'
 ---
 
@@ -14,6 +14,8 @@ Un senior dirige. Tener un título, una edad o una posición no es tener nada. L
 ## De dónde viene
 
 He visto a gente, en el trabajo y en las familias, reclamar autoridad por el rango que tienen y no por lo que dan. Y he visto a gente callada, sin título, dirigir un salón entero porque todo el mundo confiaba en ellos.
+
+El Tao Te Ching dice que el mejor líder casi no se nota, y que cuando el trabajo está hecho la gente dice "lo hicimos nosotros" (capítulo 17). Robert Greenleaf le llamó liderazgo de servicio (1970).
 
 ## Cómo se ve en mí
 

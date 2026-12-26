@@ -3,7 +3,7 @@ title: 'Las ideas son gratis'
 summary: 'Las ideas, los marcos y la escritura deben ser gratis. Lo que se puede vender con justicia es algo que la gente usa.'
 language: es
 translationGroup: ideas-are-free
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'aprender'
 ---
 
@@ -14,6 +14,8 @@ Las ideas son gratis. Los marcos de pensamiento son gratis. Escritos como estos 
 ## De dónde viene
 
 He aprendido casi todo lo que sé de gente que lo regaló: blogs, foros, código abierto, un amigo explicándome algo en el almuerzo. Cobrar por la idea misma siempre me ha parecido como cobrar por el aire.
+
+Thomas Jefferson escribió en 1813 que quien enciende su vela con la mía recibe luz sin dejarme a oscuras. Los movimientos de software libre y código abierto están construidos sobre la misma idea.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'La soberanía digital'
 summary: 'Que lo que escribes, tu correo y tu nombre vivan en cosas que son tuyas, no en una plataforma que te los puede quitar.'
 language: es
 translationGroup: digital-sovereignty
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La soberanía digital, como la uso yo, es que lo que escribo, mi correo y mi nombre vivan en dominios que son míos, no en Meta, Medium u otra compañía. Si una plataforma cambia sus reglas, se vende o desaparece, mi trabajo se queda donde está.
 
 Es menos una tecnología que una postura: el lugar donde publicas no debería poder desahuciarte.
+
+Casi siempre el término se usa para países que controlan sus propios datos. A escala personal, la comunidad IndieWeb le llama POSSE: publica en tu propio sitio y comparte en los demás.
 
 ## Cómo se ve en mí
 

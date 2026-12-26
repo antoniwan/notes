@@ -3,7 +3,7 @@ title: 'Questions are the root of knowledge'
 summary: 'Every piece of human knowledge started as a question. Without questions there is no progress.'
 language: en
 translationGroup: questions-are-the-root-of-knowledge
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'learning'
 ---
 
@@ -13,7 +13,9 @@ The root of all human knowledge is questions. Every answer we have started as so
 
 ## Where it comes from
 
-I've always been the kid, and then the adult, who asks one more question. I said it out loud in a conversation in 2025 and realized it was the thing underneath my curiosity.
+I've always been the kid, and then the adult, who asks one more question. When I finally said it out loud, I realized it was the thing underneath my curiosity.
+
+The Socratic method runs on questions, and Karl Popper argued that knowledge grows from problems, not from piling up observations.
 
 ## How it shows up for me
 

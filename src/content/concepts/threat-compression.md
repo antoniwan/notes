@@ -3,7 +3,7 @@ title: 'Threat compression'
 summary: 'Under sustained pressure, the mind trades nuance for speed and safety: end it decisively, now.'
 language: en
 translationGroup: threat-compression
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 When the nervous system is overloaded, "end it decisively" feels safer than "hold the complexity." Nuance collapses, and sometimes empathy goes with it. The pattern is speed over resolution.
 
 It looks like hanging up abruptly, cutting someone off in a heated moment, or small provocations framed as "testing" the other person.
+
+J. A. Easterbrook described it in 1959: under arousal, attention narrows to fewer and fewer cues.
 
 ## How it shows up for me
 

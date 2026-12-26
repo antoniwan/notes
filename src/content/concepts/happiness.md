@@ -3,7 +3,7 @@ title: 'Happiness'
 summary: "Not pleasure, and not a place you get to stay. It comes in moments, and more of them come when I'm at peace and in line with myself."
 language: en
 translationGroup: happiness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -14,7 +14,9 @@ Happiness gets confused with two things it isn't. It isn't pleasure, and it isn'
 
 **It grows on peace.** Peace and happiness get used as synonyms, and I think they're different. Peace is a ground state: steady, quiet, not needing anything to change. Happiness comes in spikes, and when you chase it, it can turn into a performance. Focus on peace, and happiness tends to show up on its own, without the grasping.
 
-**It's coherence.** I wrote this down in November 2025: "Happiness, universally, isn't pleasure. It is alignment." When what you believe, what you say and what you do line up, there's a kind of peace that survives even hard days. It's why discipline, love and meaning can make people feel deeply at peace even while they're suffering, and why pleasure without alignment can feel so empty.
+**It's coherence.** Happiness, universally, isn't pleasure. It is alignment. When what you believe, what you say and what you do line up, there's a kind of peace that survives even hard days. It's why discipline, love and meaning can make people feel deeply at peace even while they're suffering, and why pleasure without alignment can feel so empty.
+
+Epicurus put tranquility, _ataraxia_, at the ground of a good life, and Aristotle's _eudaimonia_ means living well in line with virtue, not feeling good.
 
 ## How it shows up for me
 

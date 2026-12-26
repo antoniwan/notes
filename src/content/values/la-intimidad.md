@@ -3,12 +3,14 @@ title: 'Intimidad'
 summary: 'Estar cerca de alguien de verdad. Mi primer valor, y el más difícil.'
 language: es
 translationGroup: intimidad
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Para mí, la intimidad es la capacidad de estar cerca de alguien de verdad: confianza, comunicación, vulnerabilidad, paciencia y contención. A veces hasta significa darle espacio a la otra persona, porque el espacio puede ser parte de la cercanía, no su final.
+
+_Yo y tú_ de Martin Buber (1923) describe lo mismo: encontrarte con una persona entera, no como objeto ni como uso.
 
 ## Cómo se ve en mí
 

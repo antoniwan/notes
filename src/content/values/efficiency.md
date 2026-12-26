@@ -3,12 +3,14 @@ title: 'Efficiency'
 summary: "My superpower at a desk. A liability while brushing my daughter's hair."
 language: en
 translationGroup: efficiency
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Getting the result with the least wasted time, money, or effort. At work and in systems, it's a gift.
+
+Aristotle separated making, done for a product, from acting, done for its own sake. Efficiency belongs to the first.
 
 ## How it shows up for me
 

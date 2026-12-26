@@ -3,7 +3,7 @@ title: 'El valor'
 summary: 'Qué tan importante es algo para ti. Tus valores son la referencia interior de lo que es bueno.'
 language: es
 translationGroup: value
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Shalom Schwartz, teoría de los valores humanos básicos'
 ---
 
@@ -15,7 +15,7 @@ El psicólogo Shalom Schwartz define los valores como "concepciones de lo deseab
 
 ## Cómo se ve en mí
 
-Una noche de 2025 pregunté "define valor, vamos a lo profundo," y eso me llevó por el camino que terminó siendo el estante de Valores en este cuaderno. Escribir los míos los convirtió en algo con lo que puedo medir mis días, en vez de algo que solo sentía.
+Preguntarme qué quiere decir valor de verdad me llevó por el camino que terminó siendo el estante de Valores en este cuaderno. Escribir los míos los convirtió en algo con lo que puedo medir mis días, en vez de algo que solo sentía.
 
 ## Para seguir
 

@@ -3,7 +3,7 @@ title: 'Fragmentación, no representación'
 summary: 'Un sistema sobrevive cuando cada grupo explica su fracaso de una forma que protege su propia autoimagen.'
 language: es
 translationGroup: fragmentation-not-representation
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -14,9 +14,11 @@ La misma prueba aplica a todos los grupos, incluyendo a los que se ven como los 
 
 El riesgo es que la gente siga confundiendo **identidad con acción**.
 
+Los psicólogos sociales le llaman a la versión de grupo el error último de atribución (Thomas Pettigrew, 1979): las fallas de los nuestros son mala suerte, las de ellos son lo que son.
+
 ## Cómo se ve en mí
 
-Lo escribí sobre mi isla, pero lo veo también en empresas y familias. Cuando cada equipo tiene una historia donde el problema es otro, nada se mueve. El primer paso es revisar qué historia estoy contando yo.
+Empezó con mi isla, pero lo veo también en empresas y familias. Cuando cada equipo tiene una historia donde el problema es otro, nada se mueve. El primer paso es revisar qué historia estoy contando yo.
 
 ## Para seguir
 

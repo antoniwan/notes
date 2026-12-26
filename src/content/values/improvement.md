@@ -3,12 +3,14 @@ title: 'Improvement'
 summary: "One percent a day doesn't look like much. Give it a year."
 language: en
 translationGroup: improvement
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Getting a little better at something, on purpose, over time. The key words for me are continuous, directional, and not perfectionist. It's about the direction you're facing, not about being done.
+
+The Japanese word _kaizen_ names the same idea: small, continuous improvement, every day.
 
 ## How it shows up for me
 

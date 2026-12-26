@@ -3,7 +3,7 @@ title: 'Shame'
 summary: 'Guilt is feeling bad about something you did. Shame is feeling bad about who you are.'
 language: en
 translationGroup: shame
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Shame is the painful sense of being flawed as a person. Guilt says "I did something bad." Shame says "I am bad."
 
 Healthy shame can work like a moral compass, a signal that you crossed your own line. Toxic shame collapses into self-hatred, and it blocks the two things that would help: being yourself, and asking for what you need.
+
+The psychologist Helen Block Lewis drew the classic line in 1971: guilt is about what you did, shame is about who you are.
 
 ## How it shows up for me
 

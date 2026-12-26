@@ -3,12 +3,14 @@ title: 'Worth is not usefulness'
 summary: 'A truly developed world would not make people earn the right to be treated with dignity.'
 language: en
 translationGroup: worth-is-not-usefulness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Somewhere along the way, we replaced the idea of being human with the idea of being _useful_. A truly developed world wouldn't require a person to earn the right to be treated with dignity. If dignity has to be earned, we aren't a society. We're a competition disguised as one.
+
+Kant made the same distinction: things have a price, people have dignity.
 
 ## How it shows up for me
 

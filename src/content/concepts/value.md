@@ -3,7 +3,7 @@ title: 'Value'
 summary: 'How important something is to you. Your values are the inner reference for what is good.'
 language: en
 translationGroup: value
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Shalom Schwartz, theory of basic human values'
 ---
 
@@ -15,7 +15,7 @@ The psychologist Shalom Schwartz defines values as "conceptions of the desirable
 
 ## How it shows up for me
 
-I asked "define value, let's go deep" one night in 2025, and it sent me down the path that became the Values shelf in this notebook. Writing mine down made them something I could check my days against, instead of something I just felt.
+Asking what value really means sent me down the path that became the Values shelf in this notebook. Writing mine down made them something I could check my days against, instead of something I just felt.
 
 ## Go next
 

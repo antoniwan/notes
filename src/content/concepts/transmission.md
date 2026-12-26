@@ -3,7 +3,7 @@ title: 'Transmission'
 summary: 'The quality of presence people can feel without anyone explaining it.'
 language: en
 translationGroup: transmission
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Transmission is the part of presence that travels without words. When something really changes inside a person, people around them pick it up before they can say what changed: kids, coworkers, even someone on the other end of a video call.
 
 It's why you can't fake calm for long, and why real change tends to spread.
+
+Researchers call it emotional contagion (Hatfield, Cacioppo and Rapson, 1994): moods spread from person to person, mostly without anyone noticing.
 
 ## How it shows up for me
 

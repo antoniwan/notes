@@ -3,7 +3,7 @@ title: 'Con la cabeza girando'
 summary: 'En público, mantente pendiente de quién está a tu alrededor. Sin juicio, sin teorías, solo presencia.'
 language: es
 translationGroup: head-on-a-swivel
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Cuando estamos en público, nos mantenemos pendientes de todo el mundo a nuestro alrededor. Solo una buena mirada. Ese carro que pasa: míralo, busca una cara, el color, el estado de la tablilla. En este mundo, nunca se sabe.
 
 Pero eso es todo. Detente ahí. No necesitas un juicio ni una teoría, solo atención. Si algún día la necesitas, la tienes. Si no, mejor todavía. En la casa, en privado, puedes relajarte.
+
+El código de colores de Jeff Cooper le llama a esto condición amarilla: relajado, alerta, sin miedo.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'NPC'
 summary: 'A non-player character: someone running on a script and inertia instead of their own decisions.'
 language: en
 translationGroup: npc
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -12,9 +12,11 @@ In video games, an NPC, a non-player character, runs on a script. It says the sa
 
 It's harsh when you aim it at other people. It's useful when you aim it at yourself.
 
+Heidegger called this mode _das Man_, "the They" (_Being and Time_, 1927): living the way "one" does things instead of choosing.
+
 ## How it shows up for me
 
-I wrote in 2024: "I had stood by like a lifeless NPC, fumbling through a river of bland decisions and reactions, floating in what I felt was inertia and complacency." And: "NPCs go around scripted and being inconsequential. I was done with that and got the help I needed."
+For a while I had stood by like a lifeless NPC, fumbling through a river of bland decisions and reactions, floating in what I felt was inertia and complacency. NPCs go around scripted and inconsequential. I was done with that and got the help I needed.
 
 ## Go next
 

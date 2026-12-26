@@ -3,7 +3,7 @@ title: 'El modo robot'
 summary: 'Concentración total, rendir cueste lo que cueste. Lo detesto y lo amo.'
 language: es
 translationGroup: robot-mode
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 El modo robot es mi nombre para un estado de concentración total: respira, enfócate, rinde, termina, los sentimientos después. Es el modo que gana fechas límite, juegos y semanas difíciles.
 
 El costo es que la persona dentro del robot no recibe cuidado. Una IA una vez me lo resumió como abandonarse a uno mismo por rendir, y me dolió porque era justo.
+
+Es lo contrario del flow como lo describió Mihaly Csikszentmihalyi: el flow te absorbe y se disfruta solo, esto es concentración dura que pagas después.
 
 ## Cómo se ve en mí
 

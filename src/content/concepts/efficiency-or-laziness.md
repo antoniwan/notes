@@ -3,7 +3,7 @@ title: 'Efficiency or laziness?'
 summary: 'Efficiency removes steps that add no value. Laziness skips steps that do, until the bill arrives.'
 language: en
 translationGroup: efficiency-or-laziness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -18,9 +18,11 @@ Laziness gets a bad name, but a certain kind of it is a method: the refusal to d
 
 Smooth is fast.
 
+Larry Wall, who created the Perl language, listed laziness as a programmer's first virtue: the kind that builds a tool so you never do the same chore twice.
+
 ## How it shows up for me
 
-I am lazy. For real. In 2008 I wrote, "Efficiency is intelligent laziness," and I still believe it. The catch is the word _intelligent_: it only counts when the shortcut is real, and not just a step I'm skipping.
+I am lazy. For real. Efficiency is intelligent laziness, and I've believed that for a long time. The catch is the word _intelligent_: it only counts when the shortcut is real, and not just a step I'm skipping.
 
 I learned the difference in code. I kept committing straight to the main branch because it felt faster. Twenty-two commits went fine. Then one broke the login, and I'd traded five seconds of making a branch for thirty minutes of cleanup. I don't call anyone else lazy for doing the same. But I know it was laziness for me, because I knew better and skipped it anyway.
 

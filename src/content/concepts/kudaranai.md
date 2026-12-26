@@ -3,7 +3,7 @@ title: 'Kudaranai'
 summary: 'Japanese for "trivial, worthless, doesn''t matter." My shorthand for checking out and calling it calm.'
 language: en
 translationGroup: kudaranai
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 _Kudaranai_ (くだらない) is Japanese for "worthless," "trivial," "it doesn't matter." It's an everyday word, a little dismissive, like shrugging something off as silly.
 
 I use it for a specific state: a checked-out neutrality where nothing seems worth caring about, so nothing can hurt.
+
+Early Christian monks had a word for a cousin of this: acedia, the "noonday demon" Evagrius Ponticus described, a listless not-caring that passes itself off as rest.
 
 ## How it shows up for me
 

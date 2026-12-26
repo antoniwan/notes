@@ -3,12 +3,14 @@ title: 'Curiosity'
 summary: 'Cooking, code, kids, this site. It all started with "how does that work?"'
 language: en
 translationGroup: curiosity
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Wanting to know how something works, why someone did what they did, or what happens if you try it another way. It's not the same as collecting information. Curiosity asks the next question and then goes and looks.
+
+George Loewenstein described curiosity as an information gap (1994): the itch of noticing something you don't know.
 
 ## How it shows up for me
 

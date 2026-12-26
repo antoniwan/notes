@@ -3,12 +3,14 @@ title: 'Presencia'
 summary: 'Darle toda mi atención al momento que tengo al frente.'
 language: es
 translationGroup: presence
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Estar completamente donde estás, con la persona o la tarea que tienes al frente, en vez de estar a medias en otro sitio.
+
+Simone Weil escribió que "la atención es la forma más rara y más pura de la generosidad".
 
 ## Cómo se ve en mí
 

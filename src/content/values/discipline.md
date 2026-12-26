@@ -3,12 +3,14 @@ title: 'Discipline'
 summary: "Showing up for myself first, so there's enough of me to go around."
 language: en
 translationGroup: discipline
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Doing what you said you'd do, especially when you don't feel like it.
+
+Aristotle's word was _enkrateia_, self-mastery, the opposite of _akrasia_: knowing better and doing otherwise.
 
 ## How it shows up for me
 

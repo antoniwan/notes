@@ -3,12 +3,14 @@ title: 'Pragmatismo antes que orgullo'
 summary: 'A las dos de la mañana, explotar es el camino de menos resistencia. Ayudar cuesta.'
 language: es
 translationGroup: pragmatism-over-pride
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Cuando el orgullo y lo práctico no están de acuerdo, escoger lo práctico. El orgullo pregunta "¿cómo me hace ver esto?". El pragmatismo pregunta "¿qué ayuda de verdad?".
+
+Agustín y Tomás de Aquino trataban el orgullo como el vicio raíz, y C. S. Lewis le llamó "el gran pecado" (_Mero cristianismo_).
 
 ## Cómo se ve en mí
 

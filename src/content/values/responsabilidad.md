@@ -3,12 +3,14 @@ title: 'Responsabilidad'
 summary: 'Un título dice cómo me llaman. La responsabilidad es aquello por lo que cuentan conmigo.'
 language: es
 translationGroup: responsibility
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Hacerte cargo de lo que te toca: tus decisiones, tus reguereteros y las personas que dependen de ti. También mira hacia adelante. La responsabilidad no es solo limpiar el pasado, es prepararse para lo que viene.
+
+_El principio de responsabilidad_ de Hans Jonas (1979) defiende una responsabilidad que mira hacia adelante, a lo que van a causar nuestros actos.
 
 ## Cómo se ve en mí
 

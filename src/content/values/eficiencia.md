@@ -3,12 +3,14 @@ title: 'Eficiencia'
 summary: 'Mi superpoder en un escritorio. Un estorbo peinando a mi hija.'
 language: es
 translationGroup: efficiency
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Lograr el resultado con el menor desperdicio de tiempo, dinero o esfuerzo. En el trabajo y en los sistemas, es un regalo.
+
+Aristóteles separó el hacer, que busca un producto, del actuar, que vale por sí mismo. La eficiencia le pertenece al primero.
 
 ## Cómo se ve en mí
 

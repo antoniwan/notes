@@ -3,7 +3,7 @@ title: 'The energy leak'
 summary: 'Losing your power by overexplaining, overanalyzing or saying more than the moment needs.'
 language: en
 translationGroup: the-energy-leak
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -14,7 +14,7 @@ Plugging the leak doesn't mean going cold. It means saying the thing once, clear
 
 ## How it shows up for me
 
-In 2025 I wrote: "I do leak power by overexplaining. I'm able to pinpoint where I did it throughout my day with precision. In hindsight only." The work since then has been catching it in the moment instead of at night.
+I do leak power by overexplaining. I can pinpoint where I did it throughout my day with precision, in hindsight only. The work has been catching it in the moment instead of at night.
 
 ## Go next
 

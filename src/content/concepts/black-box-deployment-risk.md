@@ -3,7 +3,7 @@ title: 'Black-box deployment risk'
 summary: 'The AI harm we can already see: opaque systems making consequential decisions faster than we can understand them.'
 language: en
 translationGroup: black-box-deployment-risk
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 A lot of AI worry asks, "what happens if these systems get smarter than us?" Black-box deployment risk asks something we can observe today: systems making decisions we can't trace, in places where failure has consequences, deployed faster than anyone's understanding can keep up.
 
 I think it predicts current harm better than speculation about capability, because it's about what we can already see.
+
+Frank Pasquale's _The Black Box Society_ (2015) is the standard book on systems that decide without showing their reasons.
 
 ## How it shows up for me
 

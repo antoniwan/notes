@@ -3,7 +3,7 @@ title: 'Los portales'
 summary: 'Momentos en que te doblas tanto que te rompes y sales siendo otra persona.'
 language: es
 translationGroup: portals
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Los portales son mi palabra para los umbrales: "momentos en que nos doblamos, halamos o empujamos tanto que nos rompemos y nos volvemos otra persona, ojalá mejorada (aprendida) o realineada." Les digo portales porque son obvios cuando pasan y el cambio es claro como el cristal. Les podrías llamar recuerdos centrales.
 
 No siempre los escoges. Sí escoges lo que cargas al cruzar.
+
+Los antropólogos Arnold van Gennep y Victor Turner le pusieron nombre a la etapa del medio: liminalidad, cuando el yo de antes se fue y el nuevo todavía no se ha formado.
 
 ## Cómo se ve en mí
 

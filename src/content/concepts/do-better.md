@@ -3,7 +3,7 @@ title: 'Do better'
 summary: 'Two words that used to feel like an attack and became a standard I chose for myself.'
 language: en
 translationGroup: do-better
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 "Do better" is a motto. On its own it's just a demand. What changes it is who's saying it, and whether you've decided to own it.
 
 When someone else says it to you in anger, it lands as an accusation. When you say it to yourself, after being honest about what happened, it becomes a direction.
+
+It echoes a line widely attributed to Maya Angelou: "Do the best you can until you know better. Then when you know better, do better."
 
 ## How it shows up for me
 

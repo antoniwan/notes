@@ -3,7 +3,7 @@ title: 'Auditoría de hábitos frente a valores'
 summary: 'Escoge tus valores, y luego pregúntate con honestidad si tus hábitos diarios los muestran.'
 language: es
 translationGroup: habits-audit-against-values
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -21,7 +21,7 @@ Contestadas con honestidad y con regularidad, convierten los valores en un plan 
 
 ## Cómo se ve en mí
 
-La primera vez que lo hice, en 2024, mi respuesta a la primera pregunta fue "ni de broma". Esa fue la parte útil. Contestar con la verdad requiere rendir cuentas, honestidad, humildad y algo de vulnerabilidad.
+La primera vez que lo hice, mi respuesta a la primera pregunta fue "ni de broma". Esa fue la parte útil. Contestar con la verdad requiere rendir cuentas, honestidad, humildad y algo de vulnerabilidad.
 
 ## Para seguir
 

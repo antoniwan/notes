@@ -3,7 +3,7 @@ title: 'Empatía, compasión y autocompasión'
 summary: 'Entender lo que alguien siente, actuar para aliviarlo, y hacer lo mismo contigo.'
 language: es
 translationGroup: empathy-compassion-and-self-compassion
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La **empatía** es entender lo que otra persona siente. La **compasión** es actuar para aliviar su sufrimiento. La **autocompasión** es dirigir ese mismo cuidado hacia ti.
 
 ¿Cómo puedo ofrecerles compasión a otros si no la uso para dignificarme a mí mismo como ser humano?
+
+Kristin Neff divide la autocompasión en tres partes: bondad contigo, humanidad compartida y atención plena. Las investigaciones de Tania Singer y Olga Klimecki muestran que la empatía y la compasión funcionan por circuitos distintos (2014).
 
 ## Cómo se ve en mí
 

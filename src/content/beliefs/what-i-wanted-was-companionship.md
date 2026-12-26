@@ -3,7 +3,7 @@ title: 'What I wanted was companionship'
 summary: 'Sometimes what we call a search for love is a simpler, older need: someone beside us.'
 language: en
 translationGroup: what-i-wanted-was-companionship
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'people'
 ---
 
@@ -14,6 +14,8 @@ All my life I thought I was looking for love. What I was really looking for was 
 ## Where it comes from
 
 I love being alone. I really do. I always thought that wasn't completely natural, that it came from my upbringing, so I kept telling myself I needed love. Then I started living with a dog, a big pit bull, and one morning in the sun after giving her a bath I finally had words for it. We give each other companionship, and life is so much better.
+
+D. W. Winnicott wrote about "the capacity to be alone" (1958), which begins as being alone in someone's presence.
 
 ## How it shows up for me
 

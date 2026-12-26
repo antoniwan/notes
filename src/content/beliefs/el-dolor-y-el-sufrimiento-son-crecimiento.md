@@ -3,7 +3,7 @@ title: 'El dolor y el sufrimiento son crecimiento'
 summary: 'Casi todo crecimiento viene de algún tipo de romperse y reconstruirse.'
 language: es
 translationGroup: pain-and-suffering-are-growth
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'el trabajo'
 ---
 
@@ -13,7 +13,9 @@ El dolor y el sufrimiento, al final, son crecimiento: evolución, y más fuerza.
 
 ## De dónde viene
 
-Lo escribí el día que cumplí 40, pero llevaba años dándole vueltas. En 2019 escribí que el trabajo duro o extenso casi siempre se convierte en algo positivo, aun cuando fracasas. Cuarenta años después, los tramos más duros de mi vida son también los que me hicieron quien me gusta ser.
+Lo escribí el día que cumplí 40, pero llevaba años dándole vueltas. Años antes ya había notado que el trabajo duro o extenso casi siempre se convierte en algo positivo, aun cuando fracasas. Cuarenta años después, los tramos más duros de mi vida son también los que me hicieron quien me gusta ser.
+
+Nietzsche: "Lo que no me mata me hace más fuerte". Las investigaciones de Tedeschi y Calhoun sobre crecimiento postraumático encontraron que le pasa a mucha gente, aunque no a todos.
 
 ## Cómo se ve en mí
 

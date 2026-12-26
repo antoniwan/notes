@@ -3,7 +3,7 @@ title: 'Ideas are free'
 summary: 'Ideas, frameworks and writing should be free. What you can fairly sell is a thing people use.'
 language: en
 translationGroup: ideas-are-free
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'learning'
 ---
 
@@ -14,6 +14,8 @@ Ideas are free. Frameworks are free. Writing like this should be free. What some
 ## Where it comes from
 
 I've learned almost everything I know from people who gave it away: blog posts, forums, open source, a friend explaining something at lunch. Charging for the idea itself always felt to me like charging for the air.
+
+Thomas Jefferson wrote in 1813 that whoever lights a candle from mine gets light without darkening me. The free software and open source movements are built on the same idea.
 
 ## How it shows up for me
 

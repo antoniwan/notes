@@ -3,7 +3,7 @@ title: 'El duelo limpio'
 summary: 'Tristeza sin drama, sin confusión y sin fantasía. El dolor, nombrado con precisión.'
 language: es
 translationGroup: clean-grief
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 El duelo limpio es un duelo al que se le permite ser solo duelo. Sin historia sobre de quién es la culpa, sin fantasía de cómo pudo haber sido, sin actuarlo para nadie. El dolor se nombra por lo que es, y con eso basta.
 
 No es un duelo más pequeño. Muchas veces es más grande, porque nada se interpone para sentirlo.
+
+La parábola budista de la segunda flecha hace la misma división: la primera flecha es el dolor, la segunda es lo que le añadimos.
 
 ## Cómo se ve en mí
 

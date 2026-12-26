@@ -3,12 +3,14 @@ title: 'Humility and humor'
 summary: "I might be the one who's wrong. Might as well be able to laugh about it."
 language: en
 translationGroup: humility-and-humor
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Knowing you're one person among many, and being able to laugh at yourself about it. The two go together: it's hard to be humble without humor, and humor without humility turns mean.
+
+Iris Murdoch defined humility as "selfless respect for reality." Socrates' only claim to wisdom was knowing that he didn't know.
 
 ## How it shows up for me
 

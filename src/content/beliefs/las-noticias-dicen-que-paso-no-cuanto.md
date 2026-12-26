@@ -3,7 +3,7 @@ title: 'Las noticias dicen que pasó, no cuánto'
 summary: 'Las noticias te pueden decir que algo pasó. No te pueden decir cuánto de eso hay en el mundo.'
 language: es
 translationGroup: the-news-says-that-not-how-much
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'la honestidad'
 ---
 
@@ -14,6 +14,8 @@ Las noticias te pueden decir que algo pasó. No te pueden decir cuánto de eso h
 ## De dónde viene
 
 Lo noté escribiendo sobre la violencia y los feeds que la amplifican. Una historia es cierta, me llega, y de repente mi imagen del mundo entero se movió, aunque el tamaño del mundo no cambió. Cada uno de nosotros solo puede mirar por una cerradura pequeña.
+
+Tversky y Kahneman le llamaron a la trampa el heurístico de disponibilidad (1973): juzgamos cuán común es algo por lo fácil que nos vienen ejemplos a la mente.
 
 ## Cómo se ve en mí
 

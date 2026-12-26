@@ -3,7 +3,7 @@ title: 'La cuenta del apego'
 summary: 'Depósitos pequeños y regulares de atención completa que evitan los conflictos grandes.'
 language: es
 translationGroup: attachment-banking
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La cuenta del apego es poner conexión antes de necesitarla. Mi versión es más o menos treinta minutos en la mañana y treinta en la noche, en las bisagras del día, de atención que no se comparte con un teléfono ni con una tarea.
 
 La idea es conexión al por mayor para evitar conflicto al detal. Un nene que tuvo tiempo de verdad en el desayuno tiene menos razones para pelear por él a las seis de la tarde.
+
+Stephen Covey le llamó la cuenta bancaria emocional en _Los 7 hábitos de la gente altamente efectiva_ (1989), y las investigaciones de John Gottman sobre responder a los pequeños llamados de atención apuntan a lo mismo.
 
 ## Cómo se ve en mí
 

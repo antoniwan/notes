@@ -3,12 +3,14 @@ title: 'Respirar'
 summary: 'Hacer más lenta la respiración a propósito, para calmarte y poner tu atención en una sola cosa.'
 language: es
 translationGroup: breathing
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Respirar profundo y con intención: la herramienta más sencilla que siempre llevas encima. Hacer la respiración más lenta a propósito ayuda a que el cuerpo se asiente y enfoca tu atención en una cosa a la vez.
+
+El yoga lleva siglos trabajando la respiración como pranayama. Un estudio de Stanford de 2023 (Balban y colegas) encontró que cinco minutos al día de respiración lenta, con exhalaciones largas, mejoraron el ánimo más que la meditación de atención plena.
 
 ## Cómo se ve en mí
 

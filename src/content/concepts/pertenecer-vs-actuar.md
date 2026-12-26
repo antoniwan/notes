@@ -3,7 +3,7 @@ title: 'Pertenecer vs. actuar'
 summary: 'Que te acepten por lo que produces no es lo mismo que te conozcan por quien eres.'
 language: es
 translationGroup: belonging-vs-performance
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 **Actuar** es mostrar competencia sin estar presente: el cuidado usado como técnica, una identidad construida alrededor de parecer la persona correcta en el salón. **Pertenecer** es que te reconozcan como eres, sin pagar ese impuesto de la actuación.
 
 Cuando el cariño fue condicional al crecer, el cerebro puede aprender una ecuación temprano: actuar es igual a amor. Funciona por un tiempo. También agota, y es solitario, porque nadie conoce a la persona detrás del trabajo.
+
+Carl Rogers le llamó a la versión de rendimiento "condiciones de valía": un cariño que hay que ganarse.
 
 ## Cómo se ve en mí
 

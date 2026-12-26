@@ -3,7 +3,7 @@ title: 'El coraje como señal'
 summary: 'El coraje es información antes de ser una estrategia. Casi siempre señala un límite, una amenaza, o un valor bajo presión.'
 language: es
 translationGroup: anger-as-signal
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 El coraje es calor con un mensaje adentro. Nombra un límite que se está cruzando, una amenaza, o algo que te importa bajo presión. Tratarlo solo como una falta de compostura bota el mensaje.
 
 Una imagen me ayuda: el coraje es el guardaespaldas parado frente al dolor. Decirle a alguien qué protege el guardaespaldas es abrirte. Dejar que el guardaespaldas tire puños es solo descargar.
+
+Aristóteles dijo lo mismo del coraje: la destreza está en enojarte con la persona correcta, en la medida correcta, en el momento correcto.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'YHLQMDLG'
 summary: '"Yo hago lo que me da la gana": I do whatever I want. My operating principle for forty years, until it met its limit.'
 language: en
 translationGroup: yhlqmdlg
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Bad Bunny, YHLQMDLG (2020)'
 ---
 
@@ -12,6 +12,8 @@ origin: 'Bad Bunny, YHLQMDLG (2020)'
 YHLQMDLG stands for _"Yo hago lo que me da la gana,"_ Puerto Rican Spanish for "I do whatever I feel like." Bad Bunny made the acronym famous as an album title in 2020.
 
 For me it's been a personal operating principle: radical autonomy, nobody tells me how to live. It works beautifully until you meet something that really doesn't care what you want.
+
+Isaiah Berlin's "Two Concepts of Liberty" (1958) separates freedom from interference from the freedom to steer your own life.
 
 ## How it shows up for me
 

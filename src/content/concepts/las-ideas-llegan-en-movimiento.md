@@ -3,13 +3,15 @@ title: 'Las ideas llegan en movimiento'
 summary: 'Las mejores ideas suelen aparecer cuando la mente está ocupada en algo liviano, no cuando está forzándose.'
 language: es
 translationGroup: ideas-come-in-motion
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Lenox Riley Lohr, vía las notas de Noah Zender'
 ---
 
 ## Qué es
 
 Lenox Lohr, un expresidente de NBC, notó que las ideas le llegaban con más facilidad haciendo algo que mantiene la mente alerta sin forzarla: afeitarse, guiar, cortar madera, pescar, o simplemente conversar. Algunas de sus mejores ideas salieron de cosas que aprendió de casualidad, sin ninguna relación con su trabajo. La mente necesita un poco de espacio para hacer conexiones inesperadas.
+
+Graham Wallas le llamó incubación a la parte escondida (1926): la etapa en que la mente trabaja un problema mientras haces otra cosa.
 
 ## Cómo se ve en mí
 

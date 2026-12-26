@@ -3,12 +3,14 @@ title: 'A phrase as a lid'
 summary: "Some phrases aren't comfort. They're a lid we put on someone's feelings so we don't have to do the whole thing."
 language: en
 translationGroup: a-phrase-as-a-lid
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 A phrase is what you reach for when you don't want to do the whole thing, really. Families pass down little sentences, used for everything, that end a moment instead of meeting it. The same words can be a gift or a lid depending on why you say them.
+
+John Gottman calls this emotion dismissing, as opposed to emotion coaching, in _Raising an Emotionally Intelligent Child_ (1997).
 
 ## How it shows up for me
 

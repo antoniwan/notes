@@ -3,12 +3,14 @@ title: 'Humildad y humor'
 summary: 'Puede que el equivocado sea yo. Mejor poder reírme de eso.'
 language: es
 translationGroup: humility-and-humor
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Saber que eres una persona entre muchas, y poder reírte de ti mismo por eso. Las dos van juntas: es difícil ser humilde sin humor, y el humor sin humildad se pone cruel.
+
+Iris Murdoch definió la humildad como "respeto desinteresado por la realidad". La única sabiduría que reclamaba Sócrates era saber que no sabía.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'Distributed identity'
 summary: "Who you are, socially, is partly built in other people's minds. Each person sees a different you."
 language: en
 translationGroup: distributed-identity
-revised: 2026-10-27
+revised: 2026-12-26
 origin: "Marcel Proust, In Search of Lost Time, via Noah Zender's notes"
 ---
 
@@ -12,6 +12,8 @@ origin: "Marcel Proust, In Search of Lost Time, via Noah Zender's notes"
 Marcel Proust wrote that "our social personality is a creation of the minds of others." Even seeing someone we know is mostly intellectual: we project our idea of them onto their face. In his novel, the same man is a refined gentleman to high society and just a pleasant dinner guest to the narrator's family.
 
 Identity, in this view, isn't one fixed thing. It's a kaleidoscope, shifting with whoever is looking.
+
+William James wrote in 1890 that a person has as many social selves as there are people who know them.
 
 ## How it shows up for me
 

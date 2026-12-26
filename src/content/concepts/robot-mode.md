@@ -3,7 +3,7 @@ title: 'Robot mode'
 summary: 'Total concentration, perform at all costs. I hate it and I love it.'
 language: en
 translationGroup: robot-mode
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Robot mode is my name for a state of total concentration: breathe, lock in, perform, get it done, feelings later. It's the mode that wins deadlines, games and hard weeks.
 
 The cost is that the person inside the robot doesn't get looked after. An AI once summed it up for me as self-abandonment for performance, and it stung because it was fair.
+
+It's the opposite of flow as Mihaly Csikszentmihalyi described it: flow is absorbed and rewarding in itself, this is grim focus you pay for later.
 
 ## How it shows up for me
 

@@ -3,7 +3,7 @@ title: 'Story, incentives, outcomes'
 summary: 'To understand a company, look past the story it tells to the incentives it has and the outcomes that pile up downstream.'
 language: en
 translationGroup: story-incentives-outcomes
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -16,9 +16,11 @@ A three-part model for how powerful companies operate:
 
 When the story and the outcomes disagree, believe the incentives.
 
+Charlie Munger's version: "Show me the incentive and I'll show you the outcome."
+
 ## How it shows up for me
 
-I first wrote it about AI companies, but it works for anyone, including me. When my story about myself doesn't match what happens around me, I look at what I'm actually rewarded for.
+It fits AI companies, but it works for anyone, including me. When my story about myself doesn't match what happens around me, I look at what I'm actually rewarded for.
 
 ## Go next
 

@@ -3,7 +3,7 @@ title: 'El feedback es rey'
 summary: 'El feedback de gente que sabe más que tú, halagador o no, siempre sube el nivel del trabajo.'
 language: es
 translationGroup: feedback-is-king
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'el trabajo'
 ---
 
@@ -14,6 +14,8 @@ El feedback es rey en todo lo que hago. Traer a gente que sabe de un tema más q
 ## De dónde viene
 
 Me lo enseñó el trabajo, una y otra vez. Algunos de los mejores saltos que he dado salieron de un solo comentario de un colega que vio algo que yo no veía. Últimamente estoy aprendiendo de compañeros más jóvenes y más viejos en el mismo trabajo, y sigo preguntándome qué cambió: ¿soy más sabio, o simplemente escucho mejor?
+
+Las investigaciones de Anders Ericsson sobre práctica deliberada encontraron que mejorar requiere feedback específico, y John Stuart Mill argumentó en _Sobre la libertad_ que solo conoces tu postura cuando has oído la del otro lado.
 
 ## Cómo se ve en mí
 

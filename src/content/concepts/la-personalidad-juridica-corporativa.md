@@ -3,7 +3,7 @@ title: 'La personalidad jurídica corporativa'
 summary: 'Que la ley trate a las compañías como personas, desde lo aburrido hasta lo constitucional.'
 language: es
 translationGroup: corporate-personhood
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La personalidad jurídica corporativa tiene dos capas. La aburrida le permite a una compañía firmar contratos, tener propiedad, demandar y ser demandada, que es como funcionan los negocios. La discutida le extiende derechos constitucionales, como la libertad de expresión o de culto, a las corporaciones.
 
 Casi toda la pelea es sobre la segunda capa, sobre todo cuando "expresión" incluye gastar dinero en elecciones.
+
+La idea viene de una nota del relator en _Santa Clara County v. Southern Pacific Railroad_ (1886) y llegó a su forma moderna en _Citizens United v. FEC_ (2010).
 
 ## Cómo se ve en mí
 

@@ -3,12 +3,14 @@ title: 'Proveer'
 summary: 'Asegurarme de que los míos estén cubiertos. Cocinar la cena cuenta.'
 language: es
 translationGroup: provision
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Darle a la gente a tu alrededor lo que necesita para estar segura y bien: comida, un techo, servicios de salud, tiempo.
+
+La ética del cuidado, en Joan Tronto y Nel Noddings, trata esto como trabajo moral: que te importe, hacerte cargo, cuidar.
 
 ## Cómo se ve en mí
 

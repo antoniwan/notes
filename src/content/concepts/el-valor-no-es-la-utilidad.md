@@ -3,12 +3,14 @@ title: 'El valor no es la utilidad'
 summary: 'Un mundo de verdad desarrollado no haría que la gente se ganara el derecho a que la traten con dignidad.'
 language: es
 translationGroup: worth-is-not-usefulness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 En algún momento cambiamos la idea de ser humano por la idea de ser _útil_. Un mundo de verdad desarrollado no le exigiría a nadie ganarse el derecho a ser tratado con dignidad. Si la dignidad hay que ganársela, no somos una sociedad. Somos una competencia disfrazada de sociedad.
+
+Kant hizo la misma distinción: las cosas tienen precio, las personas tienen dignidad.
 
 ## Cómo se ve en mí
 

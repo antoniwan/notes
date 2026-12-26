@@ -3,12 +3,14 @@ title: 'Accountability systems'
 summary: "Ways of keeping your commitments visible against what actually happens, for the days motivation doesn't show up."
 language: en
 translationGroup: accountability-systems
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Accountability is keeping your values and commitments visible next to what actually happened. Practices, deadlines, public promises and other people can all give you feedback when motivation alone won't carry the work.
+
+Behavioral economists call these commitment devices. The oldest one on record is Odysseus, tied to the mast so he could hear the Sirens and not steer toward them.
 
 ## How it shows up for me
 

@@ -3,7 +3,7 @@ title: 'The published price'
 summary: 'The number of asks a kid learns it takes before you give in or blow up. They learn it exactly.'
 language: en
 translationGroup: the-published-price
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 The published price is the number of times a child learns they have to ask, whine or push before an adult either gives in or escalates. Kids calibrate to it with incredible accuracy. If it's always the fourth ask, the first three don't matter.
 
 Their behavior tracks the price, not the lesson you think you're teaching.
+
+B. F. Skinner showed why the opposite is so sticky: rewards that come unpredictably, intermittent reinforcement, keep people hooked longest.
 
 ## How it shows up for me
 

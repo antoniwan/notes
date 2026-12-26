@@ -3,12 +3,14 @@ title: 'Precisión'
 summary: 'No decir "siempre" cuando quiero decir "a veces".'
 language: es
 translationGroup: precision
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Ser exacto: en el lenguaje, en el oficio y en el trabajo técnico. Una afirmación precisa dice hasta dónde llega y qué tan seguro estás. Eso es distinto del pulido, que solo hace que algo parezca terminado.
+
+"La política y el idioma inglés" de George Orwell (1946) es la defensa clásica de las palabras sencillas y exactas.
 
 ## Cómo se ve en mí
 
