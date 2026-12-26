@@ -42,7 +42,7 @@ Fonts load through Astro's font API (`astro.config.mjs`, Fontsource):
 - **The layout sets the width.** A block never caps its own width. Running text stops at `--measure` (45rem, `max-w-measure`); display headings at `--measure-title` (18ch). Essays are one `--measure` column beside the contents rail.
 - **One 4px rhythm.** Line heights use the seven named steps (`--leading-none|display|tight|snug|normal|relaxed|loose`). Margins, padding, and gaps sit on the 4px scale; a fluid value is wrapped in `round(nearest, …, 4px)`.
 - **Fixed things name a token.** A drawer, toast, embed, aside, or author-sized figure uses a `--size-*` or `--figure-*` token, not a number.
-- **Home** sits on one twelve-column grid with `--grid-gap`.
+- **Home** sits on one twelve-column grid with `--grid-gap`. Its two lead highlights use the standard 16:10 card frame with the 3-line description, constrained like every other card. Tall portrait crops (4:5, 1:1) were tried in 7.20.0 and dropped at Antonio's request; don't bring them back.
 
 ### Figures in posts
 

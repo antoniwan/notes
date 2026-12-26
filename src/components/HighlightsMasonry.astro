@@ -365,10 +365,6 @@ const viewCounts = Object.fromEntries(views.map((view) => [view.id, view.posts.l
     min-width: 0;
   }
 
-  .highlights-opening .highlights-lead :global(article.postcard .image-container) {
-    aspect-ratio: 4 / 3;
-  }
-
   @media (min-width: 600px) {
     .highlights-leads {
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -452,30 +448,11 @@ const viewCounts = Object.fromEntries(views.map((view) => [view.id, view.posts.l
       grid-column: span 4;
     }
 
+    /* The leads keep PostCard's own 16:10 frame and 3-line description, on purpose: Antonio
+       prefers these constrained cards to tall 4:5 / 1:1 crops (2026-12-26). */
     .highlights-lead--second {
       grid-column: span 3;
-    }
-
-    .highlights-opening .highlights-lead :global(article.postcard .image-container) {
-      aspect-ratio: 4 / 5;
-    }
-
-    .highlights-lead--second {
       padding-top: 5rem;
-    }
-
-    .highlights-opening .highlights-lead--second :global(article.postcard .image-container) {
-      aspect-ratio: 1 / 1;
-    }
-
-    .highlights-opening .highlights-lead :global(article.postcard .postcard-title) {
-      font-size: clamp(1.4rem, 2vw, 1.85rem);
-    }
-
-    .highlights-opening .highlights-lead :global(article.postcard .postcard-description) {
-      display: block;
-      overflow: visible;
-      -webkit-line-clamp: unset;
     }
   }
 
