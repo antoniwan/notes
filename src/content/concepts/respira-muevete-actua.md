@@ -3,7 +3,7 @@ title: 'Respira, muévete, actúa'
 summary: 'Dos pasos para salir de la parálisis: respira hasta volver a tus sentidos, y luego da un paso físico.'
 language: es
 translationGroup: breathe-move-act
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -17,7 +17,7 @@ Es físico a propósito. La respiración va primero. El paso puede ser cualquier
 
 ## Cómo se ve en mí
 
-Lo escribí en 2024, después de demasiadas tardes atascado en mi cabeza. Todavía funciona. El paso casi siempre es hacia la cocina.
+Salió de demasiadas tardes atascado en mi cabeza, y todavía funciona. El paso casi siempre es hacia la cocina.
 
 ## Para seguir
 

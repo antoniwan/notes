@@ -3,7 +3,7 @@ title: 'Habits audit against values'
 summary: 'Pick your values, then ask honestly whether your daily habits show them.'
 language: en
 translationGroup: habits-audit-against-values
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -21,7 +21,7 @@ Answered honestly and regularly, it turns values into a continuous improvement p
 
 ## How it shows up for me
 
-The first time I did it, in 2024, my answer to question one was "hell, no, they did not." That was the useful part. Answering truthfully takes accountability, honesty, humility and some vulnerability.
+The first time I did it, my answer to question one was "hell, no, they did not." That was the useful part. Answering truthfully takes accountability, honesty, humility and some vulnerability.
 
 ## Go next
 

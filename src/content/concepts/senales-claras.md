@@ -3,7 +3,7 @@ title: 'Señales claras'
 summary: 'La ambigüedad sale cara. Pide señales limpias y claras, y dalas.'
 language: es
 translationGroup: clear-signals
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -14,7 +14,7 @@ La ambigüedad sale cara. La confusión drena las partes de ti que te tomó año
 
 ## Cómo se ve en mí
 
-Lo escribí después de que una conexión se apagó sin que ninguno de los dos lo dijera. Había pasado semanas descifrando silencios. Ahora prefiero decir lo sencillo, y tengo mucha menos paciencia con los jueguitos.
+Viene de una conexión que se apagó sin que ninguno de los dos lo dijera. Había pasado semanas descifrando silencios. Ahora prefiero decir lo sencillo, y tengo mucha menos paciencia con los jueguitos.
 
 La otra mitad es cumplirlo yo. Tampoco siempre soy claro, sobre todo cuando le tengo miedo a la respuesta.
 

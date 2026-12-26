@@ -16,7 +16,7 @@ Heidegger le llamó a este modo _das Man_, "el uno" (_Ser y tiempo_, 1927): vivi
 
 ## Cómo se ve en mí
 
-Escribí en 2024: "Me había quedado como un NPC sin vida, tropezando por un río de decisiones y reacciones sosas, flotando en lo que sentía como inercia y complacencia." Y: "Los NPC andan con libreto y sin consecuencia. Ya estaba harto de eso y busqué la ayuda que necesitaba."
+Por un tiempo me había quedado como un NPC sin vida, tropezando por un río de decisiones y reacciones sosas, flotando en lo que sentía como inercia y complacencia. Los NPC andan con libreto y sin consecuencia. Ya estaba harto de eso y busqué la ayuda que necesitaba.
 
 ## Para seguir
 

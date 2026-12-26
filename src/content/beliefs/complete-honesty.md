@@ -13,7 +13,7 @@ There's nothing better than being completely, 100% candid. Not brutal, not carel
 
 ## Where it comes from
 
-In 2014 a friend asked me how to tell his boss he was leaving. I told him to just be completely honest, that there was no other way. I've been saying versions of that ever since. In 2019 I wrote that our real crisis was an honesty and integrity crisis, and I still think so. I meant the country, and mostly the people leading it, because how they behave trickles down. But everyone has a little power over somebody, and a few months later I was asking myself how I could expect honesty from my children if I didn't live it. So I'm in that "our" too.
+In 2014 a friend asked me how to tell his boss he was leaving. I told him to just be completely honest, that there was no other way. I've been saying versions of that ever since. I think our real crisis is one of honesty and integrity. I mean the country, and mostly the people leading it, because how they behave trickles down. But everyone has a little power over somebody, and I've asked myself how I could expect honesty from my children if I didn't live it. So I'm in that "our" too.
 
 Kant held that lying is always wrong, and Sissela Bok's _Lying_ (1978) shows the hidden costs even small lies put on trust.
 

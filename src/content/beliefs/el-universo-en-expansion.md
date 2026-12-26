@@ -13,7 +13,7 @@ No creo en Dios. Creo en el universo en expansión: el que puedo ver, tocar y se
 
 ## De dónde viene
 
-Lo dije en una nota de voz temprano una mañana en 2023, probablemente guiando. Es la versión corta de un camino largo que me alejó de la religión y me acercó a algo que todavía puedo llamar asombro.
+Es la versión corta de un camino largo que me alejó de la religión y me acercó a algo que todavía puedo llamar asombro.
 
 Einstein le llamó a esto un "sentimiento religioso cósmico" ("Religión y ciencia", 1930), y _Un punto azul pálido_ de Carl Sagan es su versión moderna más conocida.
 

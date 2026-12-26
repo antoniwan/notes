@@ -8,7 +8,7 @@ revised: 2026-12-26
 
 ## Qué es
 
-Cuando digo "espíritu," me refiero a la parte no física de mí: mis emociones y mi carácter, lo que algunos llaman el alma. Lo escribí así en 2024: "Por 'espíritu' me refiero a la parte no física de mí. Mis emociones y mis caracteres, o el 'alma.'"
+Cuando digo "espíritu," me refiero a la parte no física de mí: mis emociones y mi carácter, lo que algunos llaman el alma.
 
 Soy ateo, así que la palabra no apunta a un ser sobrenatural. Apunta a algo real en mí que no es músculo ni hueso.
 

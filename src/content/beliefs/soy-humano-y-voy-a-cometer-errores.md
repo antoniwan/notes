@@ -13,7 +13,7 @@ Soy humano y voy a cometer errores. Y está bien.
 
 ## De dónde viene
 
-En 2020 hice un póster con solo esa oración, partida en cinco líneas, para verla todos los días. Eso es todo. No le añadí una razón porque no la necesita.
+Una vez hice un póster con solo esa oración, partida en cinco líneas, para verla todos los días. Eso es todo. No le añadí una razón porque no la necesita.
 
 Alexander Pope: "Errar es humano, perdonar es divino". Las investigaciones de Kristin Neff sobre autocompasión muestran que tratarte con bondad después de un error te hace más propenso a arreglarlo, no menos.
 

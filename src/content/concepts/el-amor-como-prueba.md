@@ -8,7 +8,7 @@ revised: 2026-12-26
 
 ## Qué es
 
-Esta es mi propia definición, de septiembre de 2026: "El amor es lo mejor para cada individuo sin apego. Incluye al individuo y su salud, muy objetivamente, tan objetivamente como podamos."
+Mi propia definición: "El amor es lo mejor para cada individuo sin apego. Incluye al individuo y su salud, muy objetivamente, tan objetivamente como podamos."
 
 Es más una prueba que un sentimiento. Puedes medir una acción con ella: ¿esto es lo mejor para esa persona, o lo mejor para mi necesidad de que me necesiten?
 
@@ -16,7 +16,7 @@ Tomás de Aquino definió el amor de la misma forma: querer el bien del otro. _E
 
 ## Cómo se ve en mí
 
-La uso como vara de medir hasta para cosas grandes. Ese mismo día escribí que el amor "tiene que ser lo suficientemente objetivo para juzgar las escrituras." Si una enseñanza no pasa la prueba del amor, no creo que merezca mi obediencia.
+La uso como vara de medir hasta para cosas grandes. Creo que el amor "tiene que ser lo suficientemente objetivo para juzgar las escrituras." Si una enseñanza no pasa la prueba del amor, no creo que merezca mi obediencia.
 
 ## Para seguir
 

@@ -22,7 +22,7 @@ Larry Wall, el creador del lenguaje Perl, puso la vagancia como la primera virtu
 
 ## Cómo se ve en mí
 
-Soy vago. De verdad. En 2008 escribí "la eficiencia es vagancia inteligente", y todavía lo creo. El truco está en la palabra _inteligente_: solo cuenta cuando el atajo es real, y no solo un paso que me estoy saltando.
+Soy vago. De verdad. La eficiencia es vagancia inteligente, y lo creo desde hace mucho. El truco está en la palabra _inteligente_: solo cuenta cuando el atajo es real, y no solo un paso que me estoy saltando.
 
 La diferencia la aprendí programando. Seguía haciendo commits directo a la rama principal porque se sentía más rápido. Veintidós commits salieron bien. Luego uno rompió el login, y había cambiado cinco segundos de crear una rama por treinta minutos de limpieza. No le digo vago a nadie por hacer lo mismo. Pero sé que en mí fue vagancia, porque sabía hacerlo mejor y me lo salté igual.
 

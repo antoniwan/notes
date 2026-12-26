@@ -13,7 +13,7 @@ Pain and suffering, in the end, are growth: evolution, and more strength. It sho
 
 ## Where it comes from
 
-I wrote it down on my 40th birthday, but I'd been circling it for years. In 2019 I wrote that hard or extensive labor almost always turns into something positive, even when failing. Forty years in, the hardest stretches of my life are also the ones that made me who I like being.
+I wrote it down on my 40th birthday, but I'd been circling it for years. Years before, I'd noticed that hard or extensive labor almost always turns into something positive, even when failing. Forty years in, the hardest stretches of my life are also the ones that made me who I like being.
 
 Nietzsche: "What does not kill me makes me stronger." Tedeschi and Calhoun's research on post-traumatic growth found that it happens for many people, though not for everyone.
 

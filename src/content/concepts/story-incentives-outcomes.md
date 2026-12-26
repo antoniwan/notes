@@ -20,7 +20,7 @@ Charlie Munger's version: "Show me the incentive and I'll show you the outcome."
 
 ## How it shows up for me
 
-I first wrote it about AI companies, but it works for anyone, including me. When my story about myself doesn't match what happens around me, I look at what I'm actually rewarded for.
+It fits AI companies, but it works for anyone, including me. When my story about myself doesn't match what happens around me, I look at what I'm actually rewarded for.
 
 ## Go next
 

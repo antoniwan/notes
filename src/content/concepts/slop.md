@@ -3,7 +3,7 @@ title: 'Slop'
 summary: "Low-quality content made in bulk with AI. Merriam-Webster's word of the year for 2025."
 language: en
 translationGroup: slop
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Merriam-Webster (2025); Simon Willison (2024)'
 ---
 
@@ -15,7 +15,7 @@ The programmer Simon Willison helped popularize it in 2024, comparing it to spam
 
 ## How it shows up for me
 
-I build things with AI every day, so I've had to think about where I stand. I wrote that "slop is still art, just sloppy," and I still think that. The line for me isn't whether AI touched it. It's whether a person cared, checked it and stood behind it.
+I build things with AI every day, so I've had to think about where I stand. I think slop is still art, just sloppy. The line for me isn't whether AI touched it. It's whether a person cared, checked it and stood behind it.
 
 ## Go next
 

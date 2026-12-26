@@ -20,7 +20,7 @@ La versión de Charlie Munger: "Enséñame el incentivo y te enseño el resultad
 
 ## Cómo se ve en mí
 
-Lo escribí primero sobre las empresas de IA, pero funciona para cualquiera, incluyéndome. Cuando la historia que cuento sobre mí no cuadra con lo que pasa a mi alrededor, miro qué es lo que de verdad me recompensa.
+Le aplica a las empresas de IA, pero funciona para cualquiera, incluyéndome. Cuando la historia que cuento sobre mí no cuadra con lo que pasa a mi alrededor, miro qué es lo que de verdad me recompensa.
 
 ## Para seguir
 

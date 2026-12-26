@@ -13,7 +13,7 @@ No hay nada mejor que ser completamente franco, cien por ciento. No brutal, no d
 
 ## De dónde viene
 
-En 2014 un amigo me preguntó cómo decirle a su jefe que se iba. Le dije que fuera completamente honesto, que no había otra manera. Desde entonces he dicho versiones de eso muchas veces. En 2019 escribí que nuestra verdadera crisis era una crisis de honestidad e integridad, y todavía lo creo. Me refería al país, y sobre todo a la gente que lo dirige, porque cómo se comportan baja hacia todos. Pero todo el mundo tiene un poquito de poder sobre alguien, y unos meses después me estaba preguntando cómo podía esperar honestidad de mis hijos si yo no la vivía. Así que yo también estoy en ese "nuestra".
+En 2014 un amigo me preguntó cómo decirle a su jefe que se iba. Le dije que fuera completamente honesto, que no había otra manera. Desde entonces he dicho versiones de eso muchas veces. Creo que nuestra verdadera crisis es de honestidad e integridad. Me refiero al país, y sobre todo a la gente que lo dirige, porque cómo se comportan baja hacia todos. Pero todo el mundo tiene un poquito de poder sobre alguien, y me he preguntado cómo podía esperar honestidad de mis hijos si yo no la vivía. Así que yo también estoy en ese "nuestra".
 
 Kant sostenía que mentir siempre está mal, y _Lying_ de Sissela Bok (1978) enseña lo que hasta las mentiras pequeñas le cuestan a la confianza.
 

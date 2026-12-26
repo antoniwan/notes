@@ -18,7 +18,7 @@ Los psicólogos sociales le llaman a la versión de grupo el error último de at
 
 ## Cómo se ve en mí
 
-Lo escribí sobre mi isla, pero lo veo también en empresas y familias. Cuando cada equipo tiene una historia donde el problema es otro, nada se mueve. El primer paso es revisar qué historia estoy contando yo.
+Empezó con mi isla, pero lo veo también en empresas y familias. Cuando cada equipo tiene una historia donde el problema es otro, nada se mueve. El primer paso es revisar qué historia estoy contando yo.
 
 ## Para seguir
 

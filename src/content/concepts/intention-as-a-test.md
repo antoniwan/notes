@@ -16,7 +16,7 @@ Acceptance and commitment therapy uses a similar check: is this a move toward wh
 
 ## How it shows up for me
 
-In 2025 I set three principles: discipline, intention, and then precision. Intention asks if I'm heading the right way. Precision asks if I'm putting the effort exactly where it belongs. I use this one most at night, when the phone is in my hand.
+I set myself three principles: discipline, intention, and then precision. Intention asks if I'm heading the right way. Precision asks if I'm putting the effort exactly where it belongs. I use this one most at night, when the phone is in my hand.
 
 ## Go next
 

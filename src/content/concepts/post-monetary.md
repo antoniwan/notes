@@ -1,6 +1,6 @@
 ---
 title: 'Post-monetary'
-summary: 'A dream I wrote down in 2015: a world that works together for real, without money in the middle.'
+summary: 'A dream: a world that works together for real, without money in the middle.'
 language: en
 translationGroup: post-monetary
 revised: 2026-12-26
@@ -8,7 +8,7 @@ revised: 2026-12-26
 
 ## What it is
 
-In 2015 I wrote to a friend that we should focus on two things, the human race and being happy, and that I hoped one day we could live in a world that was post-racial, post-monetary, post-segregation, post-homophobia, post-war.
+I once wrote to a friend that we should focus on two things, the human race and being happy, and that I hoped one day we could live in a world that was post-racial, post-monetary, post-segregation, post-homophobia, post-war.
 
 By post-monetary I meant working together for real, not poetically: each country focusing on what it does best, and everything shared. "It's not socialism, because socialism is controlled by a few."
 

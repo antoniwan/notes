@@ -13,7 +13,7 @@ Cooking is love. If loving is living, and cooking is life, then cooking is love.
 
 ## Where it comes from
 
-I said it into a voice memo in 2022, in Spanish, and I'd said a version of it in English two years earlier: that cooking is a sort of love, and it gives you time to meditate, to appreciate what you have, and to plan the day.
+I've said it for years, in Spanish and in English: cooking is a sort of love, and it gives you time to meditate, to appreciate what you have, and to plan the day.
 
 The anthropologist Richard Wrangham argues in _Catching Fire_ (2009) that cooking helped make us human, and put the shared meal at the center of life.
 

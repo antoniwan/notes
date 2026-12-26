@@ -13,7 +13,7 @@ Sistemas y procedimientos, como ley de vida. Si los tienes, puedes hacer lo que 
 
 ## De dónde viene
 
-Es lo único que mi papá me enseñó, y me lo enseñó bien: sistemas y procedimientos. En 2016 escribí que para sobresalir en cualquier cosa hace falta disciplina y sistemas que uno mismo hace cumplir, y que cualquier tarea se beneficia muchísimo de ellos.
+Es lo único que mi papá me enseñó, y me lo enseñó bien: sistemas y procedimientos. Creo que para sobresalir en cualquier cosa hace falta disciplina y sistemas que uno mismo hace cumplir, y que cualquier tarea se beneficia muchísimo de ellos.
 
 Una frase que se le atribuye comúnmente a W. Edwards Deming lo dice: un mal sistema le gana a una buena persona todas las veces.
 

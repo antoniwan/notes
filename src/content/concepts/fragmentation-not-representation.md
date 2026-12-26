@@ -18,7 +18,7 @@ Social psychologists call the group version the ultimate attribution error (Thom
 
 ## How it shows up for me
 
-I wrote it about my island, but I see it in companies and families too. When every team has a story where someone else is the problem, nothing moves. The first step is checking which story I'm telling.
+It started with my island, but I see it in companies and families too. When every team has a story where someone else is the problem, nothing moves. The first step is checking which story I'm telling.
 
 ## Go next
 

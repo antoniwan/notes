@@ -8,7 +8,7 @@ revised: 2026-12-26
 
 ## What it is
 
-When I say "spirit," I mean the non-physical part of myself: my emotions and my character, what some people call the soul. I wrote it this way in 2024: "By 'spirit', I mean the non-physical part of myself. My emotions and my characters, or the 'soul.'"
+When I say "spirit," I mean the non-physical part of myself: my emotions and my character, what some people call the soul.
 
 I'm an atheist, so the word doesn't point to a supernatural being. It points to something real in me that isn't muscle or bone.
 

@@ -13,7 +13,7 @@ La raíz de todo el conocimiento humano son las preguntas. Cada respuesta que te
 
 ## De dónde viene
 
-Siempre he sido el niño, y luego el adulto, que hace una pregunta más. Lo dije en voz alta en una conversación en 2025 y me di cuenta de que era lo que estaba debajo de mi curiosidad.
+Siempre he sido el niño, y luego el adulto, que hace una pregunta más. Cuando por fin lo dije en voz alta, me di cuenta de que era lo que estaba debajo de mi curiosidad.
 
 El método socrático funciona a base de preguntas, y Karl Popper argumentó que el conocimiento crece a partir de problemas, no de acumular observaciones.
 

@@ -3,7 +3,7 @@ title: 'Respect is acknowledgment plus restraint'
 summary: "Respect isn't manners or tone of voice. It's seeing someone's needs and limits, and holding back your own preference."
 language: en
 translationGroup: respect-is-acknowledgment-plus-restraint
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -16,7 +16,7 @@ Respect is guardrails, not reins. And restraint isn't agreement. You can stop do
 
 I learned it the hard way, with a kid who asked me not to come into his room. I kept going in, because I was the parent. Eventually I stopped, and told him I disagreed. That was the respectful version, and it took me too long.
 
-In 2024 I put it differently: respect is a mutual energy that says I'll treat you with consideration and kindness even when I disagree with you, and expect the same back.
+Another way to say it: respect is a mutual energy that says I'll treat you with consideration and kindness even when I disagree with you, and expect the same back.
 
 ## Go next
 

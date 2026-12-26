@@ -13,7 +13,7 @@ I don't believe in God. I believe in the ever-expanding universe: the one I can 
 
 ## Where it comes from
 
-I said it into a voice memo early one morning in 2023, probably while driving. It's the short version of a long road away from religion and toward something I can still call wonder.
+It's the short version of a long road away from religion and toward something I can still call wonder.
 
 Einstein called this a "cosmic religious feeling" ("Religion and Science," 1930), and Carl Sagan's _Pale Blue Dot_ is its best-known modern version.
 

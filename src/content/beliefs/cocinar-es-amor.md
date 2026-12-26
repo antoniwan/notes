@@ -13,7 +13,7 @@ Cocinar es amor. Si amar es vivir, y cocinar es vida, cocinar es amor. Tú atrae
 
 ## De dónde viene
 
-Lo dije en una nota de voz en 2022, y dos años antes había dicho una versión en inglés: que cocinar es una forma de amor, y que te da tiempo para meditar, para apreciar lo que tienes y para planificar el día.
+Lo llevo años diciendo, en español y en inglés: cocinar es una forma de amor, y que te da tiempo para meditar, para apreciar lo que tienes y para planificar el día.
 
 El antropólogo Richard Wrangham argumenta en _Catching Fire_ (2009) que cocinar ayudó a hacernos humanos, y puso la comida compartida en el centro de la vida.
 

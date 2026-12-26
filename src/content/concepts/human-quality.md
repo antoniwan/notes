@@ -16,7 +16,7 @@ Plato asked the same question with the Ring of Gyges in the _Republic_: what wou
 
 ## How it shows up for me
 
-I wrote it in my journal like this: "You are from Cornell? Ah okay, but, tell me about your human quality, about how you treat the weak and defenseless. Tell me about your values. Tell me how you live your life when nobody is watching." I hold myself to the same question, and I don't always like the answer.
+The way I ask it: "You are from Cornell? Ah okay, but, tell me about your human quality, about how you treat the weak and defenseless. Tell me about your values. Tell me how you live your life when nobody is watching." I hold myself to the same question, and I don't always like the answer.
 
 ## Go next
 

@@ -13,7 +13,7 @@ I'm human, and I'm going to make mistakes. And that's okay.
 
 ## Where it comes from
 
-In 2020 I made a poster with just that sentence on it, broken over five lines, so I'd see it every day. It's the whole thing. I didn't add a reason because it doesn't need one.
+I once made a poster with just that sentence on it, broken over five lines, so I'd see it every day. It's the whole thing. I didn't add a reason because it doesn't need one.
 
 Alexander Pope: "To err is human, to forgive divine." Kristin Neff's research on self-compassion shows that being kind to yourself after a mistake makes you more likely to fix it, not less.
 

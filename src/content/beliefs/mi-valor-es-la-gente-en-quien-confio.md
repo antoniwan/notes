@@ -13,7 +13,7 @@ Mi valor no soy solo yo. Son las relaciones que he construido con gente en quien
 
 ## De dónde viene
 
-Creo alguna versión de esto desde mis veinte. En 2014 le dije a mi mamá que mi poder superior era la gente a mi alrededor, y que por eso me rodeo de gente que me edifique. En 2016, escogiendo mi próximo trabajo, escribí que necesitaba confiar en la gente a mi alrededor tanto como ellos tenían que confiar en mí, y que eso había que ganárselo.
+Creo alguna versión de esto desde mis veinte. Una vez le dije a mi mamá que mi poder superior era la gente a mi alrededor, y que por eso me rodeo de gente que me edifique. Después, escogiendo un trabajo, escribí que necesitaba confiar en la gente a mi alrededor tanto como ellos tenían que confiar en mí, y que eso había que ganárselo.
 
 "La fuerza de los lazos débiles" de Mark Granovetter (1973) y el trabajo de Robert Putnam sobre capital social miden lo que vale una red.
 

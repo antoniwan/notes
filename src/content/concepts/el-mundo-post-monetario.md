@@ -1,6 +1,6 @@
 ---
 title: 'Post-monetario'
-summary: 'Un sueño que escribí en 2015: un mundo que trabaja junto de verdad, sin el dinero en el medio.'
+summary: 'Un sueño: un mundo que trabaja junto de verdad, sin el dinero en el medio.'
 language: es
 translationGroup: post-monetary
 revised: 2026-12-26
@@ -8,7 +8,7 @@ revised: 2026-12-26
 
 ## Qué es
 
-En 2015 le escribí a un amigo que teníamos que enfocarnos en dos cosas, en la raza humana y en ser felices, y que esperaba que algún día pudiéramos vivir en un mundo post-racial, post-monetario, post-segregación, post-homofobia, post-guerra.
+Una vez le escribí a un amigo que teníamos que enfocarnos en dos cosas, en la raza humana y en ser felices, y que esperaba que algún día pudiéramos vivir en un mundo post-racial, post-monetario, post-segregación, post-homofobia, post-guerra.
 
 Por post-monetario quería decir trabajar juntos de verdad, no a nivel poético: cada país enfocado en lo que mejor hace, y todo compartido. "No es socialismo, porque el socialismo lo controlan unos cuantos."
 
