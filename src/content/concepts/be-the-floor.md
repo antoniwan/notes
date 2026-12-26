@@ -3,12 +3,14 @@ title: 'Be the floor'
 summary: 'When something rolls downhill at you, take it, and do not pass it to the person below you.'
 language: en
 translationGroup: be-the-floor
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Somebody has to be the floor. Not the floor you walk on, the floor like a wage floor: the number nobody is allowed to go under. When something rolls downhill at you, you take it, and you don't hand it to the person below you. It stops there, on you.
+
+Organizational research calls the failure version trickle-down abuse: harsh treatment from the top gets passed down the line (Mawritz and colleagues, 2012).
 
 ## How it shows up for me
 

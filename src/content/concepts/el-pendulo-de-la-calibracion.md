@@ -3,7 +3,7 @@ title: 'El péndulo de la calibración'
 summary: 'Ir de demasiado a muy poco mientras aprendes. El trabajo es un vaivén más corto, no la ausencia de vaivén.'
 language: es
 translationGroup: calibration-pendulum
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Cuando estás cambiando un hábito, te pasas. Demasiado fuerte se vuelve demasiado callado, demasiado duro se vuelve demasiado blando, y de vuelta. El péndulo de la calibración es ese vaivén. No es un defecto, es como se ve aprender desde adentro.
 
 La meta no es detener el péndulo. Es acortarlo, para que cada vaivén caiga un poco más cerca del centro.
+
+Aristóteles dio el mismo consejo: para enderezar un palo torcido, dóblalo un rato hacia el otro lado (_Ética a Nicómaco_ II.9).
 
 ## Cómo se ve en mí
 

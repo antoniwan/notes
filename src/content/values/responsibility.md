@@ -3,12 +3,14 @@ title: 'Responsibility'
 summary: "A title says what I'm called. Responsibility is what I'm counted on for."
 language: en
 translationGroup: responsibility
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Owning what's yours to answer for: your choices, your messes, and the people who depend on you. It also points forward. Responsibility isn't only cleaning up after the past, it's preparing for what comes next.
+
+Hans Jonas's _The Imperative of Responsibility_ (1979) argues for responsibility that looks forward, to what our actions will cause.
 
 ## How it shows up for me
 

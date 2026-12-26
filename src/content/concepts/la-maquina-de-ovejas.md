@@ -3,12 +3,14 @@ title: 'La máquina de ovejas'
 summary: 'La infraestructura que procesa a la gente como ganado mientras la hace sentir agradecida por la experiencia.'
 language: es
 translationGroup: the-sheep-machine
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 La máquina de ovejas es un nombre para los sistemas que procesan a los humanos como ganado mientras los hacen sentir agradecidos. Sus piezas incluyen la escasez artificial, el hiperindividualismo, la manipulación algorítmica, la psicología de las filas, los ciclos de imitar estatus, las suscripciones que no terminan, la mentalidad del pase rápido, y la explotación de las endorfinas.
+
+George Ritzer le llamó macdonaldización (1993): eficiencia, cálculo, previsibilidad y control, aplicados a la gente.
 
 ## Cómo se ve en mí
 

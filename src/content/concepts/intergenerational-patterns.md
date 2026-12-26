@@ -3,7 +3,7 @@ title: 'Intergenerational patterns'
 summary: 'Families pass down more than genes. Some of it is wound, some is gift. The work is choosing what continues.'
 language: en
 translationGroup: intergenerational-patterns
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Families transmit behaviors, beliefs, ways of coping and ways of relating. Some of that is trauma. Some of it is a gift. Most of it runs without anyone choosing it. The work of a generation is noticing the scripts and deciding which ones continue.
 
 Domains worth watching: parenting, emotion, masculinity, money, and truth.
+
+Selma Fraiberg called them "ghosts in the nursery" (1975), and Murray Bowen's family systems theory calls it multigenerational transmission.
 
 ## How it shows up for me
 

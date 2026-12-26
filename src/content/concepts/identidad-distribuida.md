@@ -3,7 +3,7 @@ title: 'Identidad distribuida'
 summary: 'Quién eres, socialmente, se construye en parte en la mente de los demás. Cada persona ve a un tú distinto.'
 language: es
 translationGroup: distributed-identity
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Marcel Proust, En busca del tiempo perdido, vía las notas de Noah Zender'
 ---
 
@@ -12,6 +12,8 @@ origin: 'Marcel Proust, En busca del tiempo perdido, vía las notas de Noah Zend
 Marcel Proust escribió que nuestra personalidad social es una creación de la mente de los demás. Hasta ver a alguien que conocemos es mayormente intelectual: proyectamos nuestra idea de esa persona sobre su cara. En su novela, el mismo hombre es un caballero refinado para la alta sociedad y apenas un invitado agradable para la familia del narrador.
 
 La identidad, vista así, no es una sola cosa fija. Es un caleidoscopio que cambia según quién mira.
+
+William James escribió en 1890 que una persona tiene tantos yo sociales como gente que la conoce.
 
 ## Cómo se ve en mí
 

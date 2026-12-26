@@ -3,12 +3,14 @@ title: 'Pragmatism over pride'
 summary: 'At 2 a.m., exploding is the path of least resistance. Helping takes effort.'
 language: en
 translationGroup: pragmatism-over-pride
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 When pride and practicality disagree, picking the practical thing. Pride asks "how does this make me look?" Pragmatism asks "what actually helps?"
+
+Augustine and Aquinas treated pride as the root vice, and C. S. Lewis called it "the great sin" (_Mere Christianity_).
 
 ## How it shows up for me
 

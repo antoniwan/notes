@@ -3,7 +3,7 @@ title: 'La empatía como armadura'
 summary: 'La empatía no es estar de acuerdo ni excusar. Es no dejar que un desconocido te secuestre el cerebro.'
 language: es
 translationGroup: empathy-as-armor
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -15,6 +15,8 @@ Tres pasos:
 - La **empatía** es la contramedida, el extintor. El recordatorio: no conozco su historia, y no necesito conocerla.
 
 La empatía aquí no es rendirse. Es protección, economía para el alma. No gastas tu paz en un desconocido que se te metió en el tapón.
+
+Los psicólogos le llaman al hábito contrario el error fundamental de atribución (Lee Ross, 1977): leer los malos momentos de los demás como si fueran su carácter. "This Is Water" de David Foster Wallace (2005) es el argumento más conocido para escoger la lectura generosa.
 
 ## Cómo se ve en mí
 

@@ -3,12 +3,14 @@ title: 'Curiosidad'
 summary: 'Cocina, código, hijos, este sitio. Todo empezó con "¿y eso cómo funciona?"'
 language: es
 translationGroup: curiosity
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Querer saber cómo funciona algo, por qué alguien hizo lo que hizo, o qué pasa si lo intentas de otra manera. No es lo mismo que acumular información. La curiosidad hace la próxima pregunta y después va y busca.
+
+George Loewenstein describió la curiosidad como una brecha de información (1994): la picazón de notar algo que no sabes.
 
 ## Cómo se ve en mí
 

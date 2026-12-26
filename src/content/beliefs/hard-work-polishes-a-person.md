@@ -3,7 +3,7 @@ title: 'Hard work polishes a person'
 summary: 'Sustained effort changes the person doing it, even when the work itself fails.'
 language: en
 translationGroup: hard-work-polishes-a-person
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'work'
 ---
 
@@ -14,6 +14,8 @@ Hard work polishes a person. Long, honest effort almost always turns into someth
 ## Where it comes from
 
 My parents taught it to my sister and me by doing it. I've been saying "hard work polishes a person" since at least 2014, to coworkers moving to new jobs and to younger cousins starting out.
+
+Max Weber traced the idea of work as character in _The Protestant Ethic and the Spirit of Capitalism_ (1905).
 
 ## How it shows up for me
 

@@ -3,12 +3,14 @@ title: 'Breathing'
 summary: 'Slowing your breath on purpose, to calm down and put your attention on one thing.'
 language: en
 translationGroup: breathing
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Deliberate, deep breathing: the simplest tool you always have with you. Slowing the breath down on purpose helps your body settle and narrows your attention to one thing at a time.
+
+Yoga has worked with breath for centuries as pranayama. A 2023 Stanford study (Balban and colleagues) found that five minutes a day of slow, exhale-heavy breathing lifted mood more than mindfulness meditation did.
 
 ## How it shows up for me
 

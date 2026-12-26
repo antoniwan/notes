@@ -3,7 +3,7 @@ title: 'Intention, as a test'
 summary: 'One question before a step: is this taking me closer to where I want to be, or further away?'
 language: en
 translationGroup: intention-as-a-test
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Intention, the way I use it, is a test you can run on any single step: "Is this step I'm going to take taking me closer or further from where I want to be?"
 
 It's small on purpose. You don't have to know the whole road. You just have to check the direction of the next step.
+
+Acceptance and commitment therapy uses a similar check: is this a move toward what I care about, or a move away from discomfort?
 
 ## How it shows up for me
 

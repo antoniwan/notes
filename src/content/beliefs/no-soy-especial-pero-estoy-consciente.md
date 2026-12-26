@@ -3,7 +3,7 @@ title: 'No soy especial, pero estoy consciente'
 summary: 'Darte cuenta de lo que haces no te hace mejor que nadie. Es una práctica.'
 language: es
 translationGroup: im-not-special-but-im-conscious
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'el sentido'
 ---
 
@@ -14,6 +14,8 @@ No soy especial, pero estoy consciente. Darme cuenta de lo que hago y por qué n
 ## De dónde viene
 
 Una tarde, después de jugar baloncesto, un hombre que repartía hojas sobre Jesús me miró a los ojos y me dio una. Como doce minutos después llegó a mi carro con la misma hoja y no me reconoció. Me quedé pensando: estás haciendo algo tan importante para ti. ¿Cómo lo puedes hacer tan inconscientemente?
+
+Sócrates dijo que la vida sin examen no vale la pena vivirla, y la práctica budista le llama a esa misma atención _sati_, atención plena.
 
 ## Cómo se ve en mí
 

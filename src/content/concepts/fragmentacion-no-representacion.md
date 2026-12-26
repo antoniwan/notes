@@ -3,7 +3,7 @@ title: 'Fragmentación, no representación'
 summary: 'Un sistema sobrevive cuando cada grupo explica su fracaso de una forma que protege su propia autoimagen.'
 language: es
 translationGroup: fragmentation-not-representation
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -13,6 +13,8 @@ La idea: Puerto Rico no tiene un problema de representación. Tiene un problema 
 La misma prueba aplica a todos los grupos, incluyendo a los que se ven como los conscientes, los críticos. Esa clase tiene su propio problema de fragmentación.
 
 El riesgo es que la gente siga confundiendo **identidad con acción**.
+
+Los psicólogos sociales le llaman a la versión de grupo el error último de atribución (Thomas Pettigrew, 1979): las fallas de los nuestros son mala suerte, las de ellos son lo que son.
 
 ## Cómo se ve en mí
 

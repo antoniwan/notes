@@ -3,7 +3,7 @@ title: 'Las cuatro capas de una noticia'
 summary: 'Cualquier pieza de periodismo se puede separar en hecho, contexto, encuadre y activación.'
 language: es
 translationGroup: four-layers-of-a-news-story
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -16,6 +16,8 @@ Cualquier noticia se puede separar en cuatro capas:
 4. **La activación.** Qué se te pide sentir o hacer por haberla leído.
 
 Una pieza sana pesa mucho en las dos primeras, es honesta sobre la tercera, y es ligera en la cuarta.
+
+La definición de encuadre de Robert Entman (1993) es la versión académica: escoger algunos aspectos de la realidad y hacerlos resaltar.
 
 ## Cómo se ve en mí
 

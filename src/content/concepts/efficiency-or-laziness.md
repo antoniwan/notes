@@ -3,7 +3,7 @@ title: 'Efficiency or laziness?'
 summary: 'Efficiency removes steps that add no value. Laziness skips steps that do, until the bill arrives.'
 language: en
 translationGroup: efficiency-or-laziness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -17,6 +17,8 @@ Laziness often looks like efficiency for a while. It's just laziness that hasn't
 Laziness gets a bad name, but a certain kind of it is a method: the refusal to do the same tedious thing twice. Its tools are automating processes, relearning fundamentals, careful planning and execution, and building expertise in the roughest areas so they stop being rough.
 
 Smooth is fast.
+
+Larry Wall, who created the Perl language, listed laziness as a programmer's first virtue: the kind that builds a tool so you never do the same chore twice.
 
 ## How it shows up for me
 

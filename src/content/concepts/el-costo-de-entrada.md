@@ -3,7 +3,7 @@ title: 'El costo de entrada'
 summary: 'Lo que le cuesta a alguien decirte la verdad. Bajarlo no es ablandarse, es conseguir mejor información.'
 language: es
 translationGroup: entry-cost
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 El costo de entrada es el precio que una persona paga, en miedo, esfuerzo o riesgo, antes de poder hablarte con honestidad. Cuando es alto, la gente administra lo que dice. Recibes respuestas pulidas y cuidadosas, que son mala señal.
 
 Bajar el costo de entrada no es bajar tus estándares. Es mejorar la calidad de la información que recibes.
+
+Las investigaciones de Amy Edmondson sobre seguridad psicológica (1999) miden lo mismo: cuánto cuesta hablar.
 
 ## Cómo se ve en mí
 

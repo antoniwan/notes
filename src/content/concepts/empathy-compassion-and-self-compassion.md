@@ -3,7 +3,7 @@ title: 'Empathy, compassion and self-compassion'
 summary: 'Understanding what someone feels, acting to ease it, and doing the same for yourself.'
 language: en
 translationGroup: empathy-compassion-and-self-compassion
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 **Empathy** is understanding what someone else feels. **Compassion** is acting to ease their suffering. **Self-compassion** is turning that same care toward yourself.
 
 How can I offer compassion to others if I won't use it to dignify myself as a human being?
+
+Kristin Neff breaks self-compassion into three parts: kindness to yourself, common humanity and mindfulness. Tania Singer and Olga Klimecki's research shows empathy and compassion run on different circuits (2014).
 
 ## How it shows up for me
 

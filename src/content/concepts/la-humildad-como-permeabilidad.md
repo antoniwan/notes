@@ -3,7 +3,7 @@ title: 'La humildad como permeabilidad'
 summary: 'Mantenerse lo suficientemente abierto para que la vida todavía te pueda enseñar. No es achicarse ni someterse.'
 language: es
 translationGroup: humility-as-permeability
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La humildad, como la entiendo yo, es permeabilidad: quedarse lo suficientemente abierto para que la vida todavía pueda llegarte y enseñarte algo. No es hacerte pequeño, y no es seguirle la corriente al que grite más.
 
 Una persona humilde puede tener confianza y aun así dejarse mover. Una persona orgullosa selló las paredes.
+
+Iris Murdoch definió la humildad como "respeto desinteresado por la realidad" (_La soberanía del bien_).
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'Humility as permeability'
 summary: 'Staying open enough that life can still teach you. Not smallness, not submission.'
 language: en
 translationGroup: humility-as-permeability
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Humility, the way I mean it, is permeability: staying open enough that life can still get through to you and teach you something. It isn't making yourself small, and it isn't going along with whoever's loudest.
 
 A humble person can be confident and still be moved. A proud person has sealed the walls.
+
+Iris Murdoch defined humility as "selfless respect for reality" (_The Sovereignty of Good_).
 
 ## How it shows up for me
 

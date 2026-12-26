@@ -3,7 +3,7 @@ title: 'El amor, como prueba'
 summary: 'El amor es lo mejor para cada persona, sin apego, tan objetivo como podamos.'
 language: es
 translationGroup: love-as-a-test
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Esta es mi propia definición, de septiembre de 2026: "El amor es lo mejor para cada individuo sin apego. Incluye al individuo y su salud, muy objetivamente, tan objetivamente como podamos."
 
 Es más una prueba que un sentimiento. Puedes medir una acción con ella: ¿esto es lo mejor para esa persona, o lo mejor para mi necesidad de que me necesiten?
+
+Tomás de Aquino definió el amor de la misma forma: querer el bien del otro. _El arte de amar_ de Erich Fromm (1956) lo trata como una práctica, no como un sentimiento.
 
 ## Cómo se ve en mí
 

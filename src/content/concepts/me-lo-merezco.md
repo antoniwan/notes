@@ -3,12 +3,14 @@ title: '"Me lo merezco"'
 summary: 'Cuando el descanso tiene que justificarse con lo que produjiste antes, el problema es la contabilidad, no el descanso.'
 language: es
 translationGroup: i-deserve-it
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 "Me lo merezco" suena a cuidarse. Muchas veces es contabilidad de recompensas: el descanso, una compra o un juego, justificados por lo que produjiste antes. La necesidad es real. El libro de cuentas alrededor es la señal. Significa que el que lleva la cuenta sigue funcionando, ahora sobre tu permiso para descansar en vez de sobre el juicio de los demás.
+
+Los psicólogos le llaman autolicencia (Uzma Khan y Ravi Dhar, 2006): usar el buen comportamiento de antes como permiso para el próximo gusto.
 
 ## Cómo se ve en mí
 

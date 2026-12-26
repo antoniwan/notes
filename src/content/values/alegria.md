@@ -3,12 +3,14 @@ title: 'Alegría'
 summary: 'Alegría sin razón. Tengo mucha, como mis hijos.'
 language: es
 translationGroup: joy
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Un contento que no necesita razón. Puede venir de hacer algo bien, y puede venir de no hacer nada.
+
+C. S. Lewis separó la alegría tanto de la felicidad como del placer (_Cautivado por la alegría_), y las investigaciones de Barbara Fredrickson muestran que las emociones positivas amplían lo que notamos y lo que podemos hacer.
 
 ## Cómo se ve en mí
 

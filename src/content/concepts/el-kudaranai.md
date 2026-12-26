@@ -3,7 +3,7 @@ title: 'Kudaranai'
 summary: 'Japonés para "trivial, sin valor, no importa." Mi abreviatura para desconectarme y llamarlo calma.'
 language: es
 translationGroup: kudaranai
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 _Kudaranai_ (くだらない) es japonés para "sin valor," "trivial," "no importa." Es una palabra de todos los días, un poco despectiva, como sacudirse algo por bobo.
 
 Yo la uso para un estado específico: una neutralidad desconectada donde nada parece valer la pena, así que nada puede doler.
+
+Los monjes cristianos antiguos tenían palabra para un primo de esto: la acedia, el "demonio del mediodía" que describió Evagrio Póntico, un no importarte nada que se hace pasar por descanso.
 
 ## Cómo se ve en mí
 

@@ -3,12 +3,14 @@ title: 'Paz'
 summary: 'Nada necesita arreglo ahora mismo, y el silencio basta. Todavía estoy aprendiendo a creerlo.'
 language: es
 translationGroup: peace
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Un estado asentado, por dentro y alrededor de ti, donde nada necesita arreglo ahora mismo.
+
+Pascal escribió que nuestros problemas vienen de no poder quedarnos tranquilos solos en un cuarto. En un estudio de 2014 (Wilson y colegas), mucha gente prefirió un choque eléctrico leve a quince minutos a solas con sus pensamientos.
 
 ## Cómo se ve en mí
 

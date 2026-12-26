@@ -3,7 +3,7 @@ title: 'El desahogo y la meditación'
 summary: 'Dos voces reales al escribir, el aforismo tranquilo y el chorro malhablado. La firma es el balance entre las dos.'
 language: es
 translationGroup: the-rant-and-the-meditation
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Algunos escritores tienen dos voces verdaderas. **La meditación** es controlada y aforística. **El desahogo** es malhablado, insistente, de corrido, a veces en mayúsculas.
 
 La meditación pura suena a sermón desde arriba. El desahogo puro gasta autoridad más rápido de lo que la construye. Ninguna sola es la voz. La firma es la proporción entre las dos, y hay que renegociarla en cada pieza.
+
+Lo apolíneo y lo dionisíaco de Nietzsche (_El nacimiento de la tragedia_, 1872) es la pareja clásica de orden y frenesí.
 
 ## Cómo se ve en mí
 

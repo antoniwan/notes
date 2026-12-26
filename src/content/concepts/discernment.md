@@ -3,7 +3,7 @@ title: 'Discernment'
 summary: "The trained ability to notice fine differences: signal from noise, gold from fool's gold."
 language: en
 translationGroup: discernment
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Discernment is precision of perception. It's the trained ability to notice fine distinctions: truth and falsehood, signal and noise, gold and fool's gold.
 
 It's not the same as judgment. Judgment is reaching a conclusion. Discernment is the noticing that comes before it. It needs honesty with yourself, slow seeing before reacting, and lots of feedback over time.
+
+The Ignatian tradition calls it discernment of spirits: noticing which inner movements lead toward life and which lead away.
 
 ## How it shows up for me
 

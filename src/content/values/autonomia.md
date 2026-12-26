@@ -3,12 +3,14 @@ title: 'Autonomía'
 summary: 'La libertad que quiero para mí se la debo a todos los demás.'
 language: es
 translationGroup: autonomy
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Ser el autor de tus propias decisiones. No "nadie me dice qué hacer", sino "me hago responsable de lo que hago con mi vida".
+
+Kant construyó la ética sobre darse a uno mismo la ley, y en psicología la teoría de la autodeterminación de Deci y Ryan pone la autonomía como necesidad humana básica.
 
 ## Cómo se ve en mí
 

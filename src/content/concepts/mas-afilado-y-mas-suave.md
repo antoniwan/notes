@@ -3,7 +3,7 @@ title: 'Más afilado y más suave'
 summary: 'Más claro en lo que quieres decir, más gentil en cómo lo dices. Las dos cosas a la vez.'
 language: es
 translationGroup: sharper-and-softer
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Más afilado y más suave es un cambio que noté en mí: volverme más claro y más amable al mismo tiempo. Más afilado porque mis palabras y mis intenciones cuadran, así que se me entiende mejor. Más suave porque no estoy quemando la energía de la gente a mi alrededor para llegar ahí.
 
 La gente tiende a pensar que una cosa cuesta la otra. En mi experiencia, crecen juntas.
+
+_Radical Candor_ de Kim Scott (2017) hace el mismo movimiento: importarte la persona y retarla de frente son dos perillas separadas, no una.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'Anger as signal'
 summary: 'Anger is information before it is a strategy. It usually points at a boundary, a threat, or a value under pressure.'
 language: en
 translationGroup: anger-as-signal
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Anger is heat with a message in it. It names a boundary being crossed, a threat, or something you care about under pressure. Treating it only as a failure of composure throws the message away.
 
 One image helps me: anger is the bodyguard standing in front of the hurt. Telling someone what the bodyguard is protecting is disclosure. Just letting the bodyguard swing is discharge.
+
+Aristotle said the same about anger: the skill is being angry at the right person, to the right degree, at the right time.
 
 ## How it shows up for me
 

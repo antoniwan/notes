@@ -3,12 +3,14 @@ title: 'Evidence-based journaling'
 summary: 'Against imposter syndrome: write down what you have actually done, named and specific, and read it back.'
 language: en
 translationGroup: evidence-based-journaling
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 When the voice says you're a fraud, answer with evidence. Write down the work you've actually done, with names, projects and skills, and read it back. Feelings argue loudly; a list just sits there being true.
+
+The feeling it answers was named the impostor phenomenon by Pauline Clance and Suzanne Imes in 1978.
 
 ## How it shows up for me
 

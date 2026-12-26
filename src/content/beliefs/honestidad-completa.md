@@ -3,7 +3,7 @@ title: 'Honestidad completa'
 summary: 'Ser completamente franco casi siempre es el mejor camino, aunque cueste.'
 language: es
 translationGroup: complete-honesty
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'la honestidad'
 ---
 
@@ -14,6 +14,8 @@ No hay nada mejor que ser completamente franco, cien por ciento. No brutal, no d
 ## De dónde viene
 
 En 2014 un amigo me preguntó cómo decirle a su jefe que se iba. Le dije que fuera completamente honesto, que no había otra manera. Desde entonces he dicho versiones de eso muchas veces. En 2019 escribí que nuestra verdadera crisis era una crisis de honestidad e integridad, y todavía lo creo.
+
+Kant sostenía que mentir siempre está mal, y _Lying_ de Sissela Bok (1978) enseña lo que hasta las mentiras pequeñas le cuestan a la confianza.
 
 ## Cómo se ve en mí
 

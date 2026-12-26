@@ -3,12 +3,14 @@ title: 'Action'
 summary: 'Thinking about it is not the same as doing it.'
 language: en
 translationGroup: action
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Moving from thinking to doing. Most of life changes because someone acted, not because someone understood.
+
+Aristotle said we become just by doing just acts: virtue is a practice, not a belief (_Nicomachean Ethics_ II).
 
 ## How it shows up for me
 

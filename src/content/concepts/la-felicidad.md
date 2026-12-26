@@ -3,7 +3,7 @@ title: 'La felicidad'
 summary: 'No es placer, ni un lugar donde te quedas. Llega en momentos, y llegan más cuando estoy en paz y alineado conmigo.'
 language: es
 translationGroup: happiness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -15,6 +15,8 @@ La felicidad se confunde con dos cosas que no es. No es placer, y no es un nivel
 **Crece sobre la paz.** La paz y la felicidad se usan como sinónimos, y creo que son distintas. La paz es un estado de base: estable, tranquilo, sin necesitar que nada cambie. La felicidad llega en picos, y cuando la persigues se puede volver una actuación. Enfócate en la paz, y la felicidad tiende a llegar sola, sin tener que agarrarla.
 
 **Es coherencia.** Lo escribí en noviembre de 2025: "La felicidad, universalmente, no es placer. Es alineación." Cuando lo que crees, lo que dices y lo que haces cuadran, hay una paz que aguanta hasta los días difíciles. Por eso la disciplina, el amor y el sentido pueden darle a la gente una paz profunda aunque estén sufriendo, y por eso el placer sin alineación se puede sentir tan vacío.
+
+Epicuro puso la tranquilidad, la _ataraxia_, en la base de una buena vida, y la _eudaimonia_ de Aristóteles quiere decir vivir bien de acuerdo a la virtud, no sentirse bien.
 
 ## Cómo se ve en mí
 

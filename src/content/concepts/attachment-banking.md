@@ -3,7 +3,7 @@ title: 'Attachment banking'
 summary: 'Small, regular deposits of undivided attention that keep the bigger conflicts from happening.'
 language: en
 translationGroup: attachment-banking
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Attachment banking is putting connection in before you need it. My version is about thirty minutes in the morning and thirty at night, at the hinges of the day, of attention that isn't split with a phone or a chore.
 
 The idea is wholesale connection to prevent retail conflict. A kid who got real time at breakfast has less reason to fight for it at six in the evening.
+
+Stephen Covey called it the emotional bank account in _The 7 Habits of Highly Effective People_ (1989), and John Gottman's research on turning toward small bids for attention points the same way.
 
 ## How it shows up for me
 

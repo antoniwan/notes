@@ -12,6 +12,8 @@ En 2015 le escribí a un amigo que teníamos que enfocarnos en dos cosas, en la 
 
 Por post-monetario quería decir trabajar juntos de verdad, no a nivel poético: cada país enfocado en lo que mejor hace, y todo compartido. "No es socialismo, porque el socialismo lo controlan unos cuantos."
 
+John Maynard Keynes imaginó algo parecido en "Las posibilidades económicas de nuestros nietos" (1930): un futuro donde el amor al dinero como posesión se vería como una "morbosidad algo repugnante".
+
 ## Cómo se ve en mí
 
 Esta la guardo como récord de quién era yo a finales de mis veintes, no como plan. Es ingenua, y todavía me cae bien el muchacho que la escribió. La parte que me quedo es la pregunta: ¿qué construiríamos si el dinero no fuera el punto?

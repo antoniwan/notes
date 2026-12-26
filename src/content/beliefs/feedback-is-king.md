@@ -3,7 +3,7 @@ title: 'Feedback is king'
 summary: 'Feedback from people who know more than you, flattering or not, always levels up the work.'
 language: en
 translationGroup: feedback-is-king
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'work'
 ---
 
@@ -14,6 +14,8 @@ Feedback is king for everything I do. Bringing in people who know a topic better
 ## Where it comes from
 
 Work taught it to me, over and over. Some of the best leaps I've made came from a single comment by a colleague who saw something I couldn't. Lately I've been learning from both younger and older peers at the same job, and I keep asking what changed: am I wiser, or just listening better?
+
+Anders Ericsson's research on deliberate practice found that improvement needs specific feedback, and John Stuart Mill argued in _On Liberty_ that you only know your view once you've heard the other side.
 
 ## How it shows up for me
 

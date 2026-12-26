@@ -3,7 +3,7 @@ title: 'Complete honesty'
 summary: 'Being completely candid is almost always the better path, even when it costs you.'
 language: en
 translationGroup: complete-honesty
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'honesty'
 ---
 
@@ -14,6 +14,8 @@ There's nothing better than being completely, 100% candid. Not brutal, not carel
 ## Where it comes from
 
 In 2014 a friend asked me how to tell his boss he was leaving. I told him to just be completely honest, that there was no other way. I've been saying versions of that ever since. In 2019 I wrote that our real crisis was an honesty and integrity crisis, and I still think so.
+
+Kant held that lying is always wrong, and Sissela Bok's _Lying_ (1978) shows the hidden costs even small lies put on trust.
 
 ## How it shows up for me
 

@@ -3,12 +3,14 @@ title: 'Presence'
 summary: 'Giving the moment in front of me my full attention.'
 language: en
 translationGroup: presence
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Being fully where you are, with the person or the task in front of you, instead of halfway somewhere else.
+
+Simone Weil wrote that "attention is the rarest and purest form of generosity."
 
 ## How it shows up for me
 

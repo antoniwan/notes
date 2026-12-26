@@ -3,7 +3,7 @@ title: Dignidad desde el nacimiento
 summary: Todo ser humano merece dignidad desde el momento en que nace. Dignidad real, no la falsa.
 language: es
 translationGroup: dignity-from-birth
-revised: 2026-12-25
+revised: 2026-12-26
 topic: la dignidad
 ---
 
@@ -14,6 +14,8 @@ Todo ser humano merece dignidad desde el momento en que nace. No una dignidad qu
 ## De dónde viene
 
 Mi mamá me enseñó a mirar a las personas a los ojos cuando me hablan. Me tomó años entender lo que de verdad me estaba enseñando: cuando miro los ojos de alguien, veo a una persona que tiene necesidades, igual que yo, y que merece respeto, igual que yo. No su ropa, ni su piel, ni su trabajo. Una persona. Un ser humano completo.
+
+La Declaración Universal de los Derechos Humanos abre con la misma afirmación: "Todos los seres humanos nacen libres e iguales en dignidad y derechos".
 
 ## Cómo se ve en mí
 

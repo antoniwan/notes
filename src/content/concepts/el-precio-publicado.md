@@ -3,7 +3,7 @@ title: 'El precio publicado'
 summary: 'Las veces que un nene aprende que tiene que pedir antes de que cedas o explotes. Lo aprende exacto.'
 language: es
 translationGroup: the-published-price
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 El precio publicado es la cantidad de veces que un niño aprende que tiene que pedir, quejarse o empujar antes de que un adulto ceda o se altere. Los nenes se calibran con una precisión increíble. Si siempre es a la cuarta, las primeras tres no importan.
 
 Su comportamiento sigue el precio, no la lección que tú crees que estás enseñando.
+
+B. F. Skinner demostró por qué lo contrario engancha tanto: las recompensas que llegan sin patrón, el refuerzo intermitente, son las que más amarran.
 
 ## Cómo se ve en mí
 

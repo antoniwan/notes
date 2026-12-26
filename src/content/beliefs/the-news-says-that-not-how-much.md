@@ -3,7 +3,7 @@ title: 'The news says that, not how much'
 summary: 'The news can tell you that something happened. It cannot tell you how much of it there is in the world.'
 language: en
 translationGroup: the-news-says-that-not-how-much
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'honesty'
 ---
 
@@ -14,6 +14,8 @@ The news can tell you that a thing happened. It cannot tell you how much of that
 ## Where it comes from
 
 I noticed it while writing about violence and the feeds that amplify it. A story is true, it reaches me, and suddenly my picture of the whole world has moved, even though nothing about the world's size changed. Each of us only gets to look through a small keyhole.
+
+Tversky and Kahneman called the trap the availability heuristic (1973): we judge how common something is by how easily examples come to mind.
 
 ## How it shows up for me
 

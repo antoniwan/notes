@@ -3,7 +3,7 @@ title: 'Dos marcos de respeto'
 summary: 'Un estándar generoso para todos los demás, y uno duro que me guardo solo para mí.'
 language: es
 translationGroup: two-respect-frameworks
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 A veces corres dos estándares de respeto a la vez sin darte cuenta. Uno es generoso: ¿esta persona lo está intentando en serio, vive con integridad, busca algo más grande que ella? El otro es duro y físico: ¿qué dicen su cuerpo, su rendimiento, su disciplina sobre su carácter?
 
 Los dos pueden ser reales. El problema empieza cuando nunca se reconcilian, y uno se usa calladito solo contra ti.
+
+La terapia cognitiva tiene una herramienta para esto, la técnica del doble estándar de David Burns: háblate como le hablarías a un amigo.
 
 ## Cómo se ve en mí
 

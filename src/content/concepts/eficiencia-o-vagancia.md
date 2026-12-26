@@ -3,7 +3,7 @@ title: '¿Eficiencia o vagancia?'
 summary: 'La eficiencia quita pasos que no añaden valor. La vagancia se salta los que sí, hasta que llega la factura.'
 language: es
 translationGroup: efficiency-or-laziness
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -17,6 +17,8 @@ La vagancia muchas veces parece eficiencia por un tiempo. Es solo vagancia a la 
 La vagancia tiene mala fama, pero cierto tipo es un método: negarse a hacer la misma cosa tediosa dos veces. Sus herramientas son automatizar procesos, volver a aprender lo fundamental, planificar y ejecutar con cuidado, y volverte experto en las partes más difíciles para que dejen de serlo.
 
 Lo suave es rápido.
+
+Larry Wall, el creador del lenguaje Perl, puso la vagancia como la primera virtud del programador: la que construye una herramienta para no hacer la misma tarea dos veces.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'Menor esfuerzo posible'
 summary: 'Living by the least effort possible. The opposite of how I was raised to work, with its own shadow.'
 language: en
 translationGroup: menor-esfuerzo-posible
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 _Menor esfuerzo posible_, or MEP, is Spanish for "least possible effort": doing only what's required, coasting, choosing the easy road by default.
 
 I use it as the counterpoint to my effort ethic. And the honest part is that the problem isn't only MEP itself. It's what happens in me when I see it: I start grading people, and grading turns into contempt.
+
+George Zipf called it the principle of least effort (1949). The judging half is close to the fundamental attribution error: reading someone's situation as their character.
 
 ## How it shows up for me
 

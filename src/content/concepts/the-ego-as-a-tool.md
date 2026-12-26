@@ -3,12 +3,14 @@ title: 'The ego as a tool'
 summary: "You don't fire the ego. You reassign it."
 language: en
 translationGroup: the-ego-as-a-tool
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Every part of the ego took a job at some point to protect you: the scorekeeper, the performer, the rebel, the one who numbs. Attack those parts and they escalate. The more useful move is to change who they report to. Each part keeps its skill and loses its old job.
+
+Richard Schwartz's Internal Family Systems works the same way: the mind is made of parts with protective jobs, met with curiosity instead of exiled.
 
 ## How it shows up for me
 

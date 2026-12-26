@@ -3,12 +3,14 @@ title: 'Provision'
 summary: 'Making sure my people are covered. Cooking dinner counts.'
 language: en
 translationGroup: provision
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Providing what the people around you need to be safe and well: food, a roof, health care, time.
+
+Care ethics, in Joan Tronto and Nel Noddings, treats this as moral work: caring about, taking care of, giving care.
 
 ## How it shows up for me
 

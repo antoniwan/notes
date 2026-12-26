@@ -3,7 +3,7 @@ title: 'El desvío cognitivo'
 summary: 'Una historia o un marco que se cuela por debajo de tus defensas para que veas algo cierto sobre ti.'
 language: es
 translationGroup: cognitive-bypass
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Un desvío cognitivo es cualquier marco o historia que le da la vuelta a las defensas de la mente, sobre todo la necesidad del ego de protegerse, para que una verdad difícil pueda llegar. Las parábolas hacen esto. También lo hace mirar la vida de otro y darte cuenta, poco a poco, de que es la tuya.
 
 No puedes discutir con una historia como discutes con una acusación, y por eso funciona.
+
+El caso clásico es el profeta Natán, que le contó al rey David la historia de una oveja robada para que David se juzgara a sí mismo sin darse cuenta (2 Samuel 12). Kierkegaard le llamó comunicación indirecta.
 
 ## Cómo se ve en mí
 

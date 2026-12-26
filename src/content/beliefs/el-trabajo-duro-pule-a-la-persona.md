@@ -3,7 +3,7 @@ title: 'El trabajo duro pule a la persona'
 summary: 'El esfuerzo sostenido cambia a quien lo hace, aunque el trabajo mismo fracase.'
 language: es
 translationGroup: hard-work-polishes-a-person
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'el trabajo'
 ---
 
@@ -14,6 +14,8 @@ El trabajo duro pule a la persona. El esfuerzo largo y honesto casi siempre se c
 ## De dónde viene
 
 Mis padres nos lo enseñaron a mi hermana y a mí haciéndolo. Llevo diciendo "hard work polishes a person" desde por lo menos 2014, a compañeros que se iban a otro trabajo y a primos más jóvenes que estaban empezando.
+
+Max Weber rastreó la idea del trabajo como carácter en _La ética protestante y el espíritu del capitalismo_ (1905).
 
 ## Cómo se ve en mí
 

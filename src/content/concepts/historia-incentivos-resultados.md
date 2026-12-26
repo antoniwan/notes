@@ -3,7 +3,7 @@ title: 'Historia, incentivos, resultados'
 summary: 'Para entender una empresa, mira más allá de la historia que cuenta, hacia sus incentivos y los resultados que se acumulan río abajo.'
 language: es
 translationGroup: story-incentives-outcomes
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -15,6 +15,8 @@ Un modelo de tres partes para entender cómo operan las empresas poderosas. Ese 
 3. **Resultados:** las consecuencias se acumulan río abajo, para todos los demás.
 
 Cuando la historia y los resultados no cuadran, créele a los incentivos.
+
+La versión de Charlie Munger: "Enséñame el incentivo y te enseño el resultado."
 
 ## Cómo se ve en mí
 

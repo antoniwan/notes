@@ -3,7 +3,7 @@ title: 'Four layers of a news story'
 summary: 'Any piece of journalism can be split into fact, context, framing and activation.'
 language: en
 translationGroup: four-layers-of-a-news-story
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -16,6 +16,8 @@ Any news story can be broken into four layers:
 4. **Activation.** What you're being asked to feel or do because you read it.
 
 A healthy piece is heavy on the first two, honest about the third, and light on the fourth.
+
+Robert Entman's definition of framing (1993) is the academic version: selecting some aspects of reality and making them more salient.
 
 ## How it shows up for me
 

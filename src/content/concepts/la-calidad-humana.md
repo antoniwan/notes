@@ -3,7 +3,7 @@ title: 'La calidad humana'
 summary: 'Cómo es una persona en cómo trata al débil y en cómo vive cuando nadie la está mirando.'
 language: es
 translationGroup: human-quality
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 La calidad humana es cómo una persona trata al débil y al indefenso, y cómo vive cuando nadie la está mirando. Los títulos no cuentan. El encanto tampoco.
 
 Es lo que de verdad quiero saber de alguien, y lo que un résumé nunca te dice.
+
+Platón hizo la misma pregunta con el anillo de Giges en la _República_: ¿qué harías si nadie pudiera verte nunca?
 
 ## Cómo se ve en mí
 

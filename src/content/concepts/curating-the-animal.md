@@ -3,12 +3,14 @@ title: 'Curating the animal'
 summary: "We are animals. The wisdom isn't escaping that, it's choosing which animal patterns to feed."
 language: en
 translationGroup: curating-the-animal
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 A lot of modern life feeds the animal that consumes, scrolls and buys, and starves the animal that creates, attunes and rests. The old split between "intelligence" and "animality" doesn't match how bodies actually work. The move isn't transcending the animal. It's curating it: choosing which mammal patterns to feed and which to put boundaries around.
+
+The philosopher Mary Midgley argued in _Beast and Man_ (1978) that reason is part of our animal nature, not its opposite.
 
 ## How it shows up for me
 

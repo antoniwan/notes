@@ -3,12 +3,14 @@ title: 'Peace'
 summary: "Nothing needs fixing right now, and the quiet is enough. I'm still learning to believe it."
 language: en
 translationGroup: peace
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 A settled state, inside and around you, where nothing needs fixing right now.
+
+Pascal wrote that our troubles come from not being able to sit quietly in a room alone. In a 2014 study (Wilson and colleagues), many people chose a mild electric shock over fifteen minutes alone with their thoughts.
 
 ## How it shows up for me
 

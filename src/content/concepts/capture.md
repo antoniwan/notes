@@ -3,7 +3,7 @@ title: 'Capture'
 summary: "When a useful system gets turned toward someone else's benefit, and the people using it blame themselves for the cost."
 language: en
 translationGroup: capture
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -13,6 +13,8 @@ Capture has three parts. Something was genuinely useful. It got redirected so th
 Feeds that started as a way to keep up with friends and became machines for outrage are the obvious example. There's also **voluntary capture**: choosing the outrage loop and the tribal validation over thinking for yourself.
 
 To call something captured, I try to name the idea, who benefits, what the division accomplishes for them, and how the story gets into our behavior or our rules.
+
+Economists call the institutional version regulatory capture (George Stigler, 1971): the watchdog ends up serving the ones it watches.
 
 ## How it shows up for me
 

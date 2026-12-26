@@ -3,12 +3,14 @@ title: 'Joy'
 summary: 'Gladness without a reason. I have a lot of it, like my children.'
 language: en
 translationGroup: joy
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 Gladness that doesn't need a reason. It can come from doing something well, and it can come from doing nothing at all.
+
+C. S. Lewis set joy apart from both happiness and pleasure (_Surprised by Joy_), and Barbara Fredrickson's research shows positive emotions widen what we notice and can do.
 
 ## How it shows up for me
 

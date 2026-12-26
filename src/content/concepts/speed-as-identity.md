@@ -3,7 +3,7 @@ title: 'Speed as identity'
 summary: 'When moving fast becomes who you are, every fast delivery raises the bar, and there is never an "enough."'
 language: en
 translationGroup: speed-as-identity
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Speed can become a way of avoiding scrutiny: if I ship fast enough, I'm safe. The trap is that every fast delivery resets the baseline. The next request assumes this speed is normal, and the one after that assumes it's slow. There's no ceiling where people say "that's enough output for one person." There's only the next ask.
 
 Other signs: over-delivering into a room that can't absorb it, delivering instead of disclosing, offering output where presence was asked for.
+
+It works like the hedonic treadmill (Brickman and Campbell, 1971): each new level quickly becomes the expected one.
 
 ## How it shows up for me
 

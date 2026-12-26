@@ -3,7 +3,7 @@ title: 'NPC'
 summary: 'Un personaje no jugador: alguien que corre con un libreto y por inercia en vez de con sus propias decisiones.'
 language: es
 translationGroup: npc
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -11,6 +11,8 @@ revised: 2026-10-27
 En los videojuegos, un NPC (personaje no jugador) corre con un libreto. Dice las mismas líneas y camina el mismo camino no importa lo que hagas. Como metáfora, es una persona que vive por inercia, reaccionando en vez de decidir.
 
 Es duro cuando se lo apuntas a otros. Es útil cuando te lo apuntas a ti.
+
+Heidegger le llamó a este modo _das Man_, "el uno" (_Ser y tiempo_, 1927): vivir como "se" hacen las cosas en vez de escoger.
 
 ## Cómo se ve en mí
 

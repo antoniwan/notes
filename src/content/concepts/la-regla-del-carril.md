@@ -3,12 +3,14 @@ title: 'La regla del carril'
 summary: 'Que la IA haga la infraestructura. Las oraciones, escríbelas tú.'
 language: es
 translationGroup: the-lane-rule
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Una regla para trabajar con IA: ella hace la infraestructura, mover, organizar, conectar, el trabajo que me gusta dirigir pero no ejecutar. La escritura que carga mis ideas sale de mis propios dedos, o de mi propia voz. Mientras más escribo yo, mejor la calidad. Esfuerzo igual a resultados.
+
+Joan Didion lo dijo claro en "Why I Write" (1976): "Escribo solamente para descubrir lo que estoy pensando."
 
 ## Cómo se ve en mí
 

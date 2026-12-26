@@ -3,7 +3,7 @@ title: 'Soy humano y voy a cometer errores'
 summary: 'Soy humano y voy a cometer errores. Y está bien.'
 language: es
 translationGroup: im-human-and-im-going-to-make-mistakes
-revised: 2026-10-27
+revised: 2026-12-26
 topic: 'los errores'
 ---
 
@@ -14,6 +14,8 @@ Soy humano y voy a cometer errores. Y está bien.
 ## De dónde viene
 
 En 2020 hice un póster con solo esa oración, partida en cinco líneas, para verla todos los días. Eso es todo. No le añadí una razón porque no la necesita.
+
+Alexander Pope: "Errar es humano, perdonar es divino". Las investigaciones de Kristin Neff sobre autocompasión muestran que tratarte con bondad después de un error te hace más propenso a arreglarlo, no menos.
 
 ## Cómo se ve en mí
 

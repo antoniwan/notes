@@ -3,7 +3,7 @@ title: 'Designed currents and natural currents'
 summary: 'Before you call something "just how things flow," ask whether someone dug the channel.'
 language: en
 translationGroup: designed-and-natural-currents
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Prompted by the Tao Te Ching'
 ---
 
@@ -12,6 +12,8 @@ origin: 'Prompted by the Tao Te Ching'
 Some things flow on their own: seeds grow up, roots grow down, cats land on their feet, winter turns into spring. Other things only look natural. Someone designed the current, with incentives, ads, laws or habits, and now it flows as if nobody were in charge.
 
 The distinction matters because the two need different responses. You go with a natural current. A designed one you can question, and sometimes redirect.
+
+Roland Barthes's _Mythologies_ (1957) is about exactly this: history and design passed off as nature.
 
 ## How it shows up for me
 

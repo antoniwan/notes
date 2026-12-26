@@ -3,7 +3,7 @@ title: 'Health extortion'
 summary: 'My name for health insurance that is tied to whoever employs you.'
 language: en
 translationGroup: health-extortion
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 "Health extortion" is my name for the U.S. system where health insurance is bound to your employer. Lose the job, lose the coverage. Want to leave a bad job, think about your kid's medicine first. Then come deductibles, networks and surprise bills on top.
 
 In 2020 I wrote that "health insurance" should be renamed "health extortion," and I haven't changed my mind.
+
+Economists call it job lock (Brigitte Madrian, 1994). The tie between jobs and health insurance in the U.S. dates from World War II wage controls, when employers competed with benefits instead of pay.
 
 ## How it shows up for me
 

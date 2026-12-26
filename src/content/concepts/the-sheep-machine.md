@@ -3,12 +3,14 @@ title: 'The sheep machine'
 summary: 'The infrastructure that processes people like livestock while making them grateful for the experience.'
 language: en
 translationGroup: the-sheep-machine
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
 
 The sheep machine is a name for the systems that process humans like livestock while making them grateful for it. Its parts include artificial scarcity, hyper-individualism, algorithmic manipulation, queue psychology, status-emulation cycles, subscription treadmills, the fast-pass mentality, and endorphin exploitation.
+
+George Ritzer called it McDonaldization (1993): efficiency, calculability, predictability and control, applied to people.
 
 ## How it shows up for me
 

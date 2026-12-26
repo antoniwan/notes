@@ -3,12 +3,14 @@ title: 'Solo sé la mitad'
 summary: 'Asume que tu entendimiento siempre está incompleto. La vida se hace más fácil.'
 language: es
 translationGroup: i-only-know-half-of-it
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Una suposición permanente: lo que creo que entiendo, solo sé la mitad. Siempre tengo algún defecto, mi visión siempre es parcial. Una vez eso está instalado para todo, la vida se hace más fácil, porque dejo de defender posiciones que nunca tuve completas.
+
+Sócrates decía que su única sabiduría era saber lo que no sabía, y el "lo que ves es todo lo que hay" de Daniel Kahneman le pone nombre a la trampa del otro lado.
 
 ## Cómo se ve en mí
 

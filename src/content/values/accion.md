@@ -3,12 +3,14 @@ title: 'Acción'
 summary: 'Pensarlo no es lo mismo que hacerlo.'
 language: es
 translationGroup: action
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
 
 Pasar de pensar a hacer. Casi todo en la vida cambia porque alguien actuó, no porque alguien entendió.
+
+Aristóteles decía que nos volvemos justos haciendo actos justos: la virtud es una práctica, no una creencia (_Ética a Nicómaco_ II).
 
 ## Cómo se ve en mí
 

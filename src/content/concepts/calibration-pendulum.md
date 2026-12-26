@@ -3,7 +3,7 @@ title: 'The calibration pendulum'
 summary: 'Swinging between too much and too little while you learn. The work is a smaller swing, not no swing.'
 language: en
 translationGroup: calibration-pendulum
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 When you're changing a habit, you overshoot. Too loud becomes too quiet, too harsh becomes too soft, then back. The calibration pendulum is that swing. It isn't a flaw, it's what learning looks like from the inside.
 
 The goal isn't to stop the pendulum. It's to shorten it, so each swing lands a little closer to the middle.
+
+Aristotle gave the same advice: to straighten a bent stick, bend it the other way for a while (_Nicomachean Ethics_ II.9).
 
 ## How it shows up for me
 

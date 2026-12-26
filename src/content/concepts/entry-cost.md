@@ -3,7 +3,7 @@ title: 'Entry cost'
 summary: 'What it costs someone to tell you the truth. Lowering it is not going soft, it is getting better data.'
 language: en
 translationGroup: entry-cost
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -11,6 +11,8 @@ revised: 2026-10-27
 Entry cost is the price a person pays, in fear, effort or risk, before they can speak honestly to you. When it's high, people manage what they say. You get polished, careful output, which is bad signal.
 
 Lowering the entry cost isn't softening your standards. It's improving the quality of the information you get.
+
+Amy Edmondson's research on psychological safety (1999) measures the same thing: how much it costs to speak up.
 
 ## How it shows up for me
 

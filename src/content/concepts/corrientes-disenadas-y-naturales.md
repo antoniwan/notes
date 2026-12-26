@@ -3,7 +3,7 @@ title: 'Corrientes diseñadas y corrientes naturales'
 summary: 'Antes de decir que algo "fluye así y ya", pregúntate si alguien cavó el canal.'
 language: es
 translationGroup: designed-and-natural-currents
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'A partir del Tao Te Ching'
 ---
 
@@ -12,6 +12,8 @@ origin: 'A partir del Tao Te Ching'
 Algunas cosas fluyen solas: las semillas crecen hacia arriba, las raíces hacia abajo, los gatos caen de pie, el invierno se convierte en primavera. Otras solo parecen naturales. Alguien diseñó la corriente, con incentivos, anuncios, leyes o hábitos, y ahora fluye como si nadie estuviera a cargo.
 
 La distinción importa porque las dos piden respuestas distintas. Con una corriente natural, te dejas llevar. Una diseñada la puedes cuestionar, y a veces redirigir.
+
+_Mitologías_ de Roland Barthes (1957) trata exactamente de esto: historia y diseño que se hacen pasar por naturaleza.
 
 ## Cómo se ve en mí
 

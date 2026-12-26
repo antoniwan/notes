@@ -3,7 +3,7 @@ title: 'YHLQMDLG'
 summary: '"Yo hago lo que me da la gana." Mi principio de vida por cuarenta años, hasta que encontró su límite.'
 language: es
 translationGroup: yhlqmdlg
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Bad Bunny, YHLQMDLG (2020)'
 ---
 
@@ -12,6 +12,8 @@ origin: 'Bad Bunny, YHLQMDLG (2020)'
 YHLQMDLG significa _"Yo hago lo que me da la gana."_ Bad Bunny hizo famosa la sigla como título de un álbum en 2020.
 
 Para mí ha sido un principio de vida: autonomía radical, nadie me dice cómo vivir. Funciona de maravilla hasta que te topas con algo que de verdad no le importa lo que tú quieras.
+
+"Dos conceptos de libertad" de Isaiah Berlin (1958) separa la libertad de que no te estorben de la libertad de dirigir tu propia vida.
 
 ## Cómo se ve en mí
 
