@@ -9,6 +9,12 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.20.2] — 2026-12-26
+
+### Fixed
+
+- Structured data names the author Antonio Rodríguez Martínez, with accents, as antoniwan.online and the other sites do for the same `@id`. The plain spelling is an alternate name; pages, feeds and the footer are unchanged.
+
 ## [7.20.1] — 2026-12-26
 
 ### Changed
