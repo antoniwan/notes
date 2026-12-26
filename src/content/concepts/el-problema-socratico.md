@@ -1,15 +1,15 @@
 ---
 title: 'El problema socrático'
-summary: 'Solo conocemos a Sócrates a través de Platón. Malentender es lo normal, aun entre los brillantes y los devotos.'
+summary: 'Conocemos a Sócrates sobre todo a través de Platón. Malentender es lo normal, aun entre los brillantes y los devotos.'
 language: es
 translationGroup: the-socratic-problem
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'David Deutsch, The Beginning of Infinity (2011), vía las notas de Noah Zender'
 ---
 
 ## Qué es
 
-Sócrates nunca escribió nada. Todo lo que sabemos de su filosofía nos llega a través de su estudiante Platón, lo que les deja a los historiadores "el problema socrático": ¿qué creía de verdad Sócrates, y qué le puso Platón en la boca?
+Sócrates nunca escribió nada. Casi todo lo que sabemos de su filosofía nos llega a través de su estudiante Platón, y el resto de Jenofonte, del dramaturgo Aristófanes y de lo que Aristóteles contó de segunda mano, y no siempre coinciden. Eso les deja a los historiadores "el problema socrático": ¿qué creía de verdad Sócrates, y qué le puso Platón en la boca?
 
 David Deutsch saca la lección general. Comunicar ideas nuevas, aun las sencillas como unas direcciones, depende de adivinar de los dos lados y es inherentemente falible. Ni la inteligencia ni la devoción protegen contra eso. Lo que se debe asumir es que los malentendidos están en todas partes.
 

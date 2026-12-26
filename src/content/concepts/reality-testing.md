@@ -3,13 +3,13 @@ title: 'Reality testing'
 summary: 'Checking what goes on inside you against what is actually happening outside.'
 language: en
 translationGroup: reality-testing
-revised: 2026-10-27
-origin: 'Clinical psychology (Dagnall et al., 2018)'
+revised: 2026-12-26
+origin: 'Sigmund Freud (1911); measured in later research such as Dagnall et al. (2018)'
 ---
 
 ## What it is
 
-Reality testing is the ability to tell inner experience from outer events, and to check your experience against a reality other people share. In clinical work it's a core capacity; when it slips, a person can lose track of what's real.
+Reality testing is the ability to tell inner experience from outer events, and to check your experience against a reality other people share. Sigmund Freud named it in 1911, and in clinical work it's still a core capacity; when it slips, a person can lose track of what's real.
 
 In everyday life it's simpler: "Is this happening, or am I telling myself it's happening?" And then, ideally, asking someone you trust.
 

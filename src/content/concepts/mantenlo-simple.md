@@ -3,15 +3,15 @@ title: 'Mantenlo simple'
 summary: 'Cada suposición extra es otra manera de equivocarte. Quita las que no tienen que estar.'
 language: es
 translationGroup: keep-it-simple
-revised: 2026-10-27
-origin: 'La navaja de Ockham; Daniel Kahneman y Amos Tversky; vía las notas de Noah Zender'
+revised: 2026-12-26
+origin: 'La navaja de Ockham; Amos Tversky y Daniel Kahneman (1983); Kelly Johnson (KISS); vía las notas de Noah Zender'
 ---
 
 ## Qué es
 
-Si quieres tener razón más a menudo, quita las suposiciones que no hacen falta. Esa es la navaja de Ockham: prefiere la explicación más sencilla que encaje. Para cada suposición, pregúntate "¿de verdad tiene que estar aquí?", y busca evidencia de que debe quedarse.
+Si quieres tener razón más a menudo, quita las suposiciones que no hacen falta. Esa es la navaja de Ockham: no multipliques las suposiciones más allá de lo que necesitas. No promete que la respuesta más sencilla sea la verdadera, solo que es el mejor sitio para empezar. Para cada suposición, pregúntate "¿de verdad tiene que estar aquí?", y busca evidencia de que debe quedarse.
 
-La falacia de la conjunción de Daniel Kahneman muestra por qué. Tendemos a creer que dos cosas pasando juntas es más probable que una sola, porque la historia detallada se siente más real. Siempre es menos probable. Mantenlo simple.
+La falacia de la conjunción de Amos Tversky y Daniel Kahneman muestra por qué. En su ejemplo más conocido, la gente lee sobre Linda, una activista brillante, y cree que "cajera de banco y feminista" es más probable que solo "cajera de banco". La historia detallada se siente más real, pero dos cosas juntas nunca pueden ser más probables que una sola. Mantenlo simple, como le decía el ingeniero Kelly Johnson a su equipo en Lockheed.
 
 ## Cómo se ve en mí
 

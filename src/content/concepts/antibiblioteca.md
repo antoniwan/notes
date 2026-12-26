@@ -3,13 +3,15 @@ title: 'Antibiblioteca'
 summary: 'Los libros que todavía no has leído son la parte más útil de tu biblioteca.'
 language: es
 translationGroup: anti-library
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Nassim Nicholas Taleb, El cisne negro (2007)'
 ---
 
 ## Qué es
 
-Una buena biblioteca es, en su mayoría, libros que no has leído. Nassim Taleb la llama la antibiblioteca: conocimiento en potencia, esperando por el día en que lo necesites. Cuando alguien entra a tu casa y pregunta "¿te leíste todos estos?", está mostrando que no entiende cómo funciona el conocimiento.
+Una buena biblioteca es, en su mayoría, libros que no has leído. Nassim Taleb la llama la antibiblioteca: conocimiento en potencia, esperando por el día en que lo necesites. Taleb construye la idea a partir de Umberto Eco, que tenía una biblioteca personal de unos 30,000 libros. Casi todos los que lo visitaban le preguntaban cuántos se había leído. Unos pocos entendían que una biblioteca así es una herramienta de investigación, no una vitrina de trofeos.
+
+Cuando alguien entra a tu casa y pregunta "¿te leíste todos estos?", está mostrando que no entiende cómo funciona el conocimiento.
 
 ## Cómo se ve en mí
 

@@ -3,7 +3,7 @@ title: 'No-drama discipline'
 summary: 'Discipline means teaching. Connect with the child first, then redirect.'
 language: en
 translationGroup: no-drama-discipline
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Daniel J. Siegel and Tina Payne Bryson, No-Drama Discipline (2014)'
 ---
 
@@ -17,7 +17,7 @@ It asks parents to account for the child's age, brain development and point of v
 
 Connect first is the hardest part for me, because my instinct is to fix the behavior immediately. When I get down on the floor and connect first, the redirect takes a fraction of the time.
 
-I know the book through its summary and reviews more than a close reading.
+In 2020 I told a colleague that I had been too harsh and yelled too much, and that this book helped me be much more effective without raising my voice. I sent them a copy. It was a life-changing book for me. It changed everything, and it still does.
 
 ## Go next
 

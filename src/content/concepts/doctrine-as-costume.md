@@ -3,7 +3,7 @@ title: 'Doctrine as costume'
 summary: 'Wearing a principle built for one purpose to justify taking something you already decided to take.'
 language: en
 translationGroup: doctrine-as-costume
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -19,5 +19,4 @@ I try to apply this to my own side too. If I only care about a principle when it
 ## Go next
 
 - [Corporate personhood](/field-guide/concepts/corporate-personhood)
-- [Integrity](/field-guide/values/integrity)
 - [Integrity](/field-guide/values/integrity)

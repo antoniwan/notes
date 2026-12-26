@@ -3,7 +3,7 @@ title: 'Post-monetary'
 summary: 'A dream I wrote down in 2015: a world that works together for real, without money in the middle.'
 language: en
 translationGroup: post-monetary
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## What it is
@@ -14,7 +14,7 @@ By post-monetary I meant working together for real, not poetically: each country
 
 ## How it shows up for me
 
-I'm keeping this one as a record of who I was at thirty, not as a plan. It's naive, and I still like the kid who wrote it. The part I'd keep is the question: what would we build if money weren't the point?
+I'm keeping this one as a record of who I was in my late twenties, not as a plan. It's naive, and I still like the kid who wrote it. The part I'd keep is the question: what would we build if money weren't the point?
 
 ## Go next
 

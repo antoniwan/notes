@@ -3,15 +3,15 @@ title: 'La teodicea'
 summary: 'El intento de explicar por qué un Dios bueno y todopoderoso permitiría el mal.'
 language: es
 translationGroup: theodicy
-revised: 2026-10-27
-origin: 'Stanford Encyclopedia of Philosophy, "The Problem of Evil"'
+revised: 2026-12-26
+origin: 'Gottfried Wilhelm Leibniz, Théodicée (1710); Stanford Encyclopedia of Philosophy, "The Problem of Evil"'
 ---
 
 ## Qué es
 
 El problema del mal pregunta si el sufrimiento en el mundo cuenta como argumento contra Dios: si Dios es todopoderoso, lo sabe todo y es completamente bueno, ¿por qué existe el mal?
 
-Una teodicea responde dando la razón: para cada mal, describe lo que justificaría que Dios lo permita. Una defensa reclama menos. Solo trata de mostrar que Dios y el mal no se contradicen lógicamente, sin decir que conoce las razones reales de Dios.
+Gottfried Wilhelm Leibniz acuñó la palabra en 1710, del griego para "Dios" y "justicia". Una teodicea responde dando la razón: para cada mal, describe lo que justificaría que Dios lo permita. Una defensa reclama menos. Solo trata de mostrar que Dios y el mal no se contradicen lógicamente, sin decir que conoce las razones reales de Dios.
 
 ## Cómo se ve en mí
 

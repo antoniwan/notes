@@ -3,15 +3,15 @@ title: 'Keep it simple'
 summary: 'Every extra assumption is another way to be wrong. Cut the ones that do not need to be there.'
 language: en
 translationGroup: keep-it-simple
-revised: 2026-10-27
-origin: "Occam's razor; Daniel Kahneman and Amos Tversky; via Noah Zender's notes"
+revised: 2026-12-26
+origin: "Occam's razor; Amos Tversky and Daniel Kahneman (1983); Kelly Johnson (KISS); via Noah Zender's notes"
 ---
 
 ## What it is
 
-If you want to be right more often, remove assumptions that aren't necessary. That's Occam's razor: prefer the simplest explanation that fits. For each assumption, ask, "does this really need to be here?", and look for evidence that it should stay.
+If you want to be right more often, remove assumptions that aren't necessary. That's Occam's razor: don't multiply assumptions beyond what you need. It doesn't promise the simplest answer is true, only that it's the better place to start. For each assumption, ask, "does this really need to be here?", and look for evidence that it should stay.
 
-Daniel Kahneman's conjunction fallacy shows why. We tend to think two things happening together is more likely than one of them alone, because the detailed story feels more real. It's always less likely. Keep it simple, stupid.
+Amos Tversky and Daniel Kahneman's conjunction fallacy shows why. In their best-known example, people read about Linda, a bright activist, and rate "bank teller and feminist" as more likely than just "bank teller." The detailed story feels more real, but two things together can never be more likely than one of them alone. Keep it simple, stupid, as the engineer Kelly Johnson told his team at Lockheed.
 
 ## How it shows up for me
 

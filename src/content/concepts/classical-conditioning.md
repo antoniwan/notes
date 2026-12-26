@@ -3,7 +3,7 @@ title: 'Classical conditioning'
 summary: 'Learning by pairing: after enough repeats, a neutral signal sets off a response on its own.'
 language: en
 translationGroup: classical-conditioning
-revised: 2026-10-27
+revised: 2026-12-26
 origin: 'Ivan Pavlov (1897)'
 ---
 
@@ -13,9 +13,11 @@ Classical conditioning, also called Pavlovian conditioning, is learning by pairi
 
 Ivan Pavlov's work with dogs, published in 1897, is the best-known early account. The dogs learned to salivate at the sound that meant food was coming.
 
+Undoing it, called extinction, isn't erasing. It's new learning laid over the old, which is why an old response can come back under stress or in a new place.
+
 ## How it shows up for me
 
-It explains a lot of what I thought was "just how I am." A certain tone of voice, a certain sound at night, and my body is already bracing before my mind has decided anything. Knowing it was learned means it can be unlearned, slowly.
+It explains a lot of what I thought was "just how I am." A certain tone of voice, a certain sound at night, and my body is already bracing before my mind has decided anything. Knowing it was learned means I can lay new learning over it, slowly. When the old reaction comes back on a hard day, that isn't failure. It's how this works.
 
 ## Go next
 

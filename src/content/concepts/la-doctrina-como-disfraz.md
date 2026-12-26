@@ -3,7 +3,7 @@ title: 'La doctrina como disfraz'
 summary: 'Ponerse un principio hecho para otra cosa para justificar quitar algo que ya habías decidido quitar.'
 language: es
 translationGroup: doctrine-as-costume
-revised: 2026-10-27
+revised: 2026-12-26
 ---
 
 ## Qué es
@@ -19,5 +19,4 @@ Trato de aplicarle esto a mi propio lado también. Si un principio solo me impor
 ## Para seguir
 
 - [La personalidad jurídica corporativa](/es/guia-de-campo/conceptos/la-personalidad-juridica-corporativa)
-- [Integridad](/es/guia-de-campo/valores/integridad)
 - [Integridad](/es/guia-de-campo/valores/integridad)
