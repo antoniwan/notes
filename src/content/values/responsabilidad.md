@@ -3,20 +3,20 @@ title: 'Responsabilidad'
 summary: 'Un título dice cómo me llaman. La responsabilidad es aquello por lo que cuentan conmigo.'
 language: es
 translationGroup: responsibility
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-Hay dos maneras de equivocarse con la responsabilidad. Puedes cargar menos de lo que te toca, o puedes cargarlo todo, hasta lo que es de otros.
+La responsabilidad es hacerte cargo de lo que te toca: tus decisiones, tus regueros y las personas que dependen de ti. También mira hacia adelante. No es solo limpiar el pasado, es prepararte para lo que viene.
 
-La responsabilidad es hacerte cargo de lo que te toca: tus decisiones, tus reguereteros y las personas que dependen de ti. También mira hacia adelante. No es solo limpiar el pasado, es prepararse para lo que viene.
+Hay dos maneras de equivocarse. La primera es cargar menos de lo que te toca: los platos que le dejas a otro, el error que justificas, la llamada que sigues sin hacer. Esa es fácil de ver, por lo menos en los demás.
 
-El segundo error es el más tramposo, porque parece virtud. Echarte encima más de lo que te corresponde se puede sentir generoso. Muchas veces es control, y te agota.
+La segunda es cargar más de lo que te toca: arreglar problemas que nadie te pidió arreglar, echarte encima las decisiones de otros como si fueran tu trabajo. Esa es tramposa, porque parece virtud. Se puede sentir generoso. Muchas veces es control, y te agota.
 
 Una pregunta que corta para los dos lados: ¿qué estás cargando que no es tuyo, y qué es tuyo que le has dejado a otra persona?
 
-_El principio de responsabilidad_ de Hans Jonas (1979) defiende una responsabilidad que mira hacia adelante, a lo que van a causar nuestros actos.
+El filósofo germano-estadounidense Hans Jonas defendió en _El principio de responsabilidad_ (1979) una responsabilidad que mira hacia adelante, a lo que van a causar nuestros actos.
 
 ## Cómo se ve en mí
 
