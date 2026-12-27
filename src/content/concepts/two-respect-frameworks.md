@@ -1,18 +1,22 @@
 ---
 title: 'Two respect frameworks'
-summary: 'A generous standard for everyone else, and a harsh one I keep only for myself.'
+summary: 'A generous standard of respect for everyone else, and a harsh one saved only for yourself.'
 language: en
 translationGroup: two-respect-frameworks
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-Sometimes you run two standards of respect at once without noticing. One is generous: is this person seriously trying, living with integrity, reaching for something bigger than themselves? The other is hard and physical: what does their body, their output, their discipline say about their character?
+Two respect frameworks means running two standards of respect at once without noticing: a generous one for everyone else, and a harsh one you apply only to yourself.
 
-Both can be real. The trouble starts when they never get reconciled, and one quietly gets used only against yourself.
+The generous one asks: is this person seriously trying, living with integrity, reaching for something bigger than themselves? The harsh one is hard and physical: what does their body, their output, their discipline say about their character?
 
-Cognitive therapy has a tool for this, David Burns's double-standard technique: talk to yourself the way you'd talk to a friend.
+Both can be real. The trouble starts when they never get reconciled, and one quietly gets used only against you.
+
+Cognitive therapy has a tool for this, the psychiatrist David Burns's double-standard technique: talk to yourself the way you'd talk to a friend.
+
+Take the last harsh thing you said to yourself. Would you say it about someone you love?
 
 ## How it shows up for me
 

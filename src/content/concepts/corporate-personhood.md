@@ -3,16 +3,18 @@ title: 'Corporate personhood'
 summary: 'Companies being treated as people under the law, from the boring kind to the constitutional kind.'
 language: en
 translationGroup: corporate-personhood
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
 Corporate personhood has two layers. The boring one lets a company sign contracts, own property, sue and be sued, which is how businesses work at all. The contested one extends constitutional rights, like free speech or religious exercise, to corporations.
 
-Most of the fight is about the second layer, especially when "speech" includes spending money on elections.
+Almost nobody wants to get rid of the first layer. A company that can't sign a contract can't hire you or rent an office. Most of the fight is about the second layer, especially when "speech" includes spending money on elections.
 
 The idea traces back to a court reporter's note in _Santa Clara County v. Southern Pacific Railroad_ (1886) and reached its modern form in _Citizens United v. FEC_ (2010).
+
+A useful way to sort your own view: which rights does a company need to do business, and which only make sense for a person?
 
 ## How it shows up for me
 

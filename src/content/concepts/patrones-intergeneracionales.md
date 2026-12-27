@@ -3,16 +3,20 @@ title: 'Patrones intergeneracionales'
 summary: 'Las familias heredan más que genes. Parte es herida, parte es regalo. El trabajo es escoger qué continúa.'
 language: es
 translationGroup: intergenerational-patterns
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
 
 Las familias transmiten conductas, creencias, maneras de lidiar y maneras de relacionarse. Parte de eso es trauma. Parte es un regalo. Casi todo funciona sin que nadie lo escoja. El trabajo de una generación es notar los guiones y decidir cuáles continúan.
 
+Se nota en momentos pequeños. Te sale por la boca la frase exacta de uno de tus padres. Te quedas callado en una pelea igual que alguien en tu casa siempre lo hacía. Nadie te lo enseñó a propósito. Vino con la casa, y se va contigo si no lo miras.
+
 Áreas que vale la pena vigilar: la crianza, las emociones, la masculinidad, el dinero y la verdad.
 
-Selma Fraiberg les llamó "fantasmas en el cuarto del bebé" (1975), y la teoría de sistemas familiares de Murray Bowen le llama transmisión multigeneracional.
+Escoge una. ¿Qué heredaste ahí, y lo quieres pasar?
+
+La psicóloga infantil Selma Fraiberg les llamó a estos patrones heredados "fantasmas en el cuarto del bebé" (1975), y la teoría de sistemas familiares del psiquiatra Murray Bowen le llama transmisión multigeneracional.
 
 ## Cómo se ve en mí
 

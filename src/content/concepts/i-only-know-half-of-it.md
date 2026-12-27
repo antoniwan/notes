@@ -3,18 +3,22 @@ title: 'I only know half of it'
 summary: 'Assume your insight is always incomplete. Life gets easier.'
 language: en
 translationGroup: i-only-know-half-of-it
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-A standing assumption: whatever I think I understand, I only know half of it. I'm always somewhat flawed, my view is always partial. Once that's installed for everything, life becomes easier, because I stop defending positions I never fully had.
+A standing assumption: whatever you think you understand, you only know half of it. Your view is always partial, and so is everyone else's.
 
-Socrates claimed his only wisdom was knowing what he didn't know, and Daniel Kahneman's "what you see is all there is" names the trap on the other side.
+Think of the last argument you were sure you'd win. Being sure made you defend every inch, even the inches you'd never really checked. Once the assumption is installed for everything, life gets easier. You stop defending positions you never fully had, and the other person stops being an obstacle. They become the one holding the other half.
+
+So the next time you disagree with someone, ask yourself: what might their half be?
+
+The Greek philosopher Socrates claimed his only wisdom was knowing what he didn't know, and the psychologist Daniel Kahneman's "what you see is all there is" names the trap on the other side.
 
 ## How it shows up for me
 
-It makes me better in arguments, at work and at home. "I only know half of it" opens the door for the other person's half.
+I hold it for everything. I'm always somewhat flawed, my view is always partial. It makes me better in arguments, at work and at home. "I only know half of it" opens the door for the other person's half.
 
 The honest risk is using it to avoid ever committing to anything. Humility is staying open. It isn't refusing to decide.
 

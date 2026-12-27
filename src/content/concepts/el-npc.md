@@ -3,7 +3,7 @@ title: 'NPC'
 summary: 'Un personaje no jugador: alguien que corre con un libreto y por inercia en vez de con sus propias decisiones.'
 language: es
 translationGroup: npc
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
@@ -12,7 +12,11 @@ En los videojuegos, un NPC (personaje no jugador) corre con un libreto. Dice las
 
 Es duro cuando se lo apuntas a otros. Es útil cuando te lo apuntas a ti.
 
-Heidegger le llamó a este modo _das Man_, "el uno" (_Ser y tiempo_, 1927): vivir como "se" hacen las cosas en vez de escoger.
+Parte de cada día corre con libreto, y eso es normal. La misma ruta al trabajo, el mismo scroll antes de dormir, la misma contestación a "¿cómo estás?" El piloto automático es lo normal para todo el mundo. La meta no es nunca estar en él. La meta es darte cuenta, porque darte cuenta cambia el día aunque no cambie lo que haces.
+
+Mira hacia atrás en el día de hoy. ¿Cuáles de tus decisiones hubieran salido igualitas en piloto automático?
+
+El filósofo alemán Martin Heidegger le llamó a este modo _das Man_, "el uno" (_Ser y tiempo_, 1927): vivir como "se" hacen las cosas en vez de escoger.
 
 ## Cómo se ve en mí
 

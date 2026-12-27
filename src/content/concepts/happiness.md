@@ -1,14 +1,16 @@
 ---
 title: 'Happiness'
-summary: "Not pleasure, and not a place you get to stay. It comes in moments, and more of them come when I'm at peace and in line with myself."
+summary: "Not pleasure, and not a place you get to stay. It comes in moments, and more of them come when you're at peace and in line with yourself."
 language: en
 translationGroup: happiness
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-Happiness gets confused with two things it isn't. It isn't pleasure, and it isn't a baseline you reach and keep. Three ideas help me hold it.
+Happiness is gladness that comes in moments. It isn't pleasure, and it isn't a baseline you reach and keep. More of those moments come when you're at peace and living in line with what you value.
+
+Most of us chase it the other way around. We wait for the next good thing, feel it, lose it, and go looking again. Then we wonder why the space in between feels so empty. Three ideas help me hold it better.
 
 **It comes in moments.** You're a happy person because you have moments of happiness, and as you mature, you catch more of them. Every moment offers a small glimmer, and the glimmer is given, not produced. Your effort goes into noticing it, not earning it.
 
@@ -16,7 +18,9 @@ Happiness gets confused with two things it isn't. It isn't pleasure, and it isn'
 
 **It's coherence.** Happiness, universally, isn't pleasure. It is alignment. When what you believe, what you say and what you do line up, there's a kind of peace that survives even hard days. It's why discipline, love and meaning can make people feel deeply at peace even while they're suffering, and why pleasure without alignment can feel so empty.
 
-Epicurus put tranquility, _ataraxia_, at the ground of a good life, and Aristotle's _eudaimonia_ means living well in line with virtue, not feeling good.
+The Greek philosopher Epicurus put tranquility, _ataraxia_, at the ground of a good life, and for Aristotle, another Greek philosopher, _eudaimonia_ means living well in line with virtue, not feeling good.
+
+The next time you feel unhappy, ask where you're out of line with what you say you value. The answer is usually closer than the next good thing.
 
 ## How it shows up for me
 

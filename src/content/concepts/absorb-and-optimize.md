@@ -3,16 +3,18 @@ title: 'Absorb and optimize'
 summary: 'Quietly taking on the cost of a problem and engineering around it, instead of telling the person causing it.'
 language: en
 translationGroup: absorb-and-optimize
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-You notice a problem. You solve it on your own. The other person never learns it existed. Efficiency goes up, and contact goes down.
+Absorb and optimize is quietly taking on the cost of someone else's problem and engineering around it, so they never learn it existed. It feels like competence. It often works like avoidance.
 
-It's different from choosing, openly, to carry a cost for your team. The pattern is the silent version: it makes you necessary without making you known.
+You notice a problem. You solve it on your own. The other person never hears about it. Efficiency goes up, and contact goes down. You become necessary without becoming known, and they lose the feedback they would need to change anything.
 
-Family systems theory has a name for this pair: over-functioning and under-functioning. Harriet Lerner made it popular in _The Dance of Anger_ (1985).
+It's different from choosing, openly, to carry a cost for your team. The pattern is the silent version. One question helps tell them apart: does the person causing the problem know it exists? If not, who decided they shouldn't?
+
+Family systems theory has a name for this pair: over-functioning and under-functioning. The psychologist Harriet Lerner made it popular in _The Dance of Anger_ (1985).
 
 ## How it shows up for me
 

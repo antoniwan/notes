@@ -3,10 +3,12 @@ title: 'Hard and soft limits'
 summary: 'Some limits move with effort. Some never will. Knowing which is which saves you years.'
 language: en
 translationGroup: hard-and-soft-limits
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
+
+Hard and soft limits are the two kinds of walls a person runs into: the ones effort can move, and the ones it never will.
 
 A **soft limit** is a constraint you can push through with more time, better strategy, new skills or resources. Most "limits" in life turn out to be soft.
 
@@ -16,9 +18,11 @@ A **hard limit** can't be overcome by any amount of effort, skill or will. It's 
 
 ## The first hard wall
 
-For people who've solved most things with effort, the first hard wall is a shock: a limit that work can't move. Some limits aren't puzzles. They're just facts.
+For people who've solved most things with effort, the first hard wall is a shock: a limit that work can't move. Some limits aren't puzzles. They're just facts. Treating a fact like a puzzle can eat years, and the only way out is to name it for what it is and give what you can instead.
 
-The Stoics drew the same line between what is up to us and what isn't (Epictetus), and Reinhold Niebuhr's Serenity Prayer turned it into a daily practice.
+The Stoic philosopher Epictetus drew the same line between what is up to us and what isn't, and the theologian Reinhold Niebuhr's Serenity Prayer turned it into a daily practice.
+
+Which wall in your life are you still treating as a puzzle?
 
 ## How it shows up for me
 

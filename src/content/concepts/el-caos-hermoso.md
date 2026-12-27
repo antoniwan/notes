@@ -3,14 +3,18 @@ title: 'El caos hermoso'
 summary: 'Recibir el revolú de la vida con presencia en vez de tratar de administrarlo hasta que desaparezca.'
 language: es
 translationGroup: beautiful-chaos
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-El caos hermoso es una manera de recibir el desorden como es. Los bebés, los nenes, una casa llena, la vida en general: traen un caos que no se puede eliminar, solo recibir. La idea dice que no tienes que controlarlo antes de darte permiso de estar presente en él.
+El caos hermoso es recibir el desorden como es, en vez de esperar a administrarlo hasta que desaparezca. Hay revolús que no se pueden eliminar, solo recibir, y no tienes que controlarlos antes de darte permiso de estar presente.
 
-Jon Kabat-Zinn tomó prestada la "catástrofe completa" de Zorba el griego para la misma idea: abrazar la vida entera, con todo y reguero (_Full Catastrophe Living_, 1990).
+Un recién nacido. Una casa llena en Navidad. Una semana en el trabajo donde nada sale como estaba planificado. El instinto es arreglar primero y disfrutar después. Pero el después se sigue moviendo, y muchas veces lo bueno está pasando justo en el reguero. La presencia no tiene que esperar por el orden.
+
+El maestro de mindfulness Jon Kabat-Zinn tomó prestada la "catástrofe completa" de Zorba el griego para la misma idea: abrazar la vida entera, con todo y reguero (_Full Catastrophe Living_, 1990).
+
+¿Qué estás esperando tener bajo control antes de darte permiso de disfrutarlo?
 
 ## Cómo se ve en mí
 

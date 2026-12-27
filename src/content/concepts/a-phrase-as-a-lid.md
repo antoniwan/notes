@@ -3,14 +3,16 @@ title: 'A phrase as a lid'
 summary: "Some phrases aren't comfort. They're a lid we put on someone's feelings so we don't have to do the whole thing."
 language: en
 translationGroup: a-phrase-as-a-lid
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-A phrase is what you reach for when you don't want to do the whole thing, really. Families pass down little sentences, used for everything, that end a moment instead of meeting it. The same words can be a gift or a lid depending on why you say them.
+A lid is a comforting phrase used to close someone's feeling instead of meeting it. The same words can be a gift or a lid. What decides it is why you say them: for the other person, or for your own relief.
 
-John Gottman calls this emotion dismissing, as opposed to emotion coaching, in _Raising an Emotionally Intelligent Child_ (1997).
+Every family has a few. "It's fine." "Don't cry." "It'll pass." They get handed down and used for everything, mostly with love. But a phrase is also what you reach for when you don't want to do the whole thing, really: stay, listen, and let the feeling run its course.
+
+The psychologist John Gottman calls this emotion dismissing, as opposed to emotion coaching, in _Raising an Emotionally Intelligent Child_ (1997).
 
 ## How it shows up for me
 
@@ -20,7 +22,7 @@ No better phrase fixes it. A phrase is never going to replace sitting on the flo
 
 ## Try this
 
-Notice which phrase you reach for. Then notice what you were skipping when you reached for it.
+Notice which phrase you reach for. Then notice what you were skipping when you reached for it. Were you helping them feel it, or helping it stop?
 
 ## Who's who
 

@@ -3,16 +3,22 @@ title: 'The lane rule'
 summary: 'Let AI do the infrastructure. Write the sentences yourself.'
 language: en
 translationGroup: the-lane-rule
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-A rule for working with AI: it does the infrastructure, the moving, organizing and plumbing, the work I like directing but not executing. The writing that carries my ideas comes from my own fingers, or my own voice. The more I write myself, the better the quality. Effort equals results.
+The lane rule is a way to split work with AI: the tool does the infrastructure, the moving, organizing and plumbing, and you keep the part that carries your thinking.
 
-Joan Didion said it plainly in "Why I Write" (1976): "I write entirely to find out what I'm thinking."
+The temptation is to hand over everything, since the tool can produce a clean paragraph faster than you can. But writing isn't only output. It's how you find out what you think. Skip the writing and you skip the thinking, and what comes back is smooth and a little bit not yours. Effort equals results.
+
+The writer Joan Didion said it plainly in "Why I Write" (1976): "I write entirely to find out what I'm thinking."
+
+Before you hand a piece over, ask: if a tool did this part, would the result still be my idea?
 
 ## How it shows up for me
+
+The infrastructure is the work I like directing but not executing. The writing that carries my ideas comes from my own fingers, or my own voice. The more I write myself, the better the quality.
 
 Two refinements. Dictation counts as my own words: the end result is the same, my ideas on paper, honestly. And light polish is fine on simple material. If I'm explaining that a ball is red, I don't mind a little softening.
 

@@ -3,16 +3,18 @@ title: 'Absorber y optimizar'
 summary: 'Cargar en silencio con el costo de un problema y buscarle la vuelta, en vez de decírselo a quien lo causa.'
 language: es
 translationGroup: absorb-and-optimize
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-Notas un problema. Lo resuelves por tu cuenta. La otra persona nunca se entera de que existió. La eficiencia sube, y el contacto baja.
+Absorber y optimizar es cargar en silencio con el costo del problema de otra persona y buscarle la vuelta, de modo que nunca se entere de que existía. Se siente como competencia. Muchas veces funciona como evasión.
 
-Es distinto a escoger, abiertamente, cargar con un costo por tu equipo. El patrón es la versión silenciosa: te hace necesario sin hacerte conocido.
+Notas un problema. Lo resuelves por tu cuenta. La otra persona ni se entera. La eficiencia sube, y el contacto baja. Te vuelves necesario sin volverte conocido, y la otra persona se queda sin el feedback que necesitaría para cambiar algo.
 
-La teoría de sistemas familiares tiene nombre para esta pareja: sobrefuncionar y subfuncionar. Harriet Lerner la popularizó en _The Dance of Anger_ (1985).
+Es distinto a escoger, abiertamente, cargar con un costo por tu equipo. El patrón es la versión silenciosa. Una pregunta ayuda a distinguirlas: ¿la persona que causa el problema sabe que existe? Si no, ¿quién decidió que no debía saberlo?
+
+La teoría de sistemas familiares tiene nombre para esta pareja: sobrefuncionar y subfuncionar. La psicóloga Harriet Lerner la popularizó en _The Dance of Anger_ (1985).
 
 ## Cómo se ve en mí
 

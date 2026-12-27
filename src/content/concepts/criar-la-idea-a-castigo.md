@@ -3,14 +3,18 @@ title: 'Criar la idea a castigo'
 summary: 'Ser gentil con tus hijos y tus errores, y aun así obligar a tus ideas a ganarse el derecho a existir.'
 language: es
 translationGroup: punishment-parenting-the-idea
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-Criar la idea a castigo es tratar tus propias ideas como un padre estricto de la vieja escuela trata a un hijo: tienen que defender su derecho a existir antes de que las dejes quedarse. Mientras tanto puede que estés practicando la crianza respetuosa con tus hijos de verdad, y hasta con tus propios fracasos.
+Criar la idea a castigo es tratar tus propias ideas nuevas como un padre estricto de la vieja escuela trata a un hijo: cada una tiene que defender su derecho a existir antes de que la dejes quedarse.
 
-Es el casero interior apareciendo en la página, cobrando renta antes de que un pensamiento se pueda mudar.
+Mucha gente es gentil con los demás, a veces hasta con sus propios fracasos, y aun así es brutal con un pensamiento a medio hacer. La idea llega torpe, como llegan las ideas nuevas, y la interrogan ahí mismo. La mayoría no sobrevive el juicio. Algunas eran buenas. Es [el casero](/es/guia-de-campo/conceptos/el-casero) apareciendo en la página, cobrando renta antes de que un pensamiento se pueda mudar.
+
+Una idea nueva necesita lo mismo que un nene chiquito: un ratito para ser torpe antes de que alguien la juzgue. El juicio llega igual. Solo llega después.
+
+¿Qué idea mataste antes de que tuviera una semana para ser torpe?
 
 ## Cómo se ve en mí
 

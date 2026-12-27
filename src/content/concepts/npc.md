@@ -3,7 +3,7 @@ title: 'NPC'
 summary: 'A non-player character: someone running on a script and inertia instead of their own decisions.'
 language: en
 translationGroup: npc
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
@@ -12,7 +12,11 @@ In video games, an NPC, a non-player character, runs on a script. It says the sa
 
 It's harsh when you aim it at other people. It's useful when you aim it at yourself.
 
-Heidegger called this mode _das Man_, "the They" (_Being and Time_, 1927): living the way "one" does things instead of choosing.
+Some of every day runs on a script, and that's normal. Same route to work, same scroll before bed, same answer to "how are you?" Autopilot is the default for everyone. The point isn't to never be on it. The point is to notice, because noticing changes the day even when it doesn't change what you do.
+
+Look back at today. Which of your choices would have come out exactly the same on autopilot?
+
+The German philosopher Martin Heidegger called this mode _das Man_, "the They" (_Being and Time_, 1927): living the way "one" does things instead of choosing.
 
 ## How it shows up for me
 

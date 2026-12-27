@@ -3,13 +3,19 @@ title: 'Kaioken'
 summary: 'A short, ritual burst of maximum effort, borrowed from Goku, for the moment that really counts.'
 language: en
 translationGroup: kaioken
-revised: 2026-10-28
+revised: 2026-12-27
 origin: 'Akira Toriyama, Dragon Ball Z'
 ---
 
 ## What it is
 
-In _Dragon Ball_, the Kaioken is Goku's technique for multiplying his power for a short while, at a cost. As a personal practice, it's a ritual of maximum effort: a deliberate, physical way to switch everything on for a few seconds.
+A Kaioken is a short, physical ritual of maximum effort: a deliberate cue that tells your whole body "now" for the few seconds that really count.
+
+The name comes from _Dragon Ball_, where the Kaioken is Goku's technique for multiplying his power for a short while, at a cost.
+
+Most of us have moments that ask for everything at once: a heavy lift, a hard phone call, the first line of a talk. Willpower is slow to show up on demand. A ritual can be faster, because the body learns that this movement means go. Athletes build pre-performance routines for the same reason.
+
+Do you have a cue that tells your body "now"? Does it actually help, or is it just habit?
 
 ## How it shows up for me
 
