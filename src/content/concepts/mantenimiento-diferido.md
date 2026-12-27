@@ -17,6 +17,10 @@ Joseph Tainter da la versión académica: las sociedades complejas necesitan cad
 
 Lo aplico en pequeño. En una casa, un código, un cuerpo o una relación, el mantenimiento diferido es la alerta temprana. La filtración que siempre vas a arreglar te dice más sobre hacia dónde van las cosas que cualquier plan grande.
 
+## Quién es quién
+
+- [Joseph Tainter](https://en.wikipedia.org/wiki/Joseph_Tainter): Antropólogo e historiador estadounidense (nacido en 1949).
+
 ## Para seguir
 
 - [Problemas de diploma vs. problemas de cepillarse](/es/guia-de-campo/conceptos/problemas-de-diploma-vs-problemas-de-cepillarse)

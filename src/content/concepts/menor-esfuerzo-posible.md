@@ -18,6 +18,10 @@ George Zipf called it the principle of least effort (1949). The judging half is 
 
 I come from people who worked hard and I'm proud of that, but I've learned that my judgment of "lazy" people can be its own failure. Sometimes what looks like MEP is exhaustion. Sometimes it's someone choosing rest better than I do.
 
+## Who's who
+
+- [George Kingsley Zipf](https://en.wikipedia.org/wiki/George_Kingsley_Zipf): American linguist (1902–1950).
+
 ## Go next
 
 - [Hard work polishes a person](/field-guide/beliefs/hard-work-polishes-a-person)

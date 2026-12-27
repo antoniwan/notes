@@ -16,6 +16,11 @@ Psychologists call a cousin of this self-handicapping (Berglas and Jones, 1978):
 
 I do this constantly in writing and in texts. Now when I see "lol" after something I care about, I delete the "lol" and leave the sentence standing.
 
+## Who's who
+
+- **Steven Berglas**: American psychologist.
+- [Edward E. Jones](https://en.wikipedia.org/wiki/Edward_E._Jones): American social psychologist.
+
 ## Go next
 
 - [Belonging vs. performance](/field-guide/concepts/belonging-vs-performance)

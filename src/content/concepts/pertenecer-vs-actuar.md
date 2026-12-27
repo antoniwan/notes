@@ -20,6 +20,10 @@ Aprendí esa ecuación de chamaco, y todavía me cojo usándola. Un abrazo que e
 
 La corrección que estoy practicando es la verdad antes que la imagen. Menos parecer correcto, más estar aquí.
 
+## Quién es quién
+
+- [Carl Rogers](https://es.wikipedia.org/wiki/Carl_Rogers): Psicólogo estadounidense.
+
 ## Para seguir
 
 - [Autoestima condicionada](/es/guia-de-campo/conceptos/autoestima-condicionada)

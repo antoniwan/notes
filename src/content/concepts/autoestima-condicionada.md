@@ -17,6 +17,10 @@ Perseguir el valor en esas áreas trae subidones cortos cuando triunfas, y se si
 
 Por mucho tiempo mi valor descansó en ser competente y útil. Un mal día en el trabajo se sentía como prueba de que yo valía menos como persona. Notar la contingencia no la eliminó, pero me dio una pregunta: ¿estoy haciendo esto, o estoy tratando de probar algo?
 
+## Quién es quién
+
+- [Jennifer Crocker](https://en.wikipedia.org/wiki/Jennifer_Crocker): Psicóloga social estadounidense.
+
 ## Para seguir
 
 - [Pertenecer vs. actuar](/es/guia-de-campo/conceptos/pertenecer-vs-actuar)

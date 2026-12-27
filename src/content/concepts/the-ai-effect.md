@@ -17,6 +17,10 @@ Larry Tesler put it this way around 1970: "Intelligence is whatever machines hav
 
 I caught myself doing exactly this in an argument, moving the goalposts every time a machine cleared one. There's a name for what I was doing, apparently. Now I try to ask what I'd have said ten years ago, before I knew the answer.
 
+## Who's who
+
+- [Larry Tesler](https://en.wikipedia.org/wiki/Larry_Tesler): American computer scientist (1945–2020).
+
 ## Go next
 
 - [Physics envy](/field-guide/concepts/physics-envy)

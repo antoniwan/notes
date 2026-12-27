@@ -17,6 +17,10 @@ Lo aprendí con el dinero, por las malas. Hoy prefiero construir un margen para 
 
 Ayuda fuera del dinero también. La crianza, el trabajo, la salud: casi todo lo importante es incierto hasta el fondo.
 
+## Quién es quién
+
+- [Seth Klarman](https://en.wikipedia.org/wiki/Seth_Klarman): Inversionista estadounidense.
+
 ## Para seguir
 
 - [Pérdida asumible](/es/guia-de-campo/conceptos/perdida-asumible)

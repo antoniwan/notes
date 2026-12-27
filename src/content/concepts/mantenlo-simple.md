@@ -17,6 +17,12 @@ La falacia de la conjunción de Amos Tversky y Daniel Kahneman muestra por qué.
 
 En el software, cada dependencia es un error futuro. En la vida, cada "y entonces seguro van a..." es una historia que me estoy contando. Trato de cortar las dos.
 
+## Quién es quién
+
+- [Amos Tversky](https://es.wikipedia.org/wiki/Amos_Tversky): Psicólogo israelí.
+- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
+- [Kelly Johnson](<https://es.wikipedia.org/wiki/Kelly_Johnson_(ingeniero)>): Ingeniero Aeronáutico.
+
 ## Para seguir
 
 - [¿Eficiencia o vagancia?](/es/guia-de-campo/conceptos/eficiencia-o-vagancia)

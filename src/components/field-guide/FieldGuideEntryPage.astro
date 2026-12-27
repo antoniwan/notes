@@ -364,6 +364,18 @@ const schemas = [
     margin-top: 0;
   }
 
+  /* Who's who: the people an entry cites, one quiet line each,
+     just before Go next. */
+  .guide-entry__prose :global(:is(#whos-who, #quién-es-quién) + ul) {
+    margin-top: 0;
+    color: rgb(var(--color-text-muted));
+    font-size: 0.9375rem;
+  }
+
+  .guide-entry__prose :global(:is(#whos-who, #quién-es-quién) + ul li) {
+    margin: 0.25rem 0;
+  }
+
   /* Go next: one link per line, led by a gold arrow instead of a bullet. */
   .guide-entry__prose :global(h2:last-of-type + ul) {
     display: grid;

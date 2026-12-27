@@ -18,6 +18,10 @@ John Gottman recommends a weekly "State of the Union" meeting for couples, built
 
 I resisted this because it sounded corporate. It turned out to be the opposite: knowing there's a time and place made the rest of the week lighter.
 
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
+
 ## Go next
 
 - [Entry cost](/field-guide/concepts/entry-cost)

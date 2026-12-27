@@ -18,6 +18,10 @@ John Maynard Keynes imagined something close in "Economic Possibilities for our 
 
 I'm keeping this one as a record of who I was in my late twenties, not as a plan. It's naive, and I still like the kid who wrote it. The part I'd keep is the question: what would we build if money weren't the point?
 
+## Who's who
+
+- [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes): British economist (1883–1946).
+
 ## Go next
 
 - [Ideas are free](/field-guide/beliefs/ideas-are-free)

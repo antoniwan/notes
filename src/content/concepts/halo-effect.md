@@ -17,6 +17,10 @@ It works in reverse too. One bad trait can make everything else about someone lo
 
 I'm most vulnerable to it with people who are articulate. Someone who speaks well gets a lot of credit from me for things speaking well has nothing to do with. I try to separate the voice from the record.
 
+## Who's who
+
+- [Edward Thorndike](https://en.wikipedia.org/wiki/Edward_Thorndike): American psychologist (1874–1949).
+
 ## Go next
 
 - [Integrity](/field-guide/values/integrity)

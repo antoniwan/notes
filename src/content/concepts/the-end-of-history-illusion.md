@@ -17,6 +17,10 @@ Psychologist Dan Gilbert's research found that because we expect our preferences
 
 Turning 40 made this obvious. The me of ten years ago would not recognize my habits, my values or my house. I try to make decisions my future self can undo, and to hold today's certainties a bit more loosely.
 
+## Who's who
+
+- [Daniel Gilbert](<https://en.wikipedia.org/wiki/Daniel_Gilbert_(psychologist)>): American social psychologist and writer.
+
 ## Go next
 
 - [Accepting uncertainty](/field-guide/concepts/accepting-uncertainty)

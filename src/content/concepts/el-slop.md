@@ -17,6 +17,10 @@ El programador Simon Willison ayudó a popularizarla en 2024, comparándola con 
 
 Construyo cosas con IA todos los días, así que me ha tocado pensar dónde me paro. Creo que el slop sigue siendo arte, solo que descuidado. La línea para mí no es si la IA lo tocó. Es si una persona le importó, lo revisó y da la cara por ello.
 
+## Quién es quién
+
+- [Simon Willison](https://es.wikipedia.org/wiki/Simon_Willison): Programador informático británico.
+
 ## Para seguir
 
 - [Generado con IA o asistido por IA](/es/guia-de-campo/conceptos/generado-por-ia-vs-asistido-por-ia)

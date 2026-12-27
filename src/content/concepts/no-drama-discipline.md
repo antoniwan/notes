@@ -19,6 +19,11 @@ Connect first is the hardest part for me, because my instinct is to fix the beha
 
 In 2020 I told a colleague that I had been too harsh and yelled too much, and that this book helped me be much more effective without raising my voice. I sent them a copy. It was a life-changing book for me. It changed everything, and it still does.
 
+## Who's who
+
+- [Daniel J. Siegel](https://en.wikipedia.org/wiki/Daniel_J._Siegel): American psychiatrist and author.
+- **Tina Payne Bryson**: American psychotherapist and author.
+
 ## Go next
 
 - [Doing, not lecturing](/field-guide/concepts/doing-not-lecturing)

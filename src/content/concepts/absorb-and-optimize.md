@@ -20,6 +20,10 @@ I do this a lot, and it looks like competence. At work and at home, I'd rather f
 
 The question I still can't always answer: when is absorbing the right move, and when is it avoidance wearing competence?
 
+## Who's who
+
+- [Harriet Lerner](https://en.wikipedia.org/wiki/Harriet_Lerner): American psychologist and author.
+
 ## Go next
 
 - [Locus of control](/field-guide/concepts/locus-of-control), where carrying everything turns into control.

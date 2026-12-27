@@ -22,6 +22,10 @@ Ninguna frase mejor lo arregla. Una frase nunca va a reemplazar sentarte en el p
 
 Fíjate qué frase usas. Luego fíjate qué te estabas saltando cuando la usaste.
 
+## Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Para seguir
 
 - [Teoría del apego](/es/guia-de-campo/conceptos/teoria-del-apego)

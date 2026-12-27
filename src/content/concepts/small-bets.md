@@ -17,6 +17,10 @@ Small bets let you learn cheaply, survive the ones that fail, and double down on
 
 This site is a small bet. So are most of my side projects. None of them can sink me, and every one of them teaches me something.
 
+## Who's who
+
+- [Richard Branson](https://en.wikipedia.org/wiki/Richard_Branson): English business magnate (born 1950).
+
 ## Go next
 
 - [Affordable loss](/field-guide/concepts/affordable-loss)

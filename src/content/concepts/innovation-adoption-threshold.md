@@ -17,6 +17,10 @@ Everett Rogers called it relative advantage in _Diffusion of Innovations_: peopl
 
 It's my first question for any feature I build. Not "is this clever?" but "what does this save the person using it?"
 
+## Who's who
+
+- [Everett Rogers](https://en.wikipedia.org/wiki/Everett_Rogers): American communication theorist and sociologist.
+
 ## Go next
 
 - [Minimum idea alignment](/field-guide/concepts/minimum-idea-alignment)

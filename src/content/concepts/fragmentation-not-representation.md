@@ -20,6 +20,10 @@ Social psychologists call the group version the ultimate attribution error (Thom
 
 It started with my island, but I see it in companies and families too. When every team has a story where someone else is the problem, nothing moves. The first step is checking which story I'm telling.
 
+## Who's who
+
+- [Thomas F. Pettigrew](https://en.wikipedia.org/wiki/Thomas_F._Pettigrew): American social psychologist.
+
 ## Go next
 
 - [Capture](/field-guide/concepts/capture)

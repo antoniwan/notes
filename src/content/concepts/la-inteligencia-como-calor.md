@@ -18,6 +18,10 @@ Mi imagen es Cíclope, de los X-Men. Uso un visor. Escojo hacia dónde apunto, y
 
 La otra mitad es dónde gasto el calor: con gente y en lugares hechos para mi temperatura.
 
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Para seguir
 
 - [Sincronizar el modo de comunicación](/es/guia-de-campo/conceptos/sincronizar-el-modo-de-comunicacion)

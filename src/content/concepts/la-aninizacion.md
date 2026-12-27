@@ -18,6 +18,10 @@ El teórico político Benjamin Barber hizo un argumento parecido en _Consumed_ (
 
 Lo noté mirando a uno de mis nenes jugar, y después dándome cuenta de que las aplicaciones de mi propio teléfono usaban exactamente los mismos trucos conmigo. Quiero quedarme con lo juguetón y soltar la parte que me están entrenando.
 
+## Quién es quién
+
+- [Benjamin Barber](https://en.wikipedia.org/wiki/Benjamin_Barber): Teórico político estadounidense (1939–2017).
+
 ## Para seguir
 
 - [La optimización del engagement](/es/guia-de-campo/conceptos/optimizacion-de-la-interaccion)

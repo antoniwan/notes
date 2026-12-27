@@ -26,6 +26,10 @@ I am lazy. For real. Efficiency is intelligent laziness, and I've believed that 
 
 I learned the difference in code. I kept committing straight to the main branch because it felt faster. Twenty-two commits went fine. Then one broke the login, and I'd traded five seconds of making a branch for thirty minutes of cleanup. I don't call anyone else lazy for doing the same. But I know it was laziness for me, because I knew better and skipped it anyway.
 
+## Who's who
+
+- [Larry Wall](https://en.wikipedia.org/wiki/Larry_Wall): American computer programmer (born 1954).
+
 ## Go next
 
 - [Efficiency](/field-guide/values/efficiency)

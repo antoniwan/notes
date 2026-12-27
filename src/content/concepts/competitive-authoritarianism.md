@@ -17,6 +17,11 @@ It can grow out of a collapsed dictatorship, or out of a democracy that's slowly
 
 It gave me a word for a feeling I didn't know how to say: that something can still look like a democracy and not quite be one. I try to watch the referees, not just the scoreboard.
 
+## Who's who
+
+- [Steven Levitsky](https://en.wikipedia.org/wiki/Steven_Levitsky): American political scientist.
+- **Lucan Way**: Political scientist at the University of Toronto.
+
 ## Go next
 
 - [The four layers of a news story](/field-guide/concepts/four-layers-of-a-news-story)

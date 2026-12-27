@@ -18,6 +18,10 @@ La psicóloga Helen Block Lewis trazó la línea clásica en 1971: la culpa es s
 
 Cuando convierto un error en un veredicto sobre todo mi ser, crucé de la culpa a la vergüenza. Lo que me funciona es volver al acto específico: ¿qué hice, y qué puedo hacer ahora?
 
+## Quién es quién
+
+- [Helen Block Lewis](https://en.wikipedia.org/wiki/Helen_Block_Lewis): Psiquiatra estadounidense (1913–1987).
+
 ## Para seguir
 
 - [Soy humano y voy a cometer errores](/es/guia-de-campo/creencias/soy-humano-y-voy-a-cometer-errores)

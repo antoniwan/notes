@@ -17,6 +17,10 @@ Everett Rogers le llamó ventaja relativa en _Diffusion of Innovations_: la gent
 
 Es mi primera pregunta para cualquier funcionalidad que construyo. No "¿esto es ingenioso?" sino "¿qué le ahorra esto a quien lo usa?".
 
+## Quién es quién
+
+- [Everett Rogers](https://es.wikipedia.org/wiki/Everett_Rogers): Académico estadounidense.
+
 ## Para seguir
 
 - [Alineación mínima de una idea](/es/guia-de-campo/conceptos/alineacion-minima-de-una-idea)

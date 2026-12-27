@@ -17,6 +17,10 @@ The psychologist Shalom Schwartz defines values as "conceptions of the desirable
 
 Asking what value really means sent me down the path that became the Values shelf in this notebook. Writing mine down made them something I could check my days against, instead of something I just felt.
 
+## Who's who
+
+- [Shalom H. Schwartz](https://en.wikipedia.org/wiki/Shalom_H._Schwartz): Israeli psychologist (born 1936).
+
 ## Go next
 
 - [The definition and practice of my core values make me free](/p/the-definition-and-practice-of-my-core-values-make-me-free)

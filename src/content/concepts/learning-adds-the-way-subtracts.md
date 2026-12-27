@@ -19,6 +19,10 @@ I'm very good at the first operation and clumsy at the second. My notes, my tool
 
 I also caught myself, writing about the Tao, calling some people's behavior "natural" with a sneer. Which means the contempt was mine.
 
+## Who's who
+
+- [Laozi](https://en.wikipedia.org/wiki/Laozi): Semi-legendary Chinese philosopher, founder of Taoism.
+
 ## Go next
 
 - [Designed currents and natural currents](/field-guide/concepts/designed-and-natural-currents)

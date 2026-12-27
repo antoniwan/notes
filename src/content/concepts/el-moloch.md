@@ -17,6 +17,11 @@ Scott Alexander popularizó el nombre en "Meditations on Moloch" (2014), tomando
 
 Cambió cómo hablo de las compañías de tecnología. Parte de la gente adentro es buena gente. La carrera igual los pone a construir cosas que nos hacen daño. Culpar a una persona se siente bien; cambiar los incentivos es lo que de verdad ayuda.
 
+## Quién es quién
+
+- **Scott Alexander**: Psiquiatra y bloguero estadounidense, autor de _Slate Star Codex_.
+- [Allen Ginsberg](https://es.wikipedia.org/wiki/Allen_Ginsberg): Poeta beat estadounidense.
+
 ## Para seguir
 
 - [La optimización del engagement](/es/guia-de-campo/conceptos/optimizacion-de-la-interaccion)

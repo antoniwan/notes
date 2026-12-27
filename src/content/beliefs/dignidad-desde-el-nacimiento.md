@@ -1,6 +1,6 @@
 ---
 title: Dignidad desde el nacimiento
-summary: Todo ser humano merece dignidad desde el momento en que nace. Dignidad real, no la falsa.
+summary: Todo ser humano merece dignidad desde el momento en que nace, desde el que no tiene nada hasta el que lo tiene todo.
 language: es
 translationGroup: dignity-from-birth
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: la dignidad
 
 ## La creencia
 
-Todo ser humano merece dignidad desde el momento en que nace. No una dignidad que hay que ganarse, ni la versión cortés y falsa. La básica, la real, la misma para todos.
+Fíjate en cómo alguien le habla a la cajera, al mesero, a la persona que limpia el baño. Aprendes mucho sobre lo que esa persona cree que vale un ser humano. Después escucha cómo esa misma persona habla de los billonarios, o de los políticos que no soporta. Eso te dice igual de mucho.
+
+Esto es lo que creo: todo ser humano merece dignidad desde el momento en que nace. No una dignidad que hay que ganarse, ni la versión cortés y falsa. La básica, la real, la misma para todos. Y va en las dos direcciones. Nadie está por debajo de ella, y nadie está por encima tampoco. La persona más rica del mundo merece la misma dignidad que quien le limpia la oficina. Eso no es un pase para lo que hace: puedes juzgar sus actos con toda la dureza que merezcan. Pero la persona sigue siendo una persona. En el momento en que decides que alguien está por debajo de ti, el acto deja de importar y el veredicto toma el control, y eso es [desprecio](/es/guia-de-campo/conceptos/el-desprecio).
+
+Vale la pena preguntarte, con honestidad: ¿a quién pasas por alto sin darte cuenta? ¿Y a quién ya decidiste que no se la merece?
 
 ## De dónde viene
 
@@ -27,3 +31,4 @@ Y fallo en esto, muchas veces cuando estoy enojado. Le he dicho cosas feas a des
 
 - [Primera fila para el fin del mundo](/p/primera-fila-para-el-fin-del-mundo), donde nombro nombres.
 - [Honestidad](/es/guia-de-campo/valores/honestidad), que es como me atrapo.
+- [El desprecio](/es/guia-de-campo/conceptos/el-desprecio), lo que pasa cuando decides que alguien está por debajo de ti.

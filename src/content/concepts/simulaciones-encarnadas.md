@@ -17,6 +17,11 @@ El término viene de la neurociencia, donde Vittorio Gallese y sus colegas lo us
 
 Por eso leo ficción y veo anime sin culpa. Algunas de mis lecciones más útiles sobre el valor y la lealtad salieron de personajes, no de sermones.
 
+## Quién es quién
+
+- [Vittorio Gallese](https://en.wikipedia.org/wiki/Vittorio_Gallese): Fisiólogo italiano (nacido en 1959).
+- [Keith Oatley](https://en.wikipedia.org/wiki/Keith_Oatley): Psicólogo y novelista británico-canadiense (nacido en 1939).
+
 ## Para seguir
 
 - [Identidad distribuida](/es/guia-de-campo/conceptos/identidad-distribuida)

@@ -18,6 +18,10 @@ Las investigaciones de Amy Edmondson sobre seguridad psicológica (1999) miden l
 
 Cuando estoy intenso, la gente a mi alrededor paga un costo de entrada alto, y después me pregunto por qué no me lo dijeron antes. Si quiero la verdad, tengo que hacerla barata de dar.
 
+## Quién es quién
+
+- [Amy Edmondson](https://en.wikipedia.org/wiki/Amy_Edmondson): Académica estadounidense de comportamiento organizacional en Harvard.
+
 ## Para seguir
 
 - [El feedback es rey](/es/guia-de-campo/creencias/el-feedback-es-rey)

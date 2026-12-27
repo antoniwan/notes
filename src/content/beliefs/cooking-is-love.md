@@ -9,7 +9,11 @@ topic: 'cooking'
 
 ## The belief
 
-Cooking is love. If loving is living, and cooking is life, then cooking is love. You bring the family together with food: a snack, a cookie, something sweet. People grab a plate, sit at the table, and talk.
+Feeding people is one of the oldest ways to love them. Put out a snack, a cookie, something sweet, and watch what happens. People drift in, grab a plate, sit at the table, and talk.
+
+That's the whole idea. Cooking is love. If loving is living, and cooking is life, then cooking is love. The food brings people to the same table, and the table is where they find each other.
+
+When did you last eat at one table with the people you live with, with no screens in sight?
 
 ## Where it comes from
 
@@ -22,6 +26,10 @@ The anthropologist Richard Wrangham argues in _Catching Fire_ (2009) that cookin
 I cook almost every day. It's where I think, and it's how I show care without having to find the right words.
 
 The funny part is that I [didn't start cooking for love](/p/i-didnt-start-cooking-for-love). And the food only does its job if people aren't on their phones at the table, which in my house is its own battle.
+
+## Who's who
+
+- [Richard Wrangham](https://en.wikipedia.org/wiki/Richard_Wrangham): British anthropologist and primatologist.
 
 ## Go next
 

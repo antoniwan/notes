@@ -18,6 +18,10 @@ _The Black Box Society_ de Frank Pasquale (2015) es el libro de referencia sobre
 
 Trabajo con estos sistemas todos los días, y me gustan. Precisamente por eso quiero que las preguntas aburridas se contesten primero. ¿Quién puede ver por qué decidió eso? ¿Qué pasa cuando se equivoca? ¿Quién responde?
 
+## Quién es quién
+
+- [Frank Pasquale](https://en.wikipedia.org/wiki/Frank_Pasquale): Jurista estadounidense.
+
 ## Para seguir
 
 - [Psicosis asociada a la IA](/es/guia-de-campo/conceptos/psicosis-asociada-a-la-ia)

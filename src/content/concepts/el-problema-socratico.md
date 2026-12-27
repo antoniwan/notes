@@ -17,6 +17,15 @@ David Deutsch saca la lección general. Comunicar ideas nuevas, aun las sencilla
 
 Me hace más humilde cuando me malinterpretan y cuando malinterpreto a otros. Cuando algo que dije cae mal, asumo que la brecha es normal, no maliciosa, y lo vuelvo a intentar.
 
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
+- [Platón](https://es.wikipedia.org/wiki/Plat%C3%B3n): Filósofo griego clásico.
+- [Jenofonte](https://es.wikipedia.org/wiki/Jenofonte): Historiador, militar y filósofo de la Antigua Grecia (c. 431 a.C.-354 a.C.).
+- [Aristófanes](https://es.wikipedia.org/wiki/Arist%C3%B3fanes): Comediógrafo de la Antigua Grecia.
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Para seguir
 
 - [Enmiendas creativas](/es/guia-de-campo/conceptos/enmiendas-creativas)

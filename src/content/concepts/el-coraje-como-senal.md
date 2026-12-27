@@ -20,6 +20,10 @@ Estoy aprendiendo a preguntarme qué está protegiendo mi coraje antes de actuar
 
 También es distinto al desprecio. El coraje todavía trata a la otra persona como un igual con quien vale la pena pelear, y quiere que algo cambie. El desprecio mira hacia abajo y deja de preguntar.
 
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Para seguir
 
 - [El desprecio](/es/guia-de-campo/conceptos/el-desprecio)

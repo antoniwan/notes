@@ -18,6 +18,11 @@ Me hace mejor en las discusiones, en el trabajo y en la casa. "Solo sé la mitad
 
 El riesgo honesto es usarlo para nunca comprometerme con nada. La humildad es mantenerse abierto. No es negarse a decidir.
 
+## Quién es quién
+
+- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
+- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
+
 ## Para seguir
 
 - [Humildad y humor](/es/guia-de-campo/valores/humildad-y-humor)

@@ -18,6 +18,11 @@ I've done it for years. My list has the projects, the teams, the skills I learne
 
 Mistakes go in too, differently. If I keep making the same mistake, that's a lagoon I can work on intentionally, not proof I'm a fraud.
 
+## Who's who
+
+- **Pauline Rose Clance**: American psychologist who named the impostor phenomenon.
+- **Suzanne Imes**: American psychologist who named the impostor phenomenon with Pauline Clance.
+
 ## Go next
 
 - [Contingent self-worth](/field-guide/concepts/contingent-self-worth)

@@ -19,6 +19,11 @@ I think about it most as a parent. I can't give my kids a perfect childhood, but
 
 It also helps me be kinder about my own patterns. Knowing where something came from doesn't excuse it, but it makes it easier to change.
 
+## Who's who
+
+- [John Bowlby](https://en.wikipedia.org/wiki/John_Bowlby): British psychiatrist and psychoanalyst (1907–1990).
+- [Mary Ainsworth](https://en.wikipedia.org/wiki/Mary_Ainsworth): American-Canadian psychologist & scholar.
+
 ## Go next
 
 - [A phrase as a lid](/field-guide/concepts/a-phrase-as-a-lid)

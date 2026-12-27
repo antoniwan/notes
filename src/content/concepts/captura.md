@@ -20,6 +20,10 @@ Los economistas le llaman a la versión institucional captura regulatoria (Georg
 
 Me han capturado. Noches enteras en el celular, sintiéndome peor, y luego llamándolo un problema de disciplina. Nombrar el arreglo no me arregló, pero me ayudó a dejar de culparme solo a mí, y a empezar a cambiar el arreglo.
 
+## Quién es quién
+
+- [George Stigler](https://es.wikipedia.org/wiki/George_Stigler): Economista estadounidense.
+
 ## Para seguir
 
 - [Teoría de la agregación](/es/guia-de-campo/conceptos/teoria-de-la-agregacion)

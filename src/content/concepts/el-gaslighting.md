@@ -19,6 +19,10 @@ La palabra se ha regado rápido, y algunos clínicos se preocupan de que ahora s
 
 Trato de guardar esta palabra para lo que significa. Cuando estoy dolido, es tentador usar la palabra más pesada que conozco. Casi siempre, lo que pasó entre otra persona y yo fueron dos memorias honestas que no cuadran.
 
+## Quién es quién
+
+- [Patrick Hamilton](https://es.wikipedia.org/wiki/Patrick_Hamilton): Escritor británico.
+
 ## Para seguir
 
 - [El estiramiento de los conceptos](/es/guia-de-campo/conceptos/el-estiramiento-de-los-conceptos)

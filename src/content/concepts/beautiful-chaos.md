@@ -16,6 +16,10 @@ Jon Kabat-Zinn borrowed Zorba the Greek's "the full catastrophe" for the same id
 
 The first day home with a newborn taught me this one. Everything was loud and nothing was on schedule, and the moment I stopped trying to fix it, I could actually enjoy holding him. I still reach for control, I just reach a little later now.
 
+## Who's who
+
+- [Jon Kabat-Zinn](https://en.wikipedia.org/wiki/Jon_Kabat-Zinn): American professor emeritus of medicine.
+
 ## Go next
 
 - [Accepting uncertainty](/field-guide/concepts/accepting-uncertainty)

@@ -17,6 +17,10 @@ Esa variación no es un defecto en cómo viaja el conocimiento. Es como se ponen
 
 Me relaja con eso de que me malinterpreten. Una vez algo se publica, es tuyo para enmendarlo. Si una idea de aquí se rompe cuando la reformas, probablemente no era una buena idea.
 
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Para seguir
 
 - [Abstracción](/es/guia-de-campo/conceptos/abstraccion)

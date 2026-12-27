@@ -17,6 +17,10 @@ Bakan warned that agency without communion is destructive. Later researchers fou
 
 It gave me words for something in my own values. A lot of mine lean toward agency: efficiency, autonomy, precision. The ones I find hardest, like intimacy, are about communion. I don't think I need fewer agentic values. I need the other side strong enough to balance them.
 
+## Who's who
+
+- [David Bakan](https://en.wikipedia.org/wiki/David_Bakan): American psychologist (1921–2004).
+
 ## Go next
 
 - [Intimidad](/field-guide/values/intimidad)

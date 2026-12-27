@@ -22,6 +22,10 @@ La _Comunicación no violenta_ de Marshall Rosenberg describe una manera de habl
 
 Un amigo cercano se leyó el libro en dos días y dijo que le ayudó muchísimo. Mi uso es más torpe. La trampa en la que he caído es usar su vocabulario como arma, nombrando las necesidades de la otra persona por ella. Los cuatro pasos solo funcionan cuando son sobre mí.
 
+## Quién es quién
+
+- [Marshall Rosenberg](https://es.wikipedia.org/wiki/Marshall_Rosenberg): Psicólogo estadounidense.
+
 ## Para seguir
 
 - [Comunicación](/es/guia-de-campo/valores/comunicacion)

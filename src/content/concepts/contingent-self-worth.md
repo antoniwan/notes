@@ -17,6 +17,10 @@ Chasing worth in those domains brings short highs when you succeed, and feels li
 
 For a long time my worth rested on being competent and useful. A bad day at work felt like proof I was worth less as a person. Noticing the contingency didn't remove it, but it gave me a question: am I doing this, or am I trying to prove something?
 
+## Who's who
+
+- [Jennifer Crocker](https://en.wikipedia.org/wiki/Jennifer_Crocker): American social psychologist.
+
 ## Go next
 
 - [Belonging vs. performance](/field-guide/concepts/belonging-vs-performance)

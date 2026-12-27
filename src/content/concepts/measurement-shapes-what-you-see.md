@@ -17,6 +17,11 @@ The other side is hopeful. In 1887, Charles Vernon Boys wanted very fine glass t
 
 At work and with money, I try to ask what my metric can't see. A budget that tracks spending but not stress is a net with big holes.
 
+## Who's who
+
+- [Arthur Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington): British astrophysicist (1882–1944).
+- [C. V. Boys](https://en.wikipedia.org/wiki/C._V._Boys): British physicist (1855–1944).
+
 ## Go next
 
 - [Physics envy](/field-guide/concepts/physics-envy)

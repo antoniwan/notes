@@ -18,6 +18,11 @@ Thomas Aquinas defined love the same way: to will the good of another. Erich Fro
 
 I use it as a measuring stick even for big things. I think love "has to be objective enough to judge scripture." If a teaching can't pass the test of love, I don't think it deserves my obedience.
 
+## Who's who
+
+- [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas): Italian Dominican friar and philosopher (1225–1274).
+- [Erich Fromm](https://en.wikipedia.org/wiki/Erich_Fromm): German-American psychologist (1900–1980).
+
 ## Go next
 
 - [Attachment, the clinging kind](/field-guide/concepts/attachment-as-clinging)

@@ -1,6 +1,6 @@
 ---
 title: 'Sistemas y procedimientos'
-summary: 'Con sistemas y procedimientos, más voluntad, consistencia, tiempo y energía, puedes hacer casi cualquier cosa.'
+summary: 'Un buen sistema sigue funcionando los días que el talento y las ganas no aparecen.'
 language: es
 translationGroup: systems-and-procedures
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'el trabajo'
 
 ## La creencia
 
-Sistemas y procedimientos, como ley de vida. Si los tienes, puedes hacer lo que quieras con suficiente voluntad, consistencia, tiempo, esfuerzo y energía. El talento ayuda. Un sistema sigue funcionando los días que el talento no aparece.
+Lo mismo sale mal por tercera vez. Lo usual es buscar quién metió la pata y decirle que se esfuerce más. Eso casi nunca lo arregla por mucho tiempo. Más a menudo el problema no es la persona. No hay procedimiento, o el procedimiento tiene un roto.
+
+Lo tengo como ley de vida: sistemas y procedimientos. Si los tienes, puedes hacer casi cualquier cosa con suficiente voluntad, consistencia, tiempo, esfuerzo y energía. El talento ayuda. Un sistema sigue funcionando los días que el talento no aparece.
+
+Piensa en lo que se te sigue rompiendo en la semana. ¿Cuál es el procedimiento, y dónde se rompe?
 
 ## De dónde viene
 
@@ -22,6 +26,10 @@ Una frase que se le atribuye comúnmente a W. Edwards Deming lo dice: un mal sis
 Construyo un sistema para casi todo: la cocina, el dinero, la escritura, la manera en que se hace este sitio. Cuando algo sigue saliendo mal, mi primera pregunta no es "quién falló" sino "cuál es el procedimiento, y dónde se rompe".
 
 El riesgo es que puedo construir un sistema para algo que necesitaba una conversación. No todo en una familia es un proceso.
+
+## Quién es quién
+
+- [William Edwards Deming](https://es.wikipedia.org/wiki/William_Edwards_Deming): Estadístico estadounidense.
 
 ## Para seguir
 

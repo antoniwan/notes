@@ -22,6 +22,10 @@ No better phrase fixes it. A phrase is never going to replace sitting on the flo
 
 Notice which phrase you reach for. Then notice what you were skipping when you reached for it.
 
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
+
 ## Go next
 
 - [Attachment theory](/field-guide/concepts/attachment-theory)

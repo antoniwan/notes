@@ -9,7 +9,11 @@ topic: 'honesty'
 
 ## The belief
 
-The news can tell you that a thing happened. It cannot tell you how much of that thing there is in the world. When we hand it the job of telling us how much, how wide, how often, we end up letting the news decide how scared we are and how safe we feel.
+A story crosses your feed. Something terrible happened, somewhere not that far away, and it's true. For the next few days the whole world feels a little more dangerous.
+
+But the news can tell you that a thing happened. It cannot tell you how much of that thing there is in the world. When we hand it the job of telling us how much, how wide, how often, we end up letting the news decide how scared we are and how safe we feel.
+
+Think of the last story that changed how you see a group of people. Did it tell you how much, or only that?
 
 ## Where it comes from
 
@@ -22,6 +26,11 @@ Tversky and Kahneman called the trap the availability heuristic (1973): we judge
 It became a rule that actually works to keep me kind and honest, especially with strangers, and especially against my own biases. When a headline makes me afraid of a group of people, I ask: does this tell me that, or does it tell me how much? It almost always only tells me that.
 
 I still get pulled in. A bad week of headlines can change how I look at people in a parking lot before I catch it.
+
+## Who's who
+
+- [Amos Tversky](https://en.wikipedia.org/wiki/Amos_Tversky): Israeli psychologist (1937–1996).
+- [Daniel Kahneman](https://en.wikipedia.org/wiki/Daniel_Kahneman): Israeli-American psychologist and economist (1934–2024).
 
 ## Go next
 

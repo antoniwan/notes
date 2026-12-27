@@ -17,6 +17,10 @@ Sam Tsemberis developed the model in New York in the 1990s. Finland made it nati
 
 It matches what I believe about dignity: you don't have to earn the floor. Make the floor solid first, and people can build from there.
 
+## Who's who
+
+- [Sam Tsemberis](https://en.wikipedia.org/wiki/Sam_Tsemberis): Greek Canadian psychologist.
+
 ## Go next
 
 - [Dignity from birth](/field-guide/beliefs/dignity-from-birth)

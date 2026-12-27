@@ -18,6 +18,10 @@ _Radical Candor_ de Kim Scott (2017) hace el mismo movimiento: importarte la per
 
 En mis palabras: "Suavizarme para mí es no quemar la energía de la gente a mi alrededor. No es conceptual." Si le puedo decir algo a mi hija en una oración gentil en vez de diez intensas, eso es más afilado y más suave.
 
+## Quién es quién
+
+- **Kim Scott**: Autora estadounidense de _Radical Candor_.
+
 ## Para seguir
 
 - [El tono y el estándar](/es/guia-de-campo/conceptos/el-tono-y-el-estandar)

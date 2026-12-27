@@ -16,6 +16,10 @@ Kant made the same distinction: things have a price, people have dignity.
 
 I believe this, and I also catch myself measuring people, and myself, by output. When I meet someone, the first question is often "what do you do?" I'm trying to replace it with "what are you into lately?"
 
+## Who's who
+
+- [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant): German philosopher (1724–1804).
+
 ## Go next
 
 - [Dignity from birth](/field-guide/beliefs/dignity-from-birth)

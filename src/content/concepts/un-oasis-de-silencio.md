@@ -17,6 +17,11 @@ Richard Hamming hizo algo parecido por años, guardando los viernes en la tarde 
 
 Mi oasis es temprano en la mañana, antes de que nadie más se despierte. Cuando me lo salto una semana, siento cómo mi trabajo se vuelve reactivo.
 
+## Quién es quién
+
+- [John Cleese](https://es.wikipedia.org/wiki/John_Cleese): Actor británico, miembro de Monty Python.
+- [Richard Hamming](https://es.wikipedia.org/wiki/Richard_Hamming): Profesor universitario estadounidense.
+
 ## Para seguir
 
 - [Las ideas llegan en movimiento](/es/guia-de-campo/conceptos/las-ideas-llegan-en-movimiento)

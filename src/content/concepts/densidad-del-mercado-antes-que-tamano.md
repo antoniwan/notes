@@ -15,6 +15,10 @@ PayPal primero intentó transferencias de dinero entre PalmPilots, una idea gran
 
 Este sitio no es para todo el mundo, y está bien. Prefiero escribir algo de verdad útil para pocos que algo olvidable para muchos.
 
+## Quién es quién
+
+- [Peter Thiel](https://es.wikipedia.org/wiki/Peter_Thiel): Empresario alemán-estadounidense.
+
 ## Para seguir
 
 - [Alineación mínima de una idea](/es/guia-de-campo/conceptos/alineacion-minima-de-una-idea)

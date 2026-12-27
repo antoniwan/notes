@@ -17,6 +17,10 @@ The point: perception isn't a camera. Reality is assembled, constantly, by body 
 
 I notice it most when I travel, and after bad sleep. It makes me gentler with myself on mornings when nothing feels quite real yet. The body is still assembling.
 
+## Who's who
+
+- [Marcel Proust](https://en.wikipedia.org/wiki/Marcel_Proust): French novelist, literary critic, and essayist (1871–1922).
+
 ## Go next
 
 - [Curating the animal](/field-guide/concepts/curating-the-animal)

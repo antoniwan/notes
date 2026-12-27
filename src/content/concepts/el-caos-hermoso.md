@@ -16,6 +16,10 @@ Jon Kabat-Zinn tomó prestada la "catástrofe completa" de Zorba el griego para 
 
 El primer día en casa con un recién nacido me enseñó esto. Todo era ruido y nada iba a tiempo, y en el momento en que dejé de tratar de arreglarlo, pude de verdad disfrutar cargarlo. Todavía busco el control, solo que ahora lo busco un poco más tarde.
 
+## Quién es quién
+
+- [Jon Kabat-Zinn](https://es.wikipedia.org/wiki/Jon_Kabat-Zinn): Académico estadounidense.
+
 ## Para seguir
 
 - [Aceptar la incertidumbre](/es/guia-de-campo/conceptos/aceptar-la-incertidumbre)

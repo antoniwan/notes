@@ -17,6 +17,10 @@ Una afirmación es falsable cuando dice qué observación la probaría falsa. Ka
 
 La uso más que nada conmigo. Cuando estoy seguro de las intenciones de alguien, me pregunto: ¿qué tendría que hacer esa persona para que yo cambie de opinión? Si la respuesta es "nada," no la estoy leyendo, la estoy escribiendo.
 
+## Quién es quién
+
+- [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
+
 ## Para seguir
 
 - [La envidia de la física](/es/guia-de-campo/conceptos/envidia-de-la-fisica)

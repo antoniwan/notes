@@ -17,6 +17,10 @@ El término viene de los años cuarenta y se le suele acreditar al psiquiatra Er
 
 Lo he sentido el día antes de que alguien que quiero se montara en un avión. Al principio no parecía tristeza. Parecía remordimiento por algo pequeño, como si el duelo necesitara una falta a la cual pegarse. Nombrarlo me ayudó a dejar de culpar la cosa pequeña y simplemente estar triste.
 
+## Quién es quién
+
+- [Erich Lindemann](https://en.wikipedia.org/wiki/Erich_Lindemann): Médico estadounidense (1900–1974).
+
 ## Para seguir
 
 - [Duelo limpio](/es/guia-de-campo/conceptos/el-duelo-limpio)

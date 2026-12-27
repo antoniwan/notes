@@ -17,6 +17,10 @@ La paradoja es que mientras menos te impones, más honesto puede ser el trabajo.
 
 Lo siento cuando cocino o escribo bien. Los días buenos son los que dejo de tratar de impresionar y simplemente presto atención a la comida, o a la oración, o a la persona para quien escribo.
 
+## Quién es quién
+
+- [Simone Weil](https://es.wikipedia.org/wiki/Simone_Weil): Filósofa, activista social y mística cristiana francesa.
+
 ## Para seguir
 
 - [Pertenecer vs. actuar](/es/guia-de-campo/conceptos/pertenecer-vs-actuar)

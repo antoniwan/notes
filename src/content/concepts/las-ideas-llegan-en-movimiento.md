@@ -17,6 +17,11 @@ Graham Wallas le llamó incubación a la parte escondida (1926): la etapa en que
 
 Las mías llegan frente a la estufa, en la ducha y caminando. Tengo la app de notas de voz a un toque, porque se van tan rápido como llegan.
 
+## Quién es quién
+
+- [Lenox R. Lohr](https://en.wikipedia.org/wiki/Lenox_R._Lohr): Ingeniero estadounidense que dirigió la Feria Mundial de Chicago de 1933 y luego NBC.
+- [Graham Wallas](https://es.wikipedia.org/wiki/Graham_Wallas): Sociólogo, profesor y escritor británico.
+
 ## Para seguir
 
 - [Un oasis de silencio](/es/guia-de-campo/conceptos/un-oasis-de-silencio)

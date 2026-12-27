@@ -18,6 +18,10 @@ John Maynard Keynes imaginó algo parecido en "Las posibilidades económicas de 
 
 Esta la guardo como récord de quién era yo a finales de mis veintes, no como plan. Es ingenua, y todavía me cae bien el muchacho que la escribió. La parte que me quedo es la pregunta: ¿qué construiríamos si el dinero no fuera el punto?
 
+## Quién es quién
+
+- [John Maynard Keynes](https://es.wikipedia.org/wiki/John_Maynard_Keynes): Economista británico (1883–1946).
+
 ## Para seguir
 
 - [Las ideas son gratis](/es/guia-de-campo/creencias/las-ideas-son-gratis)

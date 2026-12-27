@@ -17,6 +17,10 @@ Bakan advirtió que la agencia sin comunión es destructiva. Investigaciones pos
 
 Me dio palabras para algo en mis propios valores. Muchos de los míos se inclinan hacia la agencia: eficiencia, autonomía, precisión. Los que más me cuestan, como la intimidad, son de comunión. No creo que necesite menos valores de agencia. Necesito que el otro lado sea lo bastante fuerte para balancearlos.
 
+## Quién es quién
+
+- [David Bakan](https://en.wikipedia.org/wiki/David_Bakan): Psicólogo estadounidense (1921–2004).
+
 ## Para seguir
 
 - [Intimidad](/es/guia-de-campo/valores/la-intimidad)

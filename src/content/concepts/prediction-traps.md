@@ -15,6 +15,10 @@ Benjamin Graham warned that most investors know daily market predictions are wor
 
 I've been tempted, especially when everyone around me seemed to be getting rich. What protects me is boring: an emergency fund, regular contributions, and not checking.
 
+## Who's who
+
+- [Benjamin Graham](https://en.wikipedia.org/wiki/Benjamin_Graham): American financial analyst, investor, and professor (1894–1976).
+
 ## Go next
 
 - [Accepting uncertainty](/field-guide/concepts/accepting-uncertainty)

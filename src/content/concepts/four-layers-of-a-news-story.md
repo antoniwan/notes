@@ -23,6 +23,10 @@ Robert Entman's definition of framing (1993) is the academic version: selecting 
 
 I built it because I couldn't read the news anymore without feeling played. Now I read with the layers in mind, and when a story is mostly layer four, I close the tab.
 
+## Who's who
+
+- [Robert Entman](https://en.wikipedia.org/wiki/Robert_Entman): American political scientist.
+
 ## Go next
 
 - [The news says that, not how much](/field-guide/beliefs/the-news-says-that-not-how-much)

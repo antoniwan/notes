@@ -17,6 +17,10 @@ Bids don't always come in a clean format. Sometimes they come sideways, wrapped 
 
 My failure mode is grading the bid instead of receiving it: "if you wanted to connect, you should have said it this way." That's me protecting myself. When I catch it, I try to answer the reach, not the wrapping.
 
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
+
 ## Go next
 
 - [The receiving block](/field-guide/concepts/the-receiving-block)

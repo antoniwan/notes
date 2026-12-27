@@ -16,6 +16,11 @@ Los psicólogos le llaman a un primo de esto autosabotaje preventivo (Berglas y 
 
 Lo hago todo el tiempo cuando escribo y en los mensajes. Ahora cuando veo un "jaja" después de algo que me importa, borro el "jaja" y dejo la oración parada sola.
 
+## Quién es quién
+
+- **Steven Berglas**: Psicólogo estadounidense.
+- [Edward E. Jones](https://es.wikipedia.org/wiki/Edward_E._Jones): Psicólogo social estadounidense.
+
 ## Para seguir
 
 - [Pertenecer vs. actuar](/es/guia-de-campo/conceptos/pertenecer-vs-actuar)

@@ -17,6 +17,10 @@ Las apuestas pequeñas te dejan aprender barato, sobrevivir las que fracasan, y 
 
 Este sitio es una apuesta pequeña. Igual que casi todos mis proyectos personales. Ninguno me puede hundir, y cada uno me enseña algo.
 
+## Quién es quién
+
+- [Richard Branson](https://es.wikipedia.org/wiki/Richard_Branson): Empresario y magnate británico.
+
 ## Para seguir
 
 - [Pérdida asumible](/es/guia-de-campo/conceptos/perdida-asumible)

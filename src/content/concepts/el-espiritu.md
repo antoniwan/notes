@@ -18,6 +18,10 @@ El latín _spiritus_ y el griego _pneuma_ querían decir, primero, aliento. _Spi
 
 No quise dejar ir palabras buenas solo porque dejé la religión. Espíritu, alma, gracia: todavía nombran cosas que me importan, y prefiero recuperarlas que dejarlas atrás.
 
+## Quién es quién
+
+- [Robert C. Solomon](https://es.wikipedia.org/wiki/Robert_C._Solomon): Filósofo estadounidense.
+
 ## Para seguir
 
 - [Embracing the spiritual abyss](/p/embracing-the-spiritual-abyss-an-atheists-search-for-meaning)

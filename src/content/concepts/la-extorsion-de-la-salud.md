@@ -18,6 +18,10 @@ Los economistas le llaman job lock, quedarse atado al empleo (Brigitte Madrian, 
 
 He cuadrado operaciones alrededor del deducible, como quien espera una venta. Nadie debería tener que planificar la salud de su familia alrededor de un calendario fiscal. Lo digo con humor porque la alternativa es la rabia.
 
+## Quién es quién
+
+- [Brigitte C. Madrian](https://en.wikipedia.org/wiki/Brigitte_C._Madrian): Economista conductual estadounidense.
+
 ## Para seguir
 
 - [Proveer](/es/guia-de-campo/valores/proveer)

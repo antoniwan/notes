@@ -18,6 +18,10 @@ Hace eco de una frase que se le atribuye mucho a Maya Angelou: "Haz lo mejor que
 
 Un "do better" me hacía llorar de coraje. Sentía la injusticia, como si el mundo me hubiera obligado a hacer lo que hice. Después de meses de terapia semanal lo hice mi lema, porque la terapia te obliga a ser honesto contigo y vulnerable. Empezó con algo que uno de mis hijos me dijo mirándome a los ojos, y ahora es mío.
 
+## Quién es quién
+
+- [Maya Angelou](https://es.wikipedia.org/wiki/Maya_Angelou): Poeta, autor y activista por los derechos civiles estadounidense (1928–2014).
+
 ## Para seguir
 
 - [Mejora](/es/guia-de-campo/valores/mejorar)

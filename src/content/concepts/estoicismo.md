@@ -17,6 +17,12 @@ Su división central: algunas cosas **dependen de nosotros**, nuestros juicios, 
 
 Es la versión más vieja del [locus de control](/es/guia-de-campo/conceptos/locus-de-control) que conozco, y vino de un hombre que tenía todas las razones para sentirse impotente. Cuando estoy dando vueltas, "¿esto depende de mí?" es la pregunta más rápida que tengo.
 
+## Quién es quién
+
+- [Epicteto](https://es.wikipedia.org/wiki/Epicteto): Filósofo estoico griego.
+- [Flavio Arriano](https://es.wikipedia.org/wiki/Flavio_Arriano): Historiador y filósofo griego del siglo II.
+- [Zenón de Citio](https://es.wikipedia.org/wiki/Zen%C3%B3n_de_Citio): Filósofo de la antigua Grecia, fundador del estoicismo.
+
 ## Para seguir
 
 - [Locus de control](/es/guia-de-campo/conceptos/locus-de-control)

@@ -1,6 +1,6 @@
 ---
 title: 'El universo en expansión'
-summary: 'En vez de un dios, creo en lo que puedo ver, tocar y sentir: el universo, una sonrisa, el sol.'
+summary: 'No necesitas un dios para sentirte sostenido por el mundo. Lo que puedes ver, tocar y sentir basta para dar gracias.'
 language: es
 translationGroup: the-ever-expanding-universe
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'el sentido'
 
 ## La creencia
 
-No creo en Dios. Creo en el universo en expansión: el que puedo ver, tocar y sentir. Creo en tu sonrisa. Creo en el sol que me calienta, me da energía, y me sostiene todos los días de mi vida, con consistencia, con disciplina, sin fallar.
+No necesitas un dios para sentirte sostenido por el mundo. El universo que puedes ver, tocar y sentir basta para el asombro y la gratitud: el sol que sale todas las mañanas, un plato de comida, la sonrisa de alguien.
+
+Yo lo digo más directo: "No creo en Dios. Creo en el universo en expansión: el que puedo ver, tocar y sentir. Creo en tu sonrisa. Creo en el sol que me calienta, me da energía, y me sostiene todos los días de mi vida, con consistencia, con disciplina, sin fallar".
+
+No tienes que estar de acuerdo con la primera oración para probar el resto. ¿Qué cosa sencilla y física te hizo hoy sentir contento de existir?
 
 ## De dónde viene
 
@@ -22,6 +26,11 @@ Einstein le llamó a esto un "sentimiento religioso cósmico" ("Religión y cien
 Por eso agradezco las cosas pequeñas y físicas: la luz, la comida, la risa de un niño. No necesito que el universo sea sobre mí para sentirme sostenido por él.
 
 No pienso menos de la gente que cree en Dios. Muchos viven su fe mejor de lo que yo vivo mis valores.
+
+## Quién es quién
+
+- [Albert Einstein](https://es.wikipedia.org/wiki/Albert_Einstein): Físico alemán.
+- [Carl Sagan](https://es.wikipedia.org/wiki/Carl_Sagan): Astrofísico, cosmólogo y divulgador científico estadounidense (1934–1996).
 
 ## Para seguir
 

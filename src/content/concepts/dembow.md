@@ -19,6 +19,13 @@ The path runs from Jamaica, through Panamanian reggae en español, to the underg
 
 I grew up with this beat coming out of every car in Puerto Rico. Knowing the history makes me love it more, not less: it's a Caribbean conversation that took decades, between islands, in two languages.
 
+## Who's who
+
+- [Wayne Marshall](<https://en.wikipedia.org/wiki/Wayne_Marshall_(ethnomusicologist)>): American ethnomusicologist.
+- [Shabba Ranks](https://en.wikipedia.org/wiki/Shabba_Ranks): Jamaican dancehall musician (born 1966).
+- [Steely & Clevie](https://en.wikipedia.org/wiki/Steely_%26_Clevie): Jamaican production duo.
+- **Bobby Digital**: Jamaican dancehall record producer (1961–2020).
+
 ## Go next
 
 - [Distributed identity](/field-guide/concepts/distributed-identity)

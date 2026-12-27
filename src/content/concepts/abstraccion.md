@@ -19,6 +19,10 @@ El software me lo enseñó antes que la filosofía. El buen código nombra el pa
 
 También es como trato de escribir los valores y creencias aquí: lo bastante generales para que los puedas usar, lo bastante específicos para que todavía signifiquen algo.
 
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Para seguir
 
 - [Enmiendas creativas](/es/guia-de-campo/conceptos/enmiendas-creativas)

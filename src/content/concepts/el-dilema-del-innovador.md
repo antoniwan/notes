@@ -17,6 +17,11 @@ Eso es disrupción en el sentido de Christensen. Ben Thompson añade una adverte
 
 Veo una versión pequeña en mis propios hábitos. La manera en que siempre he hecho algo está optimizada para la versión vieja de mí, y la mejor manera muchas veces parece peor al principio.
 
+## Quién es quién
+
+- [Clayton Christensen](https://en.wikipedia.org/wiki/Clayton_Christensen): Académico de negocios estadounidense (1952–2020).
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): Analista estadounidense de tecnología y negocios.
+
 ## Para seguir
 
 - [Cultura de empresa](/es/guia-de-campo/conceptos/cultura-de-empresa)

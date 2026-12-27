@@ -18,6 +18,10 @@ Dos ajustes. Dictar cuenta como mis propias palabras: el resultado es el mismo, 
 
 Donde se detiene es en el pulido que quita un freno, o que termina una línea cruda que quería dejar cruda. Eso ya no es claridad. Es la voz de otro.
 
+## Quién es quién
+
+- [Joan Didion](https://es.wikipedia.org/wiki/Joan_Didion): Novelista, periodista y guionista estadounidense.
+
 ## Para seguir
 
 - [Generado por IA vs. asistido por IA](/es/guia-de-campo/conceptos/generado-por-ia-vs-asistido-por-ia)

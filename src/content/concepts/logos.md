@@ -17,6 +17,10 @@ The Stoics built their physics on that idea, and later the Gospel of John opened
 
 I'm an atheist, and the idea still moves me: that there's an order to things you can find by paying attention. I once asked, half joking, "Am I logos now?" No. But I can pay attention to it.
 
+## Who's who
+
+- [Heraclitus](https://en.wikipedia.org/wiki/Heraclitus): Ancient Greek philosopher (fl. c. 500 BC).
+
 ## Go next
 
 - [Stoicism](/field-guide/concepts/stoicism)

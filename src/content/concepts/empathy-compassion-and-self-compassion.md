@@ -27,6 +27,12 @@ In moments of conflict or agony, I ask myself the questions I'd ask a friend:
 
 It helps me understand what I need, and why I'm frustrated.
 
+## Who's who
+
+- [Kristin Neff](https://en.wikipedia.org/wiki/Kristin_Neff): American professor of psychology.
+- [Tania Singer](https://en.wikipedia.org/wiki/Tania_Singer): German social neuroscientist (1969-).
+- **Olga Klimecki**: Psychologist and neuroscientist who studies compassion.
+
 ## Go next
 
 - [Empathy as armor](/field-guide/concepts/empathy-as-armor)

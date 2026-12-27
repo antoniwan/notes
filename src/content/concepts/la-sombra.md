@@ -17,6 +17,10 @@ Sin reconocerla, la sombra tiende a salir de lado, muchas veces viéndola en otr
 
 Hacer un inventario honesto de mis sombras fue de lo más incómodo y útil que he hecho. Lo que más duro juzgaba en otros casi siempre estaba ahí mismo en mí.
 
+## Quién es quién
+
+- [Carl Gustav Jung](https://es.wikipedia.org/wiki/Carl_Gustav_Jung): Psicólogo y psiquiatra suizo.
+
 ## Para seguir
 
 - [La proyección](/es/guia-de-campo/conceptos/la-proyeccion)

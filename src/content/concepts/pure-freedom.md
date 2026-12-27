@@ -17,6 +17,10 @@ André Gide applied it to art: "Art is always the result of constraint. To belie
 
 My best work has always had a box around it: a deadline, a budget, a kid waking up at six. I still fantasize about unlimited time, but I know that I'd mostly waste it.
 
+## Who's who
+
+- [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant): German philosopher (1724–1804).
+
 ## Go next
 
 - [Creative renunciation](/field-guide/concepts/creative-renunciation)

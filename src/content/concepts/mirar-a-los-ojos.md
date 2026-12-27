@@ -18,6 +18,10 @@ Mi mamá me enseñó a mirar a la gente a los ojos cuando me habla. Me tomó añ
 
 Con mis hijos, me agacho a su nivel y los miro cuando importa. Cambia toda la conversación.
 
+## Quién es quién
+
+- [Emmanuel Lévinas](https://es.wikipedia.org/wiki/Emmanuel_L%C3%A9vinas): Filósofo y escritor francés.
+
 ## Para seguir
 
 - [Dignidad desde el nacimiento](/es/guia-de-campo/creencias/dignidad-desde-el-nacimiento)

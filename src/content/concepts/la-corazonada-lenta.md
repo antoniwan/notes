@@ -15,6 +15,11 @@ Clarence Birdseye notó que las truchas que pescaba en el hielo sabían frescas 
 
 Algunos de mis mejores proyectos empezaron como una oración en una app de notas años antes. Dejé de borrar las corazonadas viejas. Solo las dejo ahí, y las visito de vez en cuando.
 
+## Quién es quién
+
+- [Steven Berlin Johnson](https://es.wikipedia.org/wiki/Steven_Berlin_Johnson): Periodista estadounidense.
+- [Clarence Birdseye](https://en.wikipedia.org/wiki/Clarence_Birdseye): Inventor y empresario estadounidense.
+
 ## Para seguir
 
 - [Las ideas llegan en movimiento](/es/guia-de-campo/conceptos/las-ideas-llegan-en-movimiento)

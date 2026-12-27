@@ -18,6 +18,10 @@ Aristotle gave the same advice: to straighten a bent stick, bend it the other wa
 
 I swing a lot. I'll go from too intense to so careful I'm barely there. Seeing it as a pendulum instead of a failure lets me adjust without throwing out the whole effort.
 
+## Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## Go next
 
 - [Improvement](/field-guide/values/improvement)

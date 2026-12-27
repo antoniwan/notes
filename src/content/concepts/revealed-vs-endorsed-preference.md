@@ -19,6 +19,10 @@ The economist Paul Samuelson introduced revealed preference in 1938: what people
 
 I try to design my phone for the morning version of me, not the 1 a.m. version. That means fewer apps, more friction, and trusting the person who thought about it over the person who's tired.
 
+## Who's who
+
+- [Paul Samuelson](https://en.wikipedia.org/wiki/Paul_Samuelson): American economist and Nobel laureate (1915–2009).
+
 ## Go next
 
 - [Engagement optimization](/field-guide/concepts/engagement-optimization)

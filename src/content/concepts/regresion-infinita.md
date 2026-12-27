@@ -17,6 +17,10 @@ Eso es una regresión infinita. El punto de David Deutsch es que es una mala exp
 
 Lo veo en las reuniones. "El proceso se encarga". ¿Y quién se encarga del proceso? Cuando la respuesta es otro proceso, nadie es responsable de verdad.
 
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Para seguir
 
 - [Responsabilidad sin autoridad](/es/guia-de-campo/conceptos/responsabilidad-sin-autoridad)

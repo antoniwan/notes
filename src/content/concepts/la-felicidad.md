@@ -24,6 +24,11 @@ Lo de la paz lo resolví un primero de enero, y me parece apropiado. Había pasa
 
 La trampa para mí es aprobar el destello después, en mi práctica de gratitud de la noche, en vez de recibirlo en el momento. Estoy tratando de cogerlo mientras pasa. Y cuando no estoy feliz, lo primero que reviso ahora es dónde no estoy alineado conmigo. Creo que todo ser humano puede vivir esto. No necesita dinero ni suerte, solo honestidad sobre lo que valoras y el valor de actuar como tal.
 
+## Quién es quién
+
+- [Epicuro](https://es.wikipedia.org/wiki/Epicuro): Filósofo griego.
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Para seguir
 
 - [La felicidad son momentos](/p/la-felicidad-son-momentos)

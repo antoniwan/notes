@@ -17,6 +17,10 @@ Aparece en cualquier lugar donde un lado escribe la letra pequeña y el otro la 
 
 Los bancos, las aseguradoras y las suscripciones viven de esto. Cuando un aviso es largo y confuso, asumo que la confusión le está trabajando a alguien, y casi nunca soy yo. Leer la letra pequeña es aburrido, y también es una manera de nivelar la mesa.
 
+## Quién es quién
+
+- [George Akerlof](https://es.wikipedia.org/wiki/George_Akerlof): Economista estadounidense.
+
 ## Para seguir
 
 - [La extorsión de la salud](/es/guia-de-campo/conceptos/la-extorsion-de-la-salud)

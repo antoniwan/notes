@@ -17,6 +17,15 @@ David Deutsch draws the general lesson. Communicating new ideas, even simple one
 
 It makes me humbler about being misread and about misreading others. When something I said lands wrong, I assume the gap is normal, not malicious, and try again.
 
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+- [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
+- [Plato](https://en.wikipedia.org/wiki/Plato): Ancient Greek philosopher (c. 428–423 to 348/347 BC).
+- [Xenophon](https://en.wikipedia.org/wiki/Xenophon): Greek philosopher, historian, and soldier (c.430–355/354 BC).
+- [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes): Classical Athenian comic playwright (c. 446 – c. 386 BC).
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## Go next
 
 - [Creative amendments](/field-guide/concepts/creative-amendments)

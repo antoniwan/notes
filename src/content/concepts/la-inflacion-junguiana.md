@@ -17,6 +17,11 @@ Desde adentro se siente como revelación o destino. Desde afuera, parece grandio
 
 He tenido momentos después de darme cuenta de algo grande en los que sentí que lo había resuelto todo. Esa es mi señal de alerta ahora. La revelación de verdad suele dejarme más callado y más normal. La inflación me da ganas de un podio.
 
+## Quién es quién
+
+- [Carl Gustav Jung](https://es.wikipedia.org/wiki/Carl_Gustav_Jung): Psicólogo y psiquiatra suizo.
+- [Alasdair MacIntyre](https://es.wikipedia.org/wiki/Alasdair_MacIntyre): Filósofo británico–estadounidense (1929–2025).
+
 ## Para seguir
 
 - [La sombra](/es/guia-de-campo/conceptos/la-sombra)

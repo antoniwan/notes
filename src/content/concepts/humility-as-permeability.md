@@ -18,6 +18,10 @@ Iris Murdoch defined humility as "selfless respect for reality" (_The Sovereignt
 
 The days I feel most sure of myself are the days I learn the least. When I notice I can't be surprised anymore, that's my cue to go find someone who knows more than me.
 
+## Who's who
+
+- [Iris Murdoch](https://en.wikipedia.org/wiki/Iris_Murdoch): Irish-born British writer and philosopher (1919–1999).
+
 ## Go next
 
 - [Humility and humor](/field-guide/values/humility-and-humor)

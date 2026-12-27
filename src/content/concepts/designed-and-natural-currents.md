@@ -19,6 +19,10 @@ Roland Barthes's _Mythologies_ (1957) is about exactly this: history and design 
 
 I caught myself once listing "people voting against their own interests" next to cats landing on their feet, as if both were nature. They aren't. The second one has a history, and people who benefit from it. Now, when I'm about to call something natural, I look for the designer first.
 
+## Who's who
+
+- [Roland Barthes](https://en.wikipedia.org/wiki/Roland_Barthes): French philosopher and essayist (1915–1980).
+
 ## Go next
 
 - [Capture](/field-guide/concepts/capture)

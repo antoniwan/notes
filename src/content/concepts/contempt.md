@@ -27,6 +27,10 @@ I have more of it than I'd like, especially toward groups in the news. The test 
 
 When I asked myself what had happened in the ten minutes before the reflex rose, the answer was always intake: the news, a crime, a war I can't stop. Then some random group, parents, drivers, men, took the hit. Now, when I feel it coming, I try to ask what I'm grieving instead. It's usually sadder, and more honest.
 
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
+
 ## Go next
 
 - [Front Row to the End of the World](/p/front-row-to-the-end-of-the-world)

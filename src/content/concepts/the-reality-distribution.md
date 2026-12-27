@@ -17,6 +17,10 @@ John F. Kennedy was once asked about the Great Depression. He admitted he had no
 
 It's why I try to write "in my experience" and mean it. My slice is real, and it's a slice.
 
+## Who's who
+
+- [John F. Kennedy](https://en.wikipedia.org/wiki/John_F._Kennedy): President of the United States from 1961 to 1963.
+
 ## Go next
 
 - [The news says that, not how much](/field-guide/beliefs/the-news-says-that-not-how-much)

@@ -27,6 +27,10 @@ Tengo más del que quisiera, sobre todo hacia grupos en las noticias. La prueba 
 
 Cuando me preguntaba qué había pasado en los diez minutos antes de que subiera el reflejo, la respuesta siempre era lo que había consumido: las noticias, un crimen, una guerra que no puedo detener. Luego algún grupo cualquiera, los padres, los conductores, los hombres, se llevaba el golpe. Ahora, cuando lo siento venir, trato de preguntarme qué estoy llorando. Casi siempre es más triste, y más honesto.
 
+## Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Para seguir
 
 - [Primera fila para el fin del mundo](/p/primera-fila-para-el-fin-del-mundo)

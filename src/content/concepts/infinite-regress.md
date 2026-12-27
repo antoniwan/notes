@@ -17,6 +17,10 @@ That's an infinite regress. David Deutsch's point is that it's a bad explanation
 
 I see it in meetings. "The process will handle it." Who handles the process? When the answer is another process, nobody is actually responsible.
 
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## Go next
 
 - [Accountability without authority](/field-guide/concepts/accountability-without-authority)

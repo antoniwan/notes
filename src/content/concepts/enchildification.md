@@ -18,6 +18,10 @@ The political theorist Benjamin Barber made a similar argument in _Consumed_ (20
 
 I noticed it watching one of my kids play a game, and then realizing the apps on my own phone used the exact same tricks on me. I want to keep my playfulness and lose the part that's being trained.
 
+## Who's who
+
+- [Benjamin Barber](https://en.wikipedia.org/wiki/Benjamin_Barber): American political theorist (1939–2017).
+
 ## Go next
 
 - [Engagement optimization](/field-guide/concepts/engagement-optimization)

@@ -19,6 +19,10 @@ Software taught me this before philosophy did. Good code names the pattern and h
 
 It's also how I try to write values and beliefs here: general enough that you can use them, specific enough that they still mean something.
 
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## Go next
 
 - [Creative amendments](/field-guide/concepts/creative-amendments)

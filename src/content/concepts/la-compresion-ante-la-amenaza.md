@@ -18,6 +18,10 @@ J. A. Easterbrook lo describió en 1959: bajo tensión, la atención se estrecha
 
 Es una de las dos razones por las que mis límites han salido mal calibrados. La otra es [confundir el límite con la fuerza](/es/guia-de-campo/conceptos/confundir-el-limite-con-la-fuerza). Bajo presión, sacrifiqué los matices por velocidad y seguridad. Ahora, cuando siento las ganas de terminar algo ya mismo, lo tomo como señal de que estoy sobrecargado, no como prueba de que tengo la razón.
 
+## Quién es quién
+
+- **J. A. Easterbrook**: Psicólogo.
+
 ## Para seguir
 
 - [Confundir el límite con la fuerza](/es/guia-de-campo/conceptos/confundir-el-limite-con-la-fuerza)

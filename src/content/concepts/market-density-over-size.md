@@ -15,6 +15,10 @@ PayPal first tried money transfers between PalmPilots, a big idea for a scattere
 
 This site isn't for everyone, and that's fine. I'd rather write something really useful for a few people than something forgettable for many.
 
+## Who's who
+
+- [Peter Thiel](https://en.wikipedia.org/wiki/Peter_Thiel): American entrepreneur and venture capitalist (born 1967).
+
 ## Go next
 
 - [Minimum idea alignment](/field-guide/concepts/minimum-idea-alignment)

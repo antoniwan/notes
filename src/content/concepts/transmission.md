@@ -18,6 +18,11 @@ Researchers call it emotional contagion (Hatfield, Cacioppo and Rapson, 1994): m
 
 After a stretch of real inner work, people started treating me differently before I'd said anything. My kids noticed first, even over FaceTime. That was the most convincing evidence I had that the change was real.
 
+## Who's who
+
+- [Elaine Hatfield](https://en.wikipedia.org/wiki/Elaine_Hatfield): American social psychologist.
+- [John T. Cacioppo](https://en.wikipedia.org/wiki/John_T._Cacioppo): American social neuroscientist (1951–2018).
+
 ## Go next
 
 - [Presence](/field-guide/values/presence)

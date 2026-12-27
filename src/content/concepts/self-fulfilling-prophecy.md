@@ -17,6 +17,10 @@ The key is that it starts false. The belief is what makes it true.
 
 I see it most in how I talk about my kids. If I decide one of them is "the difficult one," I start treating them that way, and they start living up to it. So I try to be careful with the labels I say out loud.
 
+## Who's who
+
+- [Robert K. Merton](https://en.wikipedia.org/wiki/Robert_K._Merton): American sociologist (1910–2003).
+
 ## Go next
 
 - [Labeling](/field-guide/concepts/labeling)

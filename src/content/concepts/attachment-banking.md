@@ -18,6 +18,11 @@ Stephen Covey called it the emotional bank account in _The 7 Habits of Highly Ef
 
 When I skip the deposits, I pay for it later in meltdowns and negotiations. When I make them, the house is calmer and I'm calmer. It costs an hour a day and saves me more than that.
 
+## Who's who
+
+- [Stephen Covey](https://en.wikipedia.org/wiki/Stephen_Covey): American educator, author, businessman and motivational speaker (1932–2012).
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
+
 ## Go next
 
 - [Presence](/field-guide/values/presence)

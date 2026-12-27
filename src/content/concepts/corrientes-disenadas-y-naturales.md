@@ -19,6 +19,10 @@ _Mitologías_ de Roland Barthes (1957) trata exactamente de esto: historia y dis
 
 Una vez me cogí haciendo una lista donde "la gente votando en contra de sus propios intereses" estaba al lado de los gatos que caen de pie, como si ambas cosas fueran naturaleza. No lo son. La segunda tiene una historia, y gente que se beneficia de ella. Ahora, cuando voy a decir que algo es natural, busco primero quién lo diseñó.
 
+## Quién es quién
+
+- [Roland Barthes](https://es.wikipedia.org/wiki/Roland_Barthes): Teórico literario, crítico y filósofo francés.
+
 ## Para seguir
 
 - [Captura](/es/guia-de-campo/conceptos/captura)

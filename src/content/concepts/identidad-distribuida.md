@@ -19,6 +19,11 @@ William James escribió en 1890 que una persona tiene tantos yo sociales como ge
 
 Soy una persona distinta para mis hijos, mis compañeros de trabajo y quienes leen este sitio, y todos tienen algo de razón. Antes me estresaba. Ahora me recuerda mantener mis valores firmes, ya que mi imagen nunca lo va a estar.
 
+## Quién es quién
+
+- [Marcel Proust](https://es.wikipedia.org/wiki/Marcel_Proust): Escritor francés.
+- [William James](https://es.wikipedia.org/wiki/William_James): Filósofo y psicólogo estadounidense (1842–1910).
+
 ## Para seguir
 
 - [Pertenecer vs. actuar](/es/guia-de-campo/conceptos/pertenecer-vs-actuar)

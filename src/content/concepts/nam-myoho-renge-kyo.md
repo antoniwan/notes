@@ -24,6 +24,10 @@ No soy budista, y no creo en Dios, pero la he recitado en momentos difíciles. L
 
 Esta entrada es solo la explicación de la propia Soka Gakkai. No he estudiado el Sutra del Loto ni los escritos de Nichiren.
 
+## Quién es quién
+
+- [Nichiren](https://es.wikipedia.org/wiki/Nichiren): Monje budista japonés que fundó el budismo Nichiren (1222–1282).
+
 ## Para seguir
 
 - [El universo en expansión](/es/guia-de-campo/creencias/el-universo-en-expansion)

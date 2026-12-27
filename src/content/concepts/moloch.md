@@ -17,6 +17,11 @@ Scott Alexander popularized the name in "Meditations on Moloch" (2014), borrowin
 
 It changed how I talk about tech companies. Some of the people inside them are kind. The race still makes them build things that hurt us. Blaming a person feels good; changing the incentives is what actually helps.
 
+## Who's who
+
+- **Scott Alexander**: American psychiatrist and blogger behind _Slate Star Codex_.
+- [Allen Ginsberg](https://en.wikipedia.org/wiki/Allen_Ginsberg): American poet and writer (1926–1997).
+
 ## Go next
 
 - [Engagement optimization](/field-guide/concepts/engagement-optimization)

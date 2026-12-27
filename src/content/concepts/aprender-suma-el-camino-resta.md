@@ -19,6 +19,10 @@ Soy muy bueno en la primera operación y torpe en la segunda. Mis notas, mis her
 
 También me cogí, escribiendo sobre el Tao, llamando "natural" la conducta de cierta gente con una mueca. Lo que significa que el desprecio era mío.
 
+## Quién es quién
+
+- [Lao-Tse](https://es.wikipedia.org/wiki/Lao-Tse): Figura china semilegendaria, atribuido al siglo VI, considerado autor del Tao Te Ching y fundador del taoísmo.
+
 ## Para seguir
 
 - [Corrientes diseñadas y corrientes naturales](/es/guia-de-campo/conceptos/corrientes-disenadas-y-naturales)

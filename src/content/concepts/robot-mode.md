@@ -18,6 +18,10 @@ It's the opposite of flow as Mihaly Csikszentmihalyi described it: flow is absor
 
 In my own words: "It's just robot mode, let's perform. I hate it, but I love it because it gives me money, skills, relationships, everything." I'm not trying to get rid of it. I'm trying to make sure I come back out of it and take care of the guy who did all that work.
 
+## Who's who
+
+- [Mihaly Csikszentmihalyi](https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi): Hungarian-American psychologist (1934–2021).
+
 ## Go next
 
 - [Speed as identity](/field-guide/concepts/speed-as-identity)

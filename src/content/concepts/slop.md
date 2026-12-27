@@ -17,6 +17,10 @@ The programmer Simon Willison helped popularize it in 2024, comparing it to spam
 
 I build things with AI every day, so I've had to think about where I stand. I think slop is still art, just sloppy. The line for me isn't whether AI touched it. It's whether a person cared, checked it and stood behind it.
 
+## Who's who
+
+- [Simon Willison](https://en.wikipedia.org/wiki/Simon_Willison): Computer programmer (born 1981).
+
 ## Go next
 
 - [AI-generated vs. AI-assisted](/field-guide/concepts/ai-generated-vs-ai-assisted)

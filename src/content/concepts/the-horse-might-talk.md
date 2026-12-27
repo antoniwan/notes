@@ -17,6 +17,10 @@ David Deutsch's point: the prisoner's real enemy is insufficient knowledge, and 
 
 It's my favorite argument for buying time. When a problem looks impossible, I ask whether I can make a deal that gets me a year. Things change, and I learn.
 
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## Go next
 
 - [The unknowable future](/field-guide/concepts/the-unknowable-future)

@@ -17,6 +17,10 @@ William James dijo algo parecido: una vez empieza la ejecución, suelta la respo
 
 Por naturaleza me preocupo después de decidir. Ahora le doy a la preocupación un turno, antes de comprometerme, y cuando me cojo repasando una decisión que ya tomé, me recuerdo que la ruleta está girando.
 
+## Quién es quién
+
+- [William James](https://es.wikipedia.org/wiki/William_James): Filósofo y psicólogo estadounidense (1842–1910).
+
 ## Para seguir
 
 - [El momento oportuno](/es/guia-de-campo/conceptos/el-momento-oportuno)

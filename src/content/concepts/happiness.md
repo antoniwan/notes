@@ -24,6 +24,11 @@ I worked out the peace part on a January 1st, which feels right. I'd spent years
 
 The trap for me is approving the glimmer later, at my nightly gratitude practice, instead of receiving it in the moment. I'm trying to catch it while it's happening. And when I'm unhappy, the first thing I check now is where I'm out of line with myself. I think every human being can live this one. It doesn't need money or luck, just honesty about what you value and the nerve to act like it.
 
+## Who's who
+
+- [Epicurus](https://en.wikipedia.org/wiki/Epicurus): Ancient Greek philosopher (341–270 BC).
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## Go next
 
 - [Happiness Is Moments](/p/happiness-is-moments)

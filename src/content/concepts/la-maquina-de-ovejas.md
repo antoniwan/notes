@@ -16,6 +16,10 @@ George Ritzer le llamó macdonaldización (1993): eficiencia, cálculo, previsib
 
 Le puse nombre después de una fila de horas en un parque de diversiones, rodeado de gente que había pagado extra por esperar un poquito menos. Yo incluido. Me dio risa, y después me hizo mirar cuántos de mis días están construidos igual.
 
+## Quién es quién
+
+- [George Ritzer](https://es.wikipedia.org/wiki/George_Ritzer): Sociólogo estadounidense.
+
 ## Para seguir
 
 - [Captura](/es/guia-de-campo/conceptos/captura)

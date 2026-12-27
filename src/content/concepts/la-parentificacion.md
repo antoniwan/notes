@@ -17,6 +17,11 @@ Puede ser práctica (criar a los hermanos menores, llevar la casa) o emocional (
 
 La persona que por fin me dijo que buscara ayuda fue un adolescente, un muchacho que no debió haber tenido que cargar con eso. Todavía me baja los humos. Ahora trato con todo de que los trabajos de adulto en mi casa se queden con los adultos.
 
+## Quién es quién
+
+- [Ivan Boszormenyi-Nagy](https://en.wikipedia.org/wiki/Ivan_Boszormenyi-Nagy): Terapeuta familiar húngaro-estadounidense (1920–2007).
+- **Geraldine Spark**: Terapeuta familiar estadounidense.
+
 ## Para seguir
 
 - [La hiperindependencia](/es/guia-de-campo/conceptos/la-hiperindependencia)

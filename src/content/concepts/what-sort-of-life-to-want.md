@@ -17,6 +17,10 @@ David Deutsch's thought experiment: imagine you're suddenly the last human on Ea
 
 It's why I write values down. Not because they're rules, but because what I want keeps changing, and I want it to change on purpose.
 
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## Go next
 
 - [The Definition and Practice of My Core Values Make Me Free](/p/the-definition-and-practice-of-my-core-values-make-me-free)

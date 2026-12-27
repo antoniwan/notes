@@ -18,6 +18,11 @@ Tomás de Aquino definió el amor de la misma forma: querer el bien del otro. _E
 
 La uso como vara de medir hasta para cosas grandes. Creo que el amor "tiene que ser lo suficientemente objetivo para juzgar las escrituras." Si una enseñanza no pasa la prueba del amor, no creo que merezca mi obediencia.
 
+## Quién es quién
+
+- [Tomás de Aquino](https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Aquino): Fraile dominico, filósofo y teólogo italiano (1225–1274), doctor de la Iglesia y santo católico.
+- [Erich Fromm](https://es.wikipedia.org/wiki/Erich_Fromm): Psicoanalista, psicólogo social y filósofo germano-estadounidense.
+
 ## Para seguir
 
 - [El apego que se aferra](/es/guia-de-campo/conceptos/el-apego-que-se-aferra)

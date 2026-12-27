@@ -17,6 +17,10 @@ La investigación del psicólogo Dan Gilbert encontró que, como esperamos que n
 
 Cumplir 40 lo hizo obvio. El yo de hace diez años no reconocería mis hábitos, mis valores ni mi casa. Trato de tomar decisiones que mi yo futuro pueda deshacer, y de sostener las certezas de hoy con un poco menos de fuerza.
 
+## Quién es quién
+
+- [Daniel Gilbert](<https://es.wikipedia.org/wiki/Daniel_Gilbert_(psic%C3%B3logo)>): Psicólogo social y escritor estadounidense.
+
 ## Para seguir
 
 - [Aceptar la incertidumbre](/es/guia-de-campo/conceptos/aceptar-la-incertidumbre)

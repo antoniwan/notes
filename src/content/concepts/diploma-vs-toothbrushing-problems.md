@@ -17,6 +17,10 @@ He found that feeling well was a toothbrushing problem. Progress came when he st
 
 Most of what matters to me is toothbrushing: fitness, money, my temper, my relationships, this site. I still catch myself hunting for the diploma version, the one system that will finally solve it. Then I go brush my teeth.
 
+## Who's who
+
+- **Adam Mastroianni**: American psychologist and writer.
+
 ## Go next
 
 - [Deferred maintenance as a collapse signal](/field-guide/concepts/deferred-maintenance)

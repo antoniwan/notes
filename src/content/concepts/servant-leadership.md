@@ -17,6 +17,10 @@ Its shadow performs service while extracting value. The cost flows outward, towa
 
 I believe in it, and I've also hidden behind it. Carrying everything felt like service until I saw it was control. The question I ask now: in this decision, which way is the cost flowing?
 
+## Who's who
+
+- [Robert K. Greenleaf](https://en.wikipedia.org/wiki/Robert_K._Greenleaf): American writer who founded the servant leadership movement (1904–1990).
+
 ## Go next
 
 - [A senior leads](/field-guide/beliefs/a-senior-leads)

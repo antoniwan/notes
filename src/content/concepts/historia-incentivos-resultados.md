@@ -22,6 +22,10 @@ La versión de Charlie Munger: "Enséñame el incentivo y te enseño el resultad
 
 Le aplica a las empresas de IA, pero funciona para cualquiera, incluyéndome. Cuando la historia que cuento sobre mí no cuadra con lo que pasa a mi alrededor, miro qué es lo que de verdad me recompensa.
 
+## Quién es quién
+
+- [Charlie Munger](https://es.wikipedia.org/wiki/Charlie_Munger): Empresario estadounidense.
+
 ## Para seguir
 
 - [La prueba de Prometeo](/es/guia-de-campo/conceptos/la-prueba-de-prometeo)

@@ -26,6 +26,10 @@ Soy vago. De verdad. La eficiencia es vagancia inteligente, y lo creo desde hace
 
 La diferencia la aprendí programando. Seguía haciendo commits directo a la rama principal porque se sentía más rápido. Veintidós commits salieron bien. Luego uno rompió el login, y había cambiado cinco segundos de crear una rama por treinta minutos de limpieza. No le digo vago a nadie por hacer lo mismo. Pero sé que en mí fue vagancia, porque sabía hacerlo mejor y me lo salté igual.
 
+## Quién es quién
+
+- [Larry Wall](https://es.wikipedia.org/wiki/Larry_Wall): Programador y escritor estadounidense.
+
 ## Para seguir
 
 - [Eficiencia](/es/guia-de-campo/valores/eficiencia)

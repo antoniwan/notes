@@ -15,6 +15,10 @@ Benjamin Graham advertía que la mayoría de los inversionistas saben que las pr
 
 Me he sentido tentado, sobre todo cuando parecía que todo el mundo a mi alrededor se estaba haciendo rico. Lo que me protege es aburrido: un fondo de emergencia, aportaciones regulares, y no mirar.
 
+## Quién es quién
+
+- [Benjamin Graham](https://es.wikipedia.org/wiki/Benjamin_Graham): Economista estadounidense.
+
 ## Para seguir
 
 - [Aceptar la incertidumbre](/es/guia-de-campo/conceptos/aceptar-la-incertidumbre)

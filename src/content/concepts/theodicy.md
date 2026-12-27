@@ -17,6 +17,10 @@ Gottfried Wilhelm Leibniz coined the word in 1710, from the Greek for "God" and 
 
 This question is a big part of why I'm an atheist. No theodicy I read could explain a suffering child in a way I could say out loud to that child's parent. I still respect the people who keep wrestling with it.
 
+## Who's who
+
+- [Gottfried Wilhelm Leibniz](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz): German polymath (1646–1716).
+
 ## Go next
 
 - [If God had gentle-parented us](/p/if-god-had-gentle-parented-us)

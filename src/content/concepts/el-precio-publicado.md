@@ -18,6 +18,10 @@ B. F. Skinner demostró por qué lo contrario engancha tanto: las recompensas qu
 
 Cuando me di cuenta de que mis nenes se habían aprendido mi precio, me impresionó un poco y me dio un poco de vergüenza. El arreglo fue que la primera respuesta fuera la de verdad, siempre. Costó un par de semanas difíciles, y después bajaron las peticiones.
 
+## Quién es quién
+
+- [Burrhus Frederic Skinner](https://es.wikipedia.org/wiki/Burrhus_Frederic_Skinner): Conductista estadounidense.
+
 ## Para seguir
 
 - [Integridad](/es/guia-de-campo/valores/integridad)

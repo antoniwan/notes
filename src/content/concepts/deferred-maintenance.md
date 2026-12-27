@@ -17,6 +17,10 @@ Joseph Tainter gives the scholarly version: complex societies take more and more
 
 I apply it small. In a house, a codebase, a body or a relationship, deferred maintenance is the early warning. The leak you keep meaning to fix tells you more about where things are going than any big plan.
 
+## Who's who
+
+- [Joseph Tainter](https://en.wikipedia.org/wiki/Joseph_Tainter): American anthropologist and historian (born 1949).
+
 ## Go next
 
 - [Diploma vs. toothbrushing problems](/field-guide/concepts/diploma-vs-toothbrushing-problems)

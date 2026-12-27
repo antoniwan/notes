@@ -17,6 +17,12 @@ Following Karl Popper, David Deutsch separates **prediction**, conclusions drawn
 
 Most confident talk about the future of AI, work or my own life is prophecy dressed as prediction. I try to say which one I'm doing.
 
+## Who's who
+
+- [Karl Popper](https://en.wikipedia.org/wiki/Karl_Popper): Austrian–British philosopher of science (1902–1994).
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+- [Albert A. Michelson](https://en.wikipedia.org/wiki/Albert_A._Michelson): American physicist (1852–1931).
+
 ## Go next
 
 - [The horse might talk](/field-guide/concepts/the-horse-might-talk)

@@ -9,7 +9,11 @@ topic: 'el trabajo'
 
 ## La creencia
 
-El trabajo duro pule a la persona. El esfuerzo largo y honesto casi siempre se convierte en algo bueno, aunque fracases en lo que estabas haciendo, porque sales de ahí más afilado de lo que entraste.
+¿En qué te hizo mejor tu último proyecto fracasado? Casi todo el mundo lo contesta más rápido de lo que espera.
+
+Es que el trabajo duro pule a la persona. El esfuerzo largo y honesto casi siempre se convierte en algo bueno, aunque fracases en lo que estabas haciendo, porque sales de ahí más afilado de lo que entraste.
+
+El detalle está en la dosis. El mismo trabajo que te pule también te puede desgastar, y nadie te da la medida.
 
 ## De dónde viene
 
@@ -22,6 +26,10 @@ Max Weber rastreó la idea del trabajo como carácter en _La ética protestante 
 Me gusta la gente fajona, y trato de ser uno de ellos. Cuando algo es difícil, trato la dificultad como parte de lo que estoy ganando, no como señal de que debo parar.
 
 Pero también me he quemado más de una vez, y a veces se ha sentido como esclavitud moderna. Hasta he dicho que el éxito es 70% suerte, 20% preparación y 10% trabajo duro. Las dos cosas son ciertas para mí: el trabajo te pule, y el trabajo te puede desgastar si nadie, incluyéndote a ti, está pendiente de la dosis.
+
+## Quién es quién
+
+- [Max Weber](https://es.wikipedia.org/wiki/Max_Weber): Filósofo, economista, jurista, historiador, politólogo y sociólogo alemán.
 
 ## Para seguir
 

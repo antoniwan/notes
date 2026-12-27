@@ -17,6 +17,10 @@ Mislabeling is the cousin: describing an event in loaded words that carry the ve
 
 I catch myself doing it to people faster than to myself, and to myself more cruelly. The fix is boring and it works: say what was done, and stop there.
 
+## Who's who
+
+- [David D. Burns](https://en.wikipedia.org/wiki/David_D._Burns): American professor of psychiatry.
+
 ## Go next
 
 - [Name people, not peoples](/field-guide/concepts/name-people-not-peoples)

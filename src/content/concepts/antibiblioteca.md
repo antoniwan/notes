@@ -17,6 +17,11 @@ Cuando alguien entra a tu casa y pregunta "¿te leíste todos estos?", está mos
 
 Me quitó un peso de encima. Antes me sentía culpable por los libros sin leer, los artículos guardados y los cursos a medias. Ahora los trato como una despensa, no como una deuda.
 
+## Quién es quién
+
+- [Nassim Taleb](https://es.wikipedia.org/wiki/Nassim_Taleb): Ensayista, investigador y financiero libanés.
+- [Umberto Eco](https://es.wikipedia.org/wiki/Umberto_Eco): Escritor y filósofo italiano.
+
 ## Para seguir
 
 - [Curiosidad](/es/guia-de-campo/valores/curiosidad)

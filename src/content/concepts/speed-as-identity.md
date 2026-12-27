@@ -18,6 +18,11 @@ It works like the hedonic treadmill (Brickman and Campbell, 1971): each new leve
 
 This one is mine. The self-test I use: am I doing this for the record, or for the relationship? Slow the reveal, not the work.
 
+## Who's who
+
+- **Philip Brickman**: American social psychologist.
+- [Donald T. Campbell](https://en.wikipedia.org/wiki/Donald_T._Campbell): American social scientist (1916–1996).
+
 ## Go next
 
 - [Needed, not known](/field-guide/concepts/needed-not-known)

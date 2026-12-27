@@ -17,6 +17,10 @@ El punto: la percepción no es una cámara. La realidad se ensambla, constanteme
 
 Lo noto más cuando viajo, y después de dormir mal. Me hace más paciente conmigo las mañanas en que nada se siente del todo real todavía. El cuerpo sigue ensamblando.
 
+## Quién es quién
+
+- [Marcel Proust](https://es.wikipedia.org/wiki/Marcel_Proust): Escritor francés.
+
 ## Para seguir
 
 - [Curar al animal](/es/guia-de-campo/conceptos/curar-al-animal)

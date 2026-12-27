@@ -21,6 +21,10 @@ It also replaces the scorekeeper. My mind wants to rate everything: the meal, th
 
 My test question is _"¿Esto me da paz?"_ Does this give me peace?
 
+## Who's who
+
+- [Marsha M. Linehan](https://en.wikipedia.org/wiki/Marsha_M._Linehan): American psychologist, creator of DBT (1943–2026).
+
 ## Go next
 
 - [Bend, Don't Break: Learning to Flow Again](/p/bend-dont-break-learning-to-flow-again)

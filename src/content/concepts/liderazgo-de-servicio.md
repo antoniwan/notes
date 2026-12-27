@@ -17,6 +17,10 @@ Su sombra actúa el servicio mientras extrae valor. El costo fluye hacia afuera,
 
 Creo en esto, y también me he escondido detrás. Cargar con todo se sentía como servicio hasta que vi que era control. La pregunta que me hago ahora: en esta decisión, ¿hacia dónde fluye el costo?
 
+## Quién es quién
+
+- [Robert K. Greenleaf](https://en.wikipedia.org/wiki/Robert_K._Greenleaf): Escritor estadounidense que fundó el movimiento del liderazgo de servicio (1904–1990).
+
 ## Para seguir
 
 - [Un senior dirige](/es/guia-de-campo/creencias/un-senior-dirige)

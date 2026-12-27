@@ -1,6 +1,6 @@
 ---
 title: 'Systems and procedures'
-summary: 'With systems and procedures, plus willpower, consistency, time and energy, you can do almost anything.'
+summary: "A good system keeps working on the days talent and motivation don't show up."
 language: en
 translationGroup: systems-and-procedures
 revised: 2026-12-26
@@ -9,7 +9,11 @@ topic: 'work'
 
 ## The belief
 
-Systems and procedures, as a law of life. If you have them, you can do whatever you want with enough willpower, consistency, time, effort and energy. Talent helps. A system keeps working on the days talent doesn't show up.
+The same thing goes wrong for the third time. The usual move is to find who messed up and tell them to try harder. That rarely fixes it for long. More often the problem isn't the person. There's no procedure, or the procedure has a hole in it.
+
+I hold this as a law of life: systems and procedures. If you have them, you can do almost anything with enough willpower, consistency, time, effort and energy. Talent helps. A system keeps working on the days talent doesn't show up.
+
+Think of what keeps breaking in your week. What's the procedure, and where does it break?
 
 ## Where it comes from
 
@@ -22,6 +26,10 @@ A line commonly attributed to W. Edwards Deming says it: a bad system will beat 
 I build a system for almost everything: cooking, money, writing, the way this site gets made. When something keeps going wrong, my first question isn't "who failed" but "what's the procedure, and where does it break."
 
 The risk is that I can build a system for something that needed a conversation instead. Not everything in a family is a process.
+
+## Who's who
+
+- [W. Edwards Deming](https://en.wikipedia.org/wiki/W._Edwards_Deming): American engineer and statistician (1900–1993).
 
 ## Go next
 

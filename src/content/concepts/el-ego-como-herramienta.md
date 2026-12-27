@@ -18,6 +18,10 @@ Muchas de mis partes todavía le reportan a un contrato viejo: dejarme ver solo 
 
 La prueba son tres preguntas: ¿qué parte acaba de saltar, cuál era su trabajo viejo, y cuál es el nuevo?
 
+## Quién es quién
+
+- [Richard C. Schwartz](https://en.wikipedia.org/wiki/Richard_C._Schwartz): Terapeuta y académico estadounidense (nacido en 1949).
+
 ## Para seguir
 
 - [Intimidad](/es/guia-de-campo/valores/la-intimidad)

@@ -17,6 +17,11 @@ Charlie Munger told a story, probably apocryphal, about Max Planck touring Germa
 
 With AI, chauffeur knowledge is cheaper than ever, for me too. My test is whether I can answer the second question without looking anything up. If I can't, I don't really know it yet.
 
+## Who's who
+
+- [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger): American businessman (1924–2023).
+- [Max Planck](https://en.wikipedia.org/wiki/Max_Planck): German physicist (1858–1947).
+
 ## Go next
 
 - [AI-generated vs. AI-assisted](/field-guide/concepts/ai-generated-vs-ai-assisted)

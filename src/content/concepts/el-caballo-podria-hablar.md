@@ -17,6 +17,10 @@ El punto de David Deutsch: el verdadero enemigo del preso es la falta de conocim
 
 Es mi argumento favorito para ganar tiempo. Cuando un problema parece imposible, me pregunto si puedo hacer un trato que me dé un año. Las cosas cambian, y yo aprendo.
 
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Para seguir
 
 - [El futuro que no se puede conocer](/es/guia-de-campo/conceptos/el-futuro-que-no-se-puede-conocer)

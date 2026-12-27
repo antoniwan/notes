@@ -18,6 +18,11 @@ Stephen Covey le llamó la cuenta bancaria emocional en _Los 7 hábitos de la ge
 
 Cuando me salto los depósitos, lo pago después en rabietas y negociaciones. Cuando los hago, la casa está más tranquila y yo también. Cuesta una hora al día y me ahorra más que eso.
 
+## Quién es quién
+
+- [Stephen Covey](https://es.wikipedia.org/wiki/Stephen_Covey): Profesor, autor y empresario estadounidense.
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Para seguir
 
 - [Presencia](/es/guia-de-campo/valores/presencia)

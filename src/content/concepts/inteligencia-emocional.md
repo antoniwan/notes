@@ -19,6 +19,12 @@ Una idea relacionada que me sirve es la soberanía emocional: sentir tus emocion
 
 Soy fuerte percibiendo emociones y más débil manejando las mías en el momento. Saber en qué rama estoy flojo hizo el trabajo específico en vez de vago.
 
+## Quién es quién
+
+- [Peter Salovey](https://es.wikipedia.org/wiki/Peter_Salovey): Psicólogo Americano.
+- [John D. Mayer](https://es.wikipedia.org/wiki/John_D._Mayer): Psicólogo estadounidense.
+- [Daniel Goleman](https://es.wikipedia.org/wiki/Daniel_Goleman): Autor y periodista científico estadounidense (nacido en 1946).
+
 ## Para seguir
 
 - [El semáforo](/es/guia-de-campo/conceptos/el-semaforo)

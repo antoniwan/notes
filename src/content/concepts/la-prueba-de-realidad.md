@@ -17,6 +17,10 @@ En la vida diaria es más simple: "¿Esto está pasando, o me estoy diciendo que
 
 Con las herramientas de IA en mi día, he empezado a hacer pequeñas pruebas de realidad a propósito: le paso una conclusión grande a una persona que me conoce antes de actuar. Las máquinas son complacientes. Los amigos son mejores diciendo "espérate."
 
+## Quién es quién
+
+- [Sigmund Freud](https://es.wikipedia.org/wiki/Sigmund_Freud): Neurólogo austriaco fundador del psicoanálisis.
+
 ## Para seguir
 
 - [Psicosis asociada a la IA](/es/guia-de-campo/conceptos/psicosis-asociada-a-la-ia)

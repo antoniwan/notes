@@ -18,6 +18,10 @@ John Gottman recomienda una reunión semanal de "estado de la unión" para parej
 
 Me resistí porque sonaba corporativo. Resultó ser lo contrario: saber que hay un tiempo y un lugar hizo el resto de la semana más liviano.
 
+## Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Para seguir
 
 - [El costo de entrada](/es/guia-de-campo/conceptos/el-costo-de-entrada)

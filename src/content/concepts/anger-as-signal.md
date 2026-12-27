@@ -20,6 +20,10 @@ I'm learning to ask what my anger is guarding before I act on it. Usually it's s
 
 It's also different from contempt. Anger still treats the other person as a peer worth fighting and wants something to change. Contempt looks down and stops asking.
 
+## Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## Go next
 
 - [Contempt](/field-guide/concepts/contempt)

@@ -18,6 +18,10 @@ The psychologist Helen Block Lewis drew the classic line in 1971: guilt is about
 
 When I turn a mistake into a verdict on my whole self, I've crossed from guilt into shame. The fix that works for me is going back to the specific act: what did I do, and what can I do about it now?
 
+## Who's who
+
+- [Helen Block Lewis](https://en.wikipedia.org/wiki/Helen_Block_Lewis): American psychiatrist (1913–1987).
+
 ## Go next
 
 - [I'm human and I'm going to make mistakes](/field-guide/beliefs/im-human-and-im-going-to-make-mistakes)

@@ -26,6 +26,11 @@ Durante casi toda mi vida, cada pared fue blanda. Trabaja más, aprende más, y 
 
 Así que doy lo que puedo: lo cargo después de cada comida. No es nada. Simplemente no es todo. Se sintió como un duelo, y también me hizo más amable con la gente que lleva toda la vida chocando con paredes duras.
 
+## Quién es quién
+
+- [Epicteto](https://es.wikipedia.org/wiki/Epicteto): Filósofo estoico griego.
+- [Reinhold Niebuhr](https://es.wikipedia.org/wiki/Reinhold_Niebuhr): Teólogo y politólogo estadounidense.
+
 ## Para seguir
 
 - [La primera pared](/p/la-primera-pared)

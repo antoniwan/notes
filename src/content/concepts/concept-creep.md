@@ -17,6 +17,10 @@ Some of that widening is real progress, naming harm that used to go unnamed. Som
 
 I try to hold both sides. I don't want to dismiss someone's pain, and I also don't want to use the heaviest word for every hard thing, mine included. Words that mean everything stop helping anyone.
 
+## Who's who
+
+- **Nick Haslam**: Australian psychologist.
+
 ## Go next
 
 - [Precision](/field-guide/values/precision)

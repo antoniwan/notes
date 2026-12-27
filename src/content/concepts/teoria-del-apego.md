@@ -19,6 +19,11 @@ Lo pienso más que nada como padre. No les puedo dar a mis hijos una niñez perf
 
 También me ayuda a ser más amable con mis propios patrones. Saber de dónde viene algo no lo excusa, pero hace más fácil cambiarlo.
 
+## Quién es quién
+
+- [John Bowlby](https://es.wikipedia.org/wiki/John_Bowlby): Psicólogo británico.
+- [Mary Ainsworth](https://es.wikipedia.org/wiki/Mary_Ainsworth): Psicóloga y académica estadounidense-canadiense.
+
 ## Para seguir
 
 - [Una frase como tapa](/es/guia-de-campo/conceptos/una-frase-como-tapa)

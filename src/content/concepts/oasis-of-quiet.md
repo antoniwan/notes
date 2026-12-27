@@ -17,6 +17,11 @@ Richard Hamming did something similar for years, reserving Friday afternoons for
 
 My oasis is early morning, before anyone else is awake. When I skip it for a week, I can feel my work getting reactive.
 
+## Who's who
+
+- [John Cleese](https://en.wikipedia.org/wiki/John_Cleese): English comedian and actor (born 1939).
+- [Richard Hamming](https://en.wikipedia.org/wiki/Richard_Hamming): American mathematician and information theorist (1915–1998).
+
 ## Go next
 
 - [Ideas come in motion](/field-guide/concepts/ideas-come-in-motion)

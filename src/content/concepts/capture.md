@@ -20,6 +20,10 @@ Economists call the institutional version regulatory capture (George Stigler, 19
 
 I've been captured. Whole evenings on my phone, feeling worse, and then calling it a discipline problem. Naming the arrangement didn't fix me, but it helped me stop blaming only myself, and start changing the arrangement.
 
+## Who's who
+
+- [George Stigler](https://en.wikipedia.org/wiki/George_Stigler): American economist and Nobel Laureate (1911–1991).
+
 ## Go next
 
 - [Aggregation theory](/field-guide/concepts/aggregation-theory)

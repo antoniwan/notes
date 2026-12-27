@@ -17,6 +17,10 @@ His argument is that many men were never taught how to reach their inner lives, 
 
 This one hit close. For years I would have said I wasn't depressed, I was just busy and irritable. Reading Real made me ask what the busyness was protecting me from.
 
+## Who's who
+
+- **Terrence Real**: American family therapist and author.
+
 ## Go next
 
 - [Anger as signal](/field-guide/concepts/anger-as-signal)

@@ -17,6 +17,10 @@ Parte de ese estiramiento es progreso de verdad, nombrar daños que antes no ten
 
 Trato de sostener los dos lados. No quiero restarle al dolor de nadie, y tampoco quiero usar la palabra más pesada para cada cosa difícil, las mías incluidas. Las palabras que significan todo dejan de ayudar.
 
+## Quién es quién
+
+- **Nick Haslam**: Psicólogo australiano.
+
 ## Para seguir
 
 - [Precisión](/es/guia-de-campo/valores/la-precision)

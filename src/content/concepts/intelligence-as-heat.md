@@ -18,6 +18,10 @@ My image is Cyclops from the X-Men. I wear a visor. I choose where I aim, and I 
 
 The other half is where I spend the heat: with people and in places built for my temperature.
 
+## Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## Go next
 
 - [Communication mode synchronization](/field-guide/concepts/communication-mode-synchronization)

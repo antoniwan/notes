@@ -17,6 +17,10 @@ Visto así, la misma energía aparece en un beso, una canción, un jardín y un 
 
 Cambió cómo pienso el deseo. Las ganas de construir algo hermoso y las ganas de estar cerca de alguien se sienten como el mismo río. Prefiero honrar eso que avergonzarme de ello.
 
+## Quién es quién
+
+- [Platón](https://es.wikipedia.org/wiki/Plat%C3%B3n): Filósofo griego clásico.
+
 ## Para seguir
 
 - [Intimidad](/es/guia-de-campo/valores/la-intimidad)

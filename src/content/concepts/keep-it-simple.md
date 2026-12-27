@@ -17,6 +17,12 @@ Amos Tversky and Daniel Kahneman's conjunction fallacy shows why. In their best-
 
 In software, every dependency is a future bug. In life, every extra "and then they'll probably..." is a story I'm telling myself. I try to cut both.
 
+## Who's who
+
+- [Amos Tversky](https://en.wikipedia.org/wiki/Amos_Tversky): Israeli psychologist (1937–1996).
+- [Daniel Kahneman](https://en.wikipedia.org/wiki/Daniel_Kahneman): Israeli-American psychologist and economist (1934–2024).
+- [Kelly Johnson](<https://en.wikipedia.org/wiki/Kelly_Johnson_(engineer)>): American aerospace engineer (1910–1990).
+
 ## Go next
 
 - [Efficiency or laziness?](/field-guide/concepts/efficiency-or-laziness)

@@ -18,6 +18,11 @@ It makes me better in arguments, at work and at home. "I only know half of it" o
 
 The honest risk is using it to avoid ever committing to anything. Humility is staying open. It isn't refusing to decide.
 
+## Who's who
+
+- [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
+- [Daniel Kahneman](https://en.wikipedia.org/wiki/Daniel_Kahneman): Israeli-American psychologist and economist (1934–2024).
+
 ## Go next
 
 - [Humility and humor](/field-guide/values/humility-and-humor)

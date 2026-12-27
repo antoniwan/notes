@@ -17,6 +17,11 @@ It can be practical (raising younger siblings, running the house) or emotional (
 
 The person who finally told me to get help was a teenager, a kid who shouldn't have had to carry that. It still humbles me. I try hard now to keep the adult jobs in my house with the adults.
 
+## Who's who
+
+- [Ivan Boszormenyi-Nagy](https://en.wikipedia.org/wiki/Ivan_Boszormenyi-Nagy): Hungarian-American family therapist (1920–2007).
+- **Geraldine Spark**: American family therapist.
+
 ## Go next
 
 - [Hyper-independence](/field-guide/concepts/hyper-independence)

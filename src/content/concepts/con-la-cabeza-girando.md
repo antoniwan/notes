@@ -18,6 +18,10 @@ El código de colores de Jeff Cooper le llama a esto condición amarilla: relaja
 
 Lo practico con mis hijos en los estacionamientos y en las caminatas. No es miedo, es atención. La regla que más me importa es lo de "detente ahí", para que estar alerta no se convierta en sospechar de los desconocidos.
 
+## Quién es quién
+
+- [Jeff Cooper](https://en.wikipedia.org/wiki/Jeff_Cooper): Experto estadounidense en armas de fuego (1920–2006).
+
 ## Para seguir
 
 - [Presencia](/es/guia-de-campo/valores/presencia)

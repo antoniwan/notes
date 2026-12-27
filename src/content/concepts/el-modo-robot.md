@@ -18,6 +18,10 @@ Es lo contrario del flow como lo describió Mihaly Csikszentmihalyi: el flow te 
 
 En mis palabras: "Es simplemente modo robot, vamos a rendir. Lo detesto, pero lo amo porque me da dinero, destrezas, relaciones, todo." No estoy tratando de eliminarlo. Estoy tratando de asegurarme de salir de él y cuidar al que hizo todo ese trabajo.
 
+## Quién es quién
+
+- [Mihály Csíkszentmihályi](https://es.wikipedia.org/wiki/Mih%C3%A1ly_Cs%C3%ADkszentmih%C3%A1lyi): Psicólogo húngaroestadounidense.
+
 ## Para seguir
 
 - [La velocidad como identidad](/es/guia-de-campo/conceptos/la-velocidad-como-identidad)

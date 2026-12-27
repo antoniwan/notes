@@ -18,6 +18,10 @@ My mom taught me to look people in the eyes when they talk to me. It took years 
 
 With my kids, I get down to their level and look at them when it matters. It changes the whole conversation.
 
+## Who's who
+
+- [Emmanuel Levinas](https://en.wikipedia.org/wiki/Emmanuel_Levinas): Lithuanian-French philosopher (1906–1995).
+
 ## Go next
 
 - [Dignity from birth](/field-guide/beliefs/dignity-from-birth)

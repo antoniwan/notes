@@ -18,6 +18,10 @@ Grace Hopper lo dijo así: es más fácil pedir perdón que conseguir permiso.
 
 Así trabajo yo, y me ha servido. También tiene bordes con los que tengo cuidado: sirve para trabajo que se puede deshacer, y está mal para cualquier cosa que no se puede deshacer o que le pertenece a otra persona. Nunca he probado si se puede enseñar.
 
+## Quién es quién
+
+- [Grace Murray Hopper](https://es.wikipedia.org/wiki/Grace_Murray_Hopper): Informática y militar estadounidense.
+
 ## Para seguir
 
 - [La velocidad como identidad](/es/guia-de-campo/conceptos/la-velocidad-como-identidad), su sombra.

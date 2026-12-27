@@ -17,6 +17,10 @@ That variation isn't a flaw in how knowledge travels. It's how good explanations
 
 It makes me relaxed about being misread. Once something is published, it's yours to amend. If an idea here breaks when you reshape it, it probably wasn't a good idea.
 
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## Go next
 
 - [Abstraction](/field-guide/concepts/abstraction)

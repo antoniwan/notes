@@ -17,6 +17,10 @@ La clave es que empieza siendo falsa. La creencia es lo que la hace cierta.
 
 Lo veo más en cómo hablo de mis nenes. Si decido que uno es "el difícil," empiezo a tratarlo así, y él empieza a estar a la altura. Así que trato de tener cuidado con las etiquetas que digo en voz alta.
 
+## Quién es quién
+
+- [Robert King Merton](https://es.wikipedia.org/wiki/Robert_King_Merton): Sociólogo estadounidense.
+
 ## Para seguir
 
 - [Las etiquetas](/es/guia-de-campo/conceptos/las-etiquetas)

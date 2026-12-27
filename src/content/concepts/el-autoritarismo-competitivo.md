@@ -17,6 +17,11 @@ Puede salir de una dictadura que colapsó, o de una democracia que se va pudrien
 
 Me dio una palabra para algo que no sabía cómo decir: que algo puede seguir pareciendo una democracia y no serlo del todo. Trato de mirar a los árbitros, no solo la pizarra.
 
+## Quién es quién
+
+- [Steven Levitsky](https://es.wikipedia.org/wiki/Steven_Levitsky): Politólogo estadounidense.
+- **Lucan Way**: Politólogo de la Universidad de Toronto.
+
 ## Para seguir
 
 - [Las cuatro capas de una noticia](/es/guia-de-campo/conceptos/las-cuatro-capas-de-una-noticia)

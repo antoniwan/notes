@@ -19,6 +19,10 @@ El economista Paul Samuelson presentó la preferencia revelada en 1938: lo que l
 
 Trato de diseñar mi teléfono para la versión de mí de la mañana, no la de la una de la madrugada. Eso significa menos aplicaciones, más fricción, y confiar en el que lo pensó por encima del que está cansado.
 
+## Quién es quién
+
+- [Paul Samuelson](https://es.wikipedia.org/wiki/Paul_Samuelson): Economista estadounidense.
+
 ## Para seguir
 
 - [La optimización del engagement](/es/guia-de-campo/conceptos/optimizacion-de-la-interaccion)

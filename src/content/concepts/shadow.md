@@ -17,6 +17,10 @@ Unacknowledged, the shadow tends to come out sideways, often by spotting it in o
 
 Doing an honest inventory of my shadows was one of the most uncomfortable and useful things I've done. The things I judged hardest in others were almost always right there in me.
 
+## Who's who
+
+- [Carl Jung](https://en.wikipedia.org/wiki/Carl_Jung): Swiss psychiatrist and psychotherapist (1875–1961).
+
 ## Go next
 
 - [Projection](/field-guide/concepts/projection)

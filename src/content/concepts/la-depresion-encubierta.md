@@ -17,6 +17,10 @@ Su argumento es que a muchos hombres nunca les enseñaron a llegar a su vida int
 
 Esta me tocó de cerca. Por años habría dicho que no estaba deprimido, que solo estaba ocupado e irritable. Leer a Real me hizo preguntarme de qué me estaba protegiendo tanto ajetreo.
 
+## Quién es quién
+
+- **Terrence Real**: Terapeuta familiar y autor estadounidense.
+
 ## Para seguir
 
 - [El coraje como señal](/es/guia-de-campo/conceptos/el-coraje-como-senal)

@@ -21,6 +21,11 @@ Elizabeth Warren y su hija Amelia Warren Tyagi la hicieron popular en _All Your 
 
 Me gusta como primer mapa, no como ley. En un año caro, las necesidades se comen más de la mitad, y eso también es información: me dice dónde está la presión antes de que empiece a culparme.
 
+## Quién es quién
+
+- [Elizabeth Warren](https://es.wikipedia.org/wiki/Elizabeth_Warren): Política estadounidense, senadora por Massachusetts.
+- [Amelia Warren Tyagi](https://en.wikipedia.org/wiki/Amelia_Warren_Tyagi): Consultora de negocios estadounidense (nacida en 1971).
+
 ## Para seguir
 
 - [Fondo de emergencia](/es/guia-de-campo/conceptos/fondo-de-emergencia)

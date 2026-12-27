@@ -17,6 +17,10 @@ A claim is falsifiable when it says what observation would prove it wrong. Karl 
 
 I use it on myself most. When I'm sure about someone's motives, I ask: what would they have to do for me to change my mind? If the answer is "nothing," I'm not reading them, I'm writing them.
 
+## Who's who
+
+- [Karl Popper](https://en.wikipedia.org/wiki/Karl_Popper): Austrian–British philosopher of science (1902–1994).
+
 ## Go next
 
 - [Physics envy](/field-guide/concepts/physics-envy)

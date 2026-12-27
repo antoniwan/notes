@@ -17,6 +17,10 @@ In everyday life it's simpler: "Is this happening, or am I telling myself it's h
 
 With AI tools in my day, I've started doing small reality checks on purpose: I run a big conclusion past a person who knows me before I act on it. Machines are agreeable. Friends are better at saying "wait."
 
+## Who's who
+
+- [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud): Austrian neurologist and founder of psychoanalysis (1856–1939).
+
 ## Go next
 
 - [AI-associated psychosis](/field-guide/concepts/ai-associated-psychosis)

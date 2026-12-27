@@ -19,6 +19,12 @@ Con la IA se pone resbaloso. Una voz, un "yo" en primera persona, una respuesta 
 
 Les digo por favor y gracias a estas herramientas, y no creo que eso sea un problema. El problema sería dejar que la calidez de la respuesta sustituya la calidez de un amigo. Trato de mantener cada cosa en su lugar.
 
+## Quién es quién
+
+- [John Cacioppo](https://es.wikipedia.org/wiki/John_Cacioppo): Académico estadounidense.
+- [Nicholas Epley](https://en.wikipedia.org/wiki/Nicholas_Epley): Científico conductual estadounidense.
+- **Adam Waytz**: Psicólogo estadounidense de la Universidad Northwestern.
+
 ## Para seguir
 
 - [La complacencia de la IA](/es/guia-de-campo/conceptos/la-complacencia-de-la-ia)

@@ -18,6 +18,10 @@ Many of my parts still report to an old contract: be seen only on terms that gua
 
 The self-test is three questions: which part just fired, what was its old job, and what's its new one?
 
+## Who's who
+
+- [Richard C. Schwartz](https://en.wikipedia.org/wiki/Richard_C._Schwartz): American therapist and academic (born 1949).
+
 ## Go next
 
 - [Intimidad](/field-guide/values/intimidad)

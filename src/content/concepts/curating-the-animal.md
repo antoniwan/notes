@@ -16,6 +16,10 @@ The philosopher Mary Midgley argued in _Beast and Man_ (1978) that reason is par
 
 One night I wheeled my baby's crib next to me, read his fussiness, and watched him settle. That wasn't instinct as opposed to intelligence. It was mammalian intelligence working at full strength, and it felt more human than anything I'd done all day.
 
+## Who's who
+
+- [Mary Midgley](https://en.wikipedia.org/wiki/Mary_Midgley): English philosopher (1919–2018).
+
 ## Go next
 
 - [Capture](/field-guide/concepts/capture)

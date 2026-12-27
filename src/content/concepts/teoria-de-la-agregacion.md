@@ -17,6 +17,10 @@ Ben Thompson les llama agregadores a los ganadores. Como son dueños de la deman
 
 Explica mucha de mi frustración diaria con las aplicaciones, y mucho de por qué la publicidad terminó pagando tanto del internet. También es por qué mantengo este sitio en mi propio dominio. Prefiero ser dueño de mi pequeña relación contigo que alquilar una grande a una plataforma.
 
+## Quién es quién
+
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): Analista estadounidense de tecnología y negocios.
+
 ## Para seguir
 
 - [Captura](/es/guia-de-campo/conceptos/captura)

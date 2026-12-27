@@ -17,6 +17,10 @@ El psicólogo Shalom Schwartz define los valores como "concepciones de lo deseab
 
 Preguntarme qué quiere decir valor de verdad me llevó por el camino que terminó siendo el estante de Valores en este cuaderno. Escribir los míos los convirtió en algo con lo que puedo medir mis días, en vez de algo que solo sentía.
 
+## Quién es quién
+
+- [Shalom H. Schwartz](https://es.wikipedia.org/wiki/Shalom_H._Schwartz): Psicólogo israelí.
+
 ## Para seguir
 
 - [The definition and practice of my core values make me free](/p/the-definition-and-practice-of-my-core-values-make-me-free)

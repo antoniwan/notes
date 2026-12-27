@@ -18,6 +18,10 @@ J. A. Easterbrook described it in 1959: under arousal, attention narrows to fewe
 
 It's one of the two reasons my boundaries have come out miscalibrated. The other is [mixing up the limit with the force](/field-guide/concepts/boundary-conflation). Under pressure, I collapsed nuance in favor of speed and safety. Now when I feel the urge to end something right now, I take it as a sign I'm overloaded, not as proof I'm right.
 
+## Who's who
+
+- **J. A. Easterbrook**: Psychologist.
+
 ## Go next
 
 - [Boundary conflation](/field-guide/concepts/boundary-conflation)

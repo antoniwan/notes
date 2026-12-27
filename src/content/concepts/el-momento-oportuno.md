@@ -17,6 +17,10 @@ Lo que haces importa. Cómo y cuándo lo haces puede importar igual.
 
 En el trabajo aprendí que la misma propuesta puede fracasar un viernes y pasar un martes. En la casa, la conversación correcta en el momento equivocado es la conversación equivocada.
 
+## Quién es quién
+
+- [Franklin D. Roosevelt](https://es.wikipedia.org/wiki/Franklin_D._Roosevelt): 32.º presidente de los Estados Unidos.
+
 ## Para seguir
 
 - [Preocúpate antes de que gire la ruleta](/es/guia-de-campo/conceptos/preocupate-antes-de-que-gire-la-ruleta)

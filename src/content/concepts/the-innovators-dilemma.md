@@ -17,6 +17,11 @@ That's disruption in Christensen's sense. Ben Thompson adds a useful caution: th
 
 I see a small version of it in my own habits. The way I've always done something is optimized for the old version of me, and the better way often looks worse at first.
 
+## Who's who
+
+- [Clayton Christensen](https://en.wikipedia.org/wiki/Clayton_Christensen): American business scholar (1952–2020).
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): American technology and business analyst.
+
 ## Go next
 
 - [Company culture](/field-guide/concepts/company-culture)

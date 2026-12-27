@@ -17,6 +17,10 @@ A John F. Kennedy le preguntaron una vez sobre la Gran Depresión. Admitió que 
 
 Por eso trato de escribir "en mi experiencia" y que lo diga en serio. Mi tajada es real, y es una tajada.
 
+## Quién es quién
+
+- [John F. Kennedy](https://es.wikipedia.org/wiki/John_F._Kennedy): 35.º presidente de los Estados Unidos.
+
 ## Para seguir
 
 - [Las noticias dicen que pasó, no cuánto](/es/guia-de-campo/creencias/las-noticias-dicen-que-paso-no-cuanto)

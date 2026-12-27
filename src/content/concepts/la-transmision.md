@@ -18,6 +18,11 @@ Los investigadores le llaman contagio emocional (Hatfield, Cacioppo y Rapson, 19
 
 Después de un tiempo de trabajo interior de verdad, la gente empezó a tratarme distinto antes de que yo dijera nada. Mis nenes lo notaron primero, hasta por FaceTime. Esa fue la evidencia más convincente que tuve de que el cambio era real.
 
+## Quién es quién
+
+- [Elaine Hatfield](https://es.wikipedia.org/wiki/Elaine_Hatfield): Psicóloga social estadounidense.
+- [John Cacioppo](https://es.wikipedia.org/wiki/John_Cacioppo): Académico estadounidense.
+
 ## Para seguir
 
 - [Presencia](/es/guia-de-campo/valores/presencia)

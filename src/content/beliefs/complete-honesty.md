@@ -29,6 +29,11 @@ I try to say the true thing early, while it's still small. It makes work easier,
 
 And I fail at this. Years after giving my friend that advice, I left a job and said it was for "personal reasons," with no real feedback, because it was easier. I've joked about allowing myself one lie a day. Believing in complete honesty is what lets me see those moments for what they were.
 
+## Who's who
+
+- [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant): German philosopher (1724–1804).
+- [Sissela Bok](https://en.wikipedia.org/wiki/Sissela_Bok): Swedish-American philosopher (born 1934).
+
 ## Go next
 
 - [Honesty](/field-guide/values/honesty), the value behind it.

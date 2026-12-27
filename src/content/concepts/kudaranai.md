@@ -18,6 +18,10 @@ Early Christian monks had a word for a cousin of this: acedia, the "noonday demo
 
 It can pass for peace, and it isn't. When I go kudaranai, I'm not calm, I'm absent. The difference is that peace still cares. Kudaranai has decided not to.
 
+## Who's who
+
+- [Evagrius Ponticus](https://en.wikipedia.org/wiki/Evagrius_Ponticus): 4th-century Christian monk.
+
 ## Go next
 
 - [Happiness](/field-guide/concepts/happiness)

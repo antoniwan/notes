@@ -17,6 +17,11 @@ La actitud es más vieja que la frase. Epicteto escribió que no hay que desear 
 
 No creo que lo ame todo. Creo que estoy aprendiendo a dejar de discutir con ello. Algunas de las peores cosas que me pasaron son también de donde salieron las mejores partes de mí, y fingir lo contrario sería una forma de mentir.
 
+## Quién es quién
+
+- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
+- [Epicteto](https://es.wikipedia.org/wiki/Epicteto): Filósofo estoico griego.
+
 ## Para seguir
 
 - [Estoicismo](/es/guia-de-campo/conceptos/estoicismo)

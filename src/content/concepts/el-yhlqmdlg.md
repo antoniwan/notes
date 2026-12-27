@@ -19,6 +19,11 @@ Para mí ha sido un principio de vida: autonomía radical, nadie me dice cómo v
 
 Cuarenta años de YHLQMDLG encontraron su primer límite absoluto con un recién nacido. Las necesidades de un bebé no se negocian. Creo que sigo siendo autónomo, pero ahora escojo lo que entrego en vez de fingir que no tengo que entregar nada.
 
+## Quién es quién
+
+- [Bad Bunny](https://es.wikipedia.org/wiki/Bad_Bunny): Cantante y productor discográfico puertorriqueño.
+- [Isaiah Berlin](https://es.wikipedia.org/wiki/Isaiah_Berlin): Politólogo y filosófo británico (1909–1997).
+
 ## Para seguir
 
 - [Autonomía](/es/guia-de-campo/valores/autonomia)

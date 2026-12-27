@@ -17,6 +17,10 @@ André Gide lo aplicó al arte: el arte siempre es el resultado de un límite. C
 
 Mi mejor trabajo siempre ha tenido una caja alrededor: una fecha límite, un presupuesto, un nene que se levanta a las seis. Todavía fantaseo con tiempo ilimitado, pero sé que casi todo lo malgastaría.
 
+## Quién es quién
+
+- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
+
 ## Para seguir
 
 - [Renuncia creativa](/es/guia-de-campo/conceptos/renuncia-creativa)

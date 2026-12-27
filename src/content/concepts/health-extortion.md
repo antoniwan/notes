@@ -18,6 +18,10 @@ Economists call it job lock (Brigitte Madrian, 1994). The tie between jobs and h
 
 I've timed surgeries around deductibles, the way you'd time a sale. Nobody should have to plan their family's health around a fiscal calendar. I say this with humor because the alternative is rage.
 
+## Who's who
+
+- [Brigitte C. Madrian](https://en.wikipedia.org/wiki/Brigitte_C._Madrian): American behavioral economist.
+
 ## Go next
 
 - [Provision](/field-guide/values/provision)

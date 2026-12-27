@@ -18,6 +18,10 @@ La terapia cognitiva tiene una herramienta para esto, la técnica del doble est�
 
 A todos los demás les doy el estándar generoso. A mí me doy el duro, y para mí es más que nada sobre mi cuerpo: leo la grasa corporal como evidencia de carácter. Nunca diría eso de alguien que quiero. Estoy aprendiendo a preguntarme por qué lo digo de mí.
 
+## Quién es quién
+
+- [David D. Burns](https://es.wikipedia.org/wiki/David_D._Burns): Psiquiatra estadounidense.
+
 ## Para seguir
 
 - [La dinámica de Vegeta](/es/guia-de-campo/conceptos/la-dinamica-de-vegeta)

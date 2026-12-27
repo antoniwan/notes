@@ -17,6 +17,10 @@ Etiquetar mal es el primo: describir un evento con palabras cargadas que ya trae
 
 Me pillo haciéndolo con otros más rápido que conmigo, y conmigo más cruel. El arreglo es aburrido y funciona: decir lo que se hizo, y parar ahí.
 
+## Quién es quién
+
+- [David D. Burns](https://es.wikipedia.org/wiki/David_D._Burns): Psiquiatra estadounidense.
+
 ## Para seguir
 
 - [Nombra personas, no pueblos](/es/guia-de-campo/conceptos/nombra-personas-no-pueblos)

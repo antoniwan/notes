@@ -18,6 +18,10 @@ Plato asked the same question with the Ring of Gyges in the _Republic_: what wou
 
 The way I ask it: "You are from Cornell? Ah okay, but, tell me about your human quality, about how you treat the weak and defenseless. Tell me about your values. Tell me how you live your life when nobody is watching." I hold myself to the same question, and I don't always like the answer.
 
+## Who's who
+
+- [Plato](https://en.wikipedia.org/wiki/Plato): Ancient Greek philosopher (c. 428–423 to 348/347 BC).
+
 ## Go next
 
 - [The unwitnessed self](/field-guide/concepts/the-unwitnessed-self)

@@ -17,6 +17,10 @@ Seen this way, the same energy shows up in a kiss, a song, a garden and a good p
 
 It changed how I think about desire. The urge to build something beautiful and the urge to be close to someone feel like the same river to me. I'd rather honor that than be embarrassed by it.
 
+## Who's who
+
+- [Plato](https://en.wikipedia.org/wiki/Plato): Ancient Greek philosopher (c. 428–423 to 348/347 BC).
+
 ## Go next
 
 - [Intimacy](/field-guide/values/intimidad)

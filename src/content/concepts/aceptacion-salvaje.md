@@ -21,6 +21,10 @@ También reemplaza al que lleva la cuenta. Mi mente quiere evaluarlo todo: la co
 
 Mi pregunta de prueba es: ¿esto me da paz?
 
+## Quién es quién
+
+- [Marsha M. Linehan](https://es.wikipedia.org/wiki/Marsha_M._Linehan): Psicóloga, profesora y autora estadounidense.
+
 ## Para seguir
 
 - [Bend, Don't Break: Learning to Flow Again](/p/bend-dont-break-learning-to-flow-again) (en inglés)

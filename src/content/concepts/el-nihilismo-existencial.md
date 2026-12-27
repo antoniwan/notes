@@ -17,6 +17,10 @@ Nietzsche es el nombre más ligado a esto. Vio el nihilismo como una crisis que 
 
 No creo en un significado que baja de arriba, y por un tiempo eso se sintió como caer. Lo que encontré al fondo fue que el significado se puede hacer, a mano, en cosas pequeñas. De ahí viene todo este cuaderno.
 
+## Quién es quién
+
+- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
+
 ## Para seguir
 
 - [El universo que no deja de expandirse](/es/guia-de-campo/creencias/el-universo-en-expansion)

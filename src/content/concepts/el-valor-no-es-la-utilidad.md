@@ -16,6 +16,10 @@ Kant hizo la misma distinción: las cosas tienen precio, las personas tienen dig
 
 Creo esto, y también me cojo midiendo a la gente, y a mí, por lo que producen. Cuando conozco a alguien, la primera pregunta muchas veces es "¿a qué te dedicas?". Estoy tratando de cambiarla por "¿qué te tiene entusiasmado últimamente?".
 
+## Quién es quién
+
+- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
+
 ## Para seguir
 
 - [Dignidad desde el nacimiento](/es/guia-de-campo/creencias/dignidad-desde-el-nacimiento)

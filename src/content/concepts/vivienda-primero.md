@@ -17,6 +17,10 @@ Sam Tsemberis desarrolló el modelo en Nueva York en los noventa. Finlandia lo h
 
 Cuadra con lo que creo sobre la dignidad: el piso no hay que ganárselo. Haz el piso firme primero, y la gente puede construir desde ahí.
 
+## Quién es quién
+
+- [Sam Tsemberis](https://es.wikipedia.org/wiki/Sam_Tsemberis): Psicólogo estadounidense.
+
 ## Para seguir
 
 - [Dignidad desde el nacimiento](/es/guia-de-campo/creencias/dignidad-desde-el-nacimiento)

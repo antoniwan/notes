@@ -17,6 +17,10 @@ Adam Mastroianni divide los problemas en dos. Los **problemas de diploma** los r
 
 Casi todo lo que me importa es de cepillarse: la condición física, el dinero, mi temperamento, mis relaciones, este sitio. Todavía me cojo buscando la versión de diploma, el sistema único que por fin lo resuelva. Entonces me voy a cepillar los dientes.
 
+## Quién es quién
+
+- **Adam Mastroianni**: Psicólogo y escritor estadounidense.
+
 ## Para seguir
 
 - [El mantenimiento diferido como señal de colapso](/es/guia-de-campo/conceptos/mantenimiento-diferido)

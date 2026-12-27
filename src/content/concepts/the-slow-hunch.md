@@ -15,6 +15,11 @@ Clarence Birdseye noticed that trout caught while ice-fishing tasted remarkably 
 
 Some of my best projects started as a sentence in a notes app years earlier. I've stopped deleting old hunches. I just let them sit, and visit them now and then.
 
+## Who's who
+
+- [Steven Johnson](<https://en.wikipedia.org/wiki/Steven_Johnson_(author)>): American popular science author and media theorist.
+- [Clarence Birdseye](https://en.wikipedia.org/wiki/Clarence_Birdseye): American inventor, entrepreneur, and naturalist.
+
 ## Go next
 
 - [Ideas come in motion](/field-guide/concepts/ideas-come-in-motion)

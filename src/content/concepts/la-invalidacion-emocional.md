@@ -17,6 +17,10 @@ Marsha Linehan describió el "ambiente invalidante" en los noventa, como parte d
 
 "Estás exagerando" me sale más rápido de lo que quisiera. Aunque crea que es verdad, decirlo primero nunca ayuda. Primero "eso suena difícil," y después podemos hablar del tamaño.
 
+## Quién es quién
+
+- [Marsha M. Linehan](https://es.wikipedia.org/wiki/Marsha_M._Linehan): Psicóloga, profesora y autora estadounidense.
+
 ## Para seguir
 
 - [Gaslighting](/es/guia-de-campo/conceptos/el-gaslighting)

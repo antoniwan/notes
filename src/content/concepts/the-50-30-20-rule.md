@@ -21,6 +21,11 @@ Elizabeth Warren and her daughter Amelia Warren Tyagi made it popular in _All Yo
 
 I like it as a first map, not a law. In a high-cost year, needs eat more than half, and that's information too: it tells me where the pressure is before I start blaming myself.
 
+## Who's who
+
+- [Elizabeth Warren](https://en.wikipedia.org/wiki/Elizabeth_Warren): American politician (born 1949).
+- [Amelia Warren Tyagi](https://en.wikipedia.org/wiki/Amelia_Warren_Tyagi): American business consultant (born 1971).
+
 ## Go next
 
 - [Emergency fund](/field-guide/concepts/emergency-fund)

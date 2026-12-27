@@ -27,6 +27,12 @@ En momentos de conflicto o angustia, me hago las preguntas que le haría a un am
 
 Me ayuda a entender qué necesito, y por qué estoy frustrado.
 
+## Quién es quién
+
+- [Kristin Neff](https://es.wikipedia.org/wiki/Kristin_Neff): Psicóloga estadounidense.
+- [Tania Singer](https://es.wikipedia.org/wiki/Tania_Singer): Neurocientífica social alemana (nacida en 1969).
+- **Olga Klimecki**: Psicóloga y neurocientífica que estudia la compasión.
+
 ## Para seguir
 
 - [La empatía como armadura](/es/guia-de-campo/conceptos/la-empatia-como-armadura)

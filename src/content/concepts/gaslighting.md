@@ -19,6 +19,10 @@ The word has spread fast, and some clinicians worry it's now used for ordinary d
 
 I try to save this word for what it means. When I'm hurt, it's tempting to use the heaviest word I know. Most of the time, what happened between me and someone else was two honest memories that don't match.
 
+## Who's who
+
+- [Patrick Hamilton](<https://en.wikipedia.org/wiki/Patrick_Hamilton_(writer)>): English playwright and novelist (1904–1962).
+
 ## Go next
 
 - [Concept creep](/field-guide/concepts/concept-creep)

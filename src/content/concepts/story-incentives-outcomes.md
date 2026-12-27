@@ -22,6 +22,10 @@ Charlie Munger's version: "Show me the incentive and I'll show you the outcome."
 
 It fits AI companies, but it works for anyone, including me. When my story about myself doesn't match what happens around me, I look at what I'm actually rewarded for.
 
+## Who's who
+
+- [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger): American businessman (1924–2023).
+
 ## Go next
 
 - [The Prometheus test](/field-guide/concepts/the-prometheus-test)

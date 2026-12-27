@@ -17,6 +17,10 @@ Nombró tres condiciones: metas claras, feedback claro e inmediato, y un balance
 
 Me llega cocinando, programando y tocando guitarra. La advertencia que me guardo es que el flujo se siente bien no importa lo que estés haciendo, así que se puede estar en flujo en lo equivocado, por horas, mientras la gente que quiero espera.
 
+## Quién es quién
+
+- [Mihály Csíkszentmihályi](https://es.wikipedia.org/wiki/Mih%C3%A1ly_Cs%C3%ADkszentmih%C3%A1lyi): Psicólogo húngaroestadounidense.
+
 ## Para seguir
 
 - [Cocinar es amor](/es/guia-de-campo/creencias/cocinar-es-amor)

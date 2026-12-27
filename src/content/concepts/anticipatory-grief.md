@@ -17,6 +17,10 @@ The term goes back to the 1940s and is usually credited to the psychiatrist Eric
 
 I've felt it the day before someone I love got on a plane. It didn't look like sadness at first. It looked like regret about something small, as if the grief needed a fault to attach itself to. Naming it helped me stop blaming the small thing and just be sad.
 
+## Who's who
+
+- [Erich Lindemann](https://en.wikipedia.org/wiki/Erich_Lindemann): American physician (1900–1974).
+
 ## Go next
 
 - [Clean grief](/field-guide/concepts/clean-grief)

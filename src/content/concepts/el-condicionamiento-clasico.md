@@ -19,6 +19,10 @@ Deshacerlo, lo que se llama extinción, no es borrar. Es aprendizaje nuevo encim
 
 Explica mucho de lo que yo pensaba que era "así soy yo." Un tono de voz, un sonido de noche, y mi cuerpo ya se está preparando antes de que mi mente decida nada. Saber que fue aprendido quiere decir que puedo ponerle aprendizaje nuevo encima, poco a poco. Cuando la reacción vieja vuelve en un día difícil, eso no es fracaso. Así es como funciona.
 
+## Quién es quién
+
+- [Iván Pávlov](https://es.wikipedia.org/wiki/Iv%C3%A1n_P%C3%A1vlov): Fisiólogo ruso.
+
 ## Para seguir
 
 - [El coraje como señal](/es/guia-de-campo/conceptos/el-coraje-como-senal)

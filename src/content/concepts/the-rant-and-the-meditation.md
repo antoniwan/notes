@@ -18,6 +18,10 @@ Nietzsche's Apollonian and Dionysian (_The Birth of Tragedy_, 1872) is the class
 
 This is my writing problem in one entry. I want to sound like someone down here in the mud with everyone else, writing to help people thrive in a muddy world, not like a guru. So I keep both voices, and I keep adjusting the mix.
 
+## Who's who
+
+- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
+
 ## Go next
 
 - [Lead with confusion](/field-guide/concepts/lead-with-confusion)

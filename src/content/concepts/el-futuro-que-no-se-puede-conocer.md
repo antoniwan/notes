@@ -17,6 +17,12 @@ Siguiendo a Karl Popper, David Deutsch separa la **predicción**, conclusiones s
 
 Casi toda la charla segura sobre el futuro de la IA, del trabajo o de mi propia vida es profecía vestida de predicción. Trato de decir cuál de las dos estoy haciendo.
 
+## Quién es quién
+
+- [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+- [Albert Abraham Michelson](https://es.wikipedia.org/wiki/Albert_Abraham_Michelson): Físico estadounidense.
+
 ## Para seguir
 
 - [El caballo podría hablar](/es/guia-de-campo/conceptos/el-caballo-podria-hablar)

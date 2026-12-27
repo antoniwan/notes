@@ -24,6 +24,10 @@ I'm not Buddhist, and I don't believe in God, but I have chanted it in hard mome
 
 This entry is only the Soka Gakkai's own explanation. I haven't studied the Lotus Sutra or Nichiren's writings.
 
+## Who's who
+
+- [Nichiren](https://en.wikipedia.org/wiki/Nichiren): Japanese Buddhist monk who founded Nichiren Buddhism (1222–1282).
+
 ## Go next
 
 - [The ever-expanding universe](/field-guide/beliefs/the-ever-expanding-universe)

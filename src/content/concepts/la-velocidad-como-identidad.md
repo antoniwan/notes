@@ -18,6 +18,11 @@ Funciona como la rueda hedónica (Brickman y Campbell, 1971): cada nivel nuevo s
 
 Este es mío. La prueba que uso: ¿estoy haciendo esto para el récord, o para la relación? Hazte lento al mostrarlo, no al trabajarlo.
 
+## Quién es quién
+
+- **Philip Brickman**: Psicólogo social estadounidense.
+- [Donald T. Campbell](https://es.wikipedia.org/wiki/Donald_T._Campbell): Sociólogo estadounidense.
+
 ## Para seguir
 
 - [Necesitado, no conocido](/es/guia-de-campo/conceptos/necesitado-no-conocido)

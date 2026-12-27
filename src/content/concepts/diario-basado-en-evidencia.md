@@ -18,6 +18,11 @@ Lo hago hace años. Mi lista tiene los proyectos, los equipos, las destrezas que
 
 Los errores van también, de otra manera. Si sigo cometiendo el mismo error, esa es una laguna en la que puedo trabajar con intención, no prueba de que soy un fraude.
 
+## Quién es quién
+
+- **Pauline Rose Clance**: Psicóloga estadounidense que nombró el fenómeno del impostor.
+- **Suzanne Imes**: Psicóloga estadounidense que nombró el fenómeno del impostor junto a Pauline Clance.
+
 ## Para seguir
 
 - [Autoestima condicionada](/es/guia-de-campo/conceptos/autoestima-condicionada)

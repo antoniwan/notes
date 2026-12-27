@@ -17,6 +17,11 @@ El otro lado da esperanza. En 1887, Charles Vernon Boys quería hilos de vidrio 
 
 En el trabajo y con el dinero, trato de preguntarme qué no puede ver mi métrica. Un presupuesto que mide los gastos pero no el estrés es una red con huecos grandes.
 
+## Quién es quién
+
+- [Arthur Stanley Eddington](https://es.wikipedia.org/wiki/Arthur_Stanley_Eddington): Astrofísico británico (1882–1944).
+- [Charles Vernon Boys](https://es.wikipedia.org/wiki/Charles_Vernon_Boys): Físico británico.
+
 ## Para seguir
 
 - [Envidia de la física](/es/guia-de-campo/conceptos/envidia-de-la-fisica)

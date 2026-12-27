@@ -17,6 +17,11 @@ El balance de Munger es tomar el rigor de las ciencias duras, sobre todo sobre c
 
 Me encanta una buena hoja de cálculo, así que soy vulnerable a esto. Cuando un modelo de mi presupuesto o de mi semana se ve demasiado limpio, asumo que algo importante se quedó fuera.
 
+## Quién es quién
+
+- [Charlie Munger](https://es.wikipedia.org/wiki/Charlie_Munger): Empresario estadounidense.
+- [Albert Einstein](https://es.wikipedia.org/wiki/Albert_Einstein): Físico alemán.
+
 ## Para seguir
 
 - [Mantenlo simple](/es/guia-de-campo/conceptos/mantenlo-simple), y su límite.

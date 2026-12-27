@@ -17,6 +17,10 @@ El experimento mental de David Deutsch: imagina que de repente eres el último s
 
 Por eso escribo mis valores. No porque sean reglas, sino porque lo que quiero sigue cambiando, y quiero que cambie a propósito.
 
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Para seguir
 
 - [The Definition and Practice of My Core Values Make Me Free](/p/the-definition-and-practice-of-my-core-values-make-me-free), en inglés.

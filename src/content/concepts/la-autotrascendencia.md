@@ -17,6 +17,11 @@ Cambia la punta de la pirámide de "sé tu mejor versión" a "regala tu mejor ve
 
 La uso como lente sobre mis impulsos: ¿esto me hace más que yo, o solo me protege? Cuando estoy molesto con una compañía de tecnología, puedo sentir desprecio y ya, o puedo convertirlo en un ensayo o una lección para mis nenes. Lo segundo es trascender. Lo primero es solo un humor.
 
+## Quién es quién
+
+- [Abraham Maslow](https://es.wikipedia.org/wiki/Abraham_Maslow): Psicólogo estadounidense.
+- **Mark Koltko-Rivera**: Psicólogo estadounidense.
+
 ## Para seguir
 
 - [Mi fuerza es para amar y construir](/es/guia-de-campo/creencias/mi-fuerza-es-para-amar-y-construir)

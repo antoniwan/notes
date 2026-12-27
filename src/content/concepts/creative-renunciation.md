@@ -17,6 +17,10 @@ The paradox is that the less you assert yourself, the more honest the work can b
 
 I feel it when I cook or write well. The good days are the ones where I stop trying to be impressive and just pay attention to the food, or the sentence, or the person I'm writing for.
 
+## Who's who
+
+- [Simone Weil](https://en.wikipedia.org/wiki/Simone_Weil): French philosopher (1909–1943).
+
 ## Go next
 
 - [Belonging vs. performance](/field-guide/concepts/belonging-vs-performance)

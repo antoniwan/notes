@@ -18,6 +18,10 @@ The Latin _spiritus_ and the Greek _pneuma_ both first meant breath. Robert C. S
 
 I didn't want to give up good words just because I gave up religion. Spirit, soul, grace: they still name things I care about, and I'd rather reclaim them than leave them behind.
 
+## Who's who
+
+- [Robert C. Solomon](https://en.wikipedia.org/wiki/Robert_C._Solomon): American philosopher.
+
 ## Go next
 
 - [Embracing the spiritual abyss](/p/embracing-the-spiritual-abyss-an-atheists-search-for-meaning)

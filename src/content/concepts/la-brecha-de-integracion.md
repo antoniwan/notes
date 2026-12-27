@@ -18,6 +18,11 @@ Los griegos le llamaban _akrasia_, saber lo correcto y hacer otra cosa. Pfeffer 
 
 Soy muy bueno entendiendo. Demasiado, quizás. He redescubierto algunas de mis propias lecciones tres veces. Ahora mido el progreso por qué tan rápido cojo el reflejo viejo, no por si todavía salta.
 
+## Quién es quién
+
+- [Jeffrey Pfeffer](https://es.wikipedia.org/wiki/Jeffrey_Pfeffer): Académico estadounidense.
+- [Robert I. Sutton](https://en.wikipedia.org/wiki/Robert_I._Sutton): Académico estadounidense de gerencia en Stanford.
+
 ## Para seguir
 
 - [Sesgo del corpus](/es/guia-de-campo/conceptos/sesgo-del-corpus)

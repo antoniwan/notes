@@ -18,6 +18,10 @@ Graham Wallas describió el mismo arco en _The Art of Thought_ (1926): preparaci
 
 En mis palabras: "Le llamo evento de integración a cuando por fin me doy cuenta de que todas las piezas se juntan, se alinean, y entiendo lo que tengo que hacer, y todo es acción." El último que tuve fue la decisión de volver a escribir por gusto.
 
+## Quién es quién
+
+- [Graham Wallas](https://es.wikipedia.org/wiki/Graham_Wallas): Sociólogo, profesor y escritor británico.
+
 ## Para seguir
 
 - [La brecha de integración](/es/guia-de-campo/conceptos/la-brecha-de-integracion)

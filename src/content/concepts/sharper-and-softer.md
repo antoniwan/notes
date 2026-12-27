@@ -18,6 +18,10 @@ Kim Scott's _Radical Candor_ (2017) makes the same move: caring personally and c
 
 In my words: "Softening for me is about not burning the energy of people around me. It's not conceptual." If I can say something to my daughter in one gentle sentence instead of ten intense ones, that's both sharper and softer.
 
+## Who's who
+
+- **Kim Scott**: American author of _Radical Candor_.
+
 ## Go next
 
 - [Tone vs. standard](/field-guide/concepts/tone-vs-standard)

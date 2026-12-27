@@ -18,6 +18,10 @@ Two refinements. Dictation counts as my own words: the end result is the same, m
 
 Where it stops is polish that removes a brake, or finishes a raw line I meant to leave raw. That's no longer clarity. It's someone else's voice.
 
+## Who's who
+
+- [Joan Didion](https://en.wikipedia.org/wiki/Joan_Didion): American writer (1934–2021).
+
 ## Go next
 
 - [AI-generated vs. AI-assisted](/field-guide/concepts/ai-generated-vs-ai-assisted)

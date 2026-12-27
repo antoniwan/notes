@@ -19,6 +19,10 @@ Deci and Ryan's self-determination theory separates the two engines here: intrin
 
 A lot of my drive has been Vegeta: proving someone wrong, outrunning an old version of me. When I looked at what I've stuck with longest, it was all in the fun category. That's the fuel I'm trying to switch to.
 
+## Who's who
+
+- [Edward L. Deci](https://en.wikipedia.org/wiki/Edward_L._Deci): American psychologist and academic (1942–2026).
+
 ## Go next
 
 - [Joy](/field-guide/values/joy)

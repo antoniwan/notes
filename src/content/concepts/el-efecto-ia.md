@@ -17,6 +17,10 @@ Larry Tesler lo dijo así alrededor de 1970: "La inteligencia es lo que las máq
 
 Me pillé haciendo exactamente esto en una discusión, moviendo la portería cada vez que una máquina pasaba una. Parece que lo que estaba haciendo tiene nombre. Ahora trato de preguntarme qué habría dicho hace diez años, antes de saber la respuesta.
 
+## Quién es quién
+
+- [Lawrence G. Tesler](https://es.wikipedia.org/wiki/Lawrence_G._Tesler): Científico computacional estadounidense.
+
 ## Para seguir
 
 - [La envidia de la física](/es/guia-de-campo/conceptos/envidia-de-la-fisica)

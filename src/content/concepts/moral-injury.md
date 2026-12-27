@@ -17,6 +17,11 @@ It's different from fear-based trauma. The core feeling isn't danger. It's guilt
 
 One day I said out loud, "I just realized that I'm morally afflicted. That's my problem." Some of what I'd carried for years wasn't fear at all. It was the weight of choices I made to survive that didn't match who I wanted to be. Naming it let me start making amends instead of just feeling bad.
 
+## Who's who
+
+- [Jonathan Shay](https://en.wikipedia.org/wiki/Jonathan_Shay): American psychiatrist who worked with combat veterans.
+- **Brett Litz**: American clinical psychologist who studies moral injury.
+
 ## Go next
 
 - [Shame](/field-guide/concepts/shame)

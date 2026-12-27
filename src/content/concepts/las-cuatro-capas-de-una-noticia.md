@@ -23,6 +23,10 @@ La definición de encuadre de Robert Entman (1993) es la versión académica: es
 
 Lo construí porque ya no podía leer las noticias sin sentir que me estaban manipulando. Ahora leo con las capas en mente, y cuando una noticia es mayormente capa cuatro, cierro la pestaña.
 
+## Quién es quién
+
+- [Robert Entman](https://en.wikipedia.org/wiki/Robert_Entman): Politólogo estadounidense.
+
 ## Para seguir
 
 - [Las noticias dicen que pasó, no cuánto](/es/guia-de-campo/creencias/las-noticias-dicen-que-paso-no-cuanto)

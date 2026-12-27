@@ -19,6 +19,11 @@ Conectar primero es lo más difícil para mí, porque mi instinto es arreglar la
 
 En 2020 le dije a un colega que yo era demasiado fuerte y gritaba demasiado, y que este libro me ayudó a ser mucho más efectivo sin tener que levantar la voz. Le mandé una copia. Fue un libro que me cambió la vida. Lo cambió todo, y todavía lo hace.
 
+## Quién es quién
+
+- [Daniel J. Siegel](https://es.wikipedia.org/wiki/Daniel_J._Siegel): Psiquiatra estadounidense.
+- **Tina Payne Bryson**: Psicoterapeuta y autora estadounidense.
+
 ## Para seguir
 
 - [Hacer, no sermonear](/es/guia-de-campo/conceptos/hacer-no-sermonear)

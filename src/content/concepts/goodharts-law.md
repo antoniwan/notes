@@ -17,6 +17,11 @@ Once people are rewarded for a number, they find ways to move the number that do
 
 Every metric I set for a team will get gamed toward the number instead of the goal, and not because people are bad. They're just doing what I rewarded. So I try to change metrics often, and keep asking what the number was supposed to tell me.
 
+## Who's who
+
+- [Charles Goodhart](https://en.wikipedia.org/wiki/Charles_Goodhart): British economist (born 1936).
+- [Marilyn Strathern](https://en.wikipedia.org/wiki/Marilyn_Strathern): British anthropologist, born 1941.
+
 ## Go next
 
 - [Measurement shapes what you see](/field-guide/concepts/measurement-shapes-what-you-see)

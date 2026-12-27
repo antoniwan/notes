@@ -18,6 +18,10 @@ El caso clásico es el profeta Natán, que le contó al rey David la historia de
 
 El más claro para mí fue ver a un familiar repetir algo que yo hago, juzgarlo por eso, y después darme cuenta de que me estaba describiendo a mí. Si alguien me lo hubiera dicho directo, me habría defendido por una hora.
 
+## Quién es quién
+
+- [Søren Kierkegaard](https://es.wikipedia.org/wiki/S%C3%B8ren_Kierkegaard): Filósofo y teólogo danés.
+
 ## Para seguir
 
 - [Empieza por la confusión](/es/guia-de-campo/conceptos/empieza-por-la-confusion)

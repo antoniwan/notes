@@ -9,7 +9,11 @@ topic: 'la honestidad'
 
 ## La creencia
 
-Las noticias te pueden decir que algo pasó. No te pueden decir cuánto de eso hay en el mundo. Cuando les damos el trabajo de decirnos cuánto, qué tan amplio, qué tan seguido, terminamos dejando que las noticias decidan cuánto miedo tenemos y qué tan seguros nos sentimos.
+Te sale una historia en el feed. Pasó algo terrible, en un sitio no tan lejos, y es cierto. Por los próximos días el mundo entero se siente un poco más peligroso.
+
+Pero las noticias te pueden decir que algo pasó. No te pueden decir cuánto de eso hay en el mundo. Cuando les damos el trabajo de decirnos cuánto, qué tan amplio, qué tan seguido, terminamos dejando que las noticias decidan cuánto miedo tenemos y qué tan seguros nos sentimos.
+
+Piensa en la última historia que cambió cómo ves a un grupo de personas. ¿Te dijo cuánto, o solo que pasó?
 
 ## De dónde viene
 
@@ -22,6 +26,11 @@ Tversky y Kahneman le llamaron a la trampa el heurístico de disponibilidad (197
 Se convirtió en una regla que de verdad me ayuda a mantenerme amable y honesto, especialmente con desconocidos, y especialmente contra mis propios prejuicios. Cuando un titular me da miedo de un grupo de personas, me pregunto: ¿esto me dice que pasó, o me dice cuánto? Casi siempre solo me dice que pasó.
 
 Todavía caigo. Una mala semana de titulares puede cambiar cómo miro a la gente en un estacionamiento antes de que me dé cuenta.
+
+## Quién es quién
+
+- [Amos Tversky](https://es.wikipedia.org/wiki/Amos_Tversky): Psicólogo israelí.
+- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
 
 ## Para seguir
 

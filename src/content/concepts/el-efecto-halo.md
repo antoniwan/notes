@@ -17,6 +17,10 @@ También funciona al revés. Un rasgo malo puede hacer que todo lo demás de alg
 
 Soy más vulnerable con la gente que habla bien. Alguien que se expresa bien recibe de mí mucho crédito por cosas que no tienen nada que ver con hablar bien. Trato de separar la voz del historial.
 
+## Quién es quién
+
+- [Edward Thorndike](https://es.wikipedia.org/wiki/Edward_Thorndike): Psicólogo estadounidense.
+
 ## Para seguir
 
 - [Integridad](/es/guia-de-campo/valores/integridad)

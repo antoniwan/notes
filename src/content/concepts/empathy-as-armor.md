@@ -22,6 +22,11 @@ Psychologists call the opposite habit the fundamental attribution error (Lee Ros
 
 I use it in traffic, in comment sections and in grocery lines. "I don't know their story" ends the movie in my head before it costs me the afternoon.
 
+## Who's who
+
+- [Lee Ross](https://en.wikipedia.org/wiki/Lee_Ross): American academic (1942–2021).
+- [David Foster Wallace](https://en.wikipedia.org/wiki/David_Foster_Wallace): American writer (1962–2008).
+
 ## Go next
 
 - [Empathy, compassion and self-compassion](/field-guide/concepts/empathy-compassion-and-self-compassion)

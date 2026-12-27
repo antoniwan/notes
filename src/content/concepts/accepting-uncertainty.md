@@ -17,6 +17,10 @@ I learned it with money, the hard way. Today I'd rather build a margin for being
 
 It helps outside money too. Parenting, work, health: most of the important stuff is uncertain all the way down.
 
+## Who's who
+
+- [Seth Klarman](https://en.wikipedia.org/wiki/Seth_Klarman): American investor.
+
 ## Go next
 
 - [Affordable loss](/field-guide/concepts/affordable-loss)

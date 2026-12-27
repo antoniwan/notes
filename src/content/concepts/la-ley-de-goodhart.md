@@ -17,6 +17,11 @@ En cuanto se premia a la gente por un número, encuentran maneras de mover el n�
 
 Cualquier métrica que le ponga a un equipo se va a jugar hacia el número y no hacia la meta, y no porque la gente sea mala. Están haciendo lo que premié. Así que trato de cambiar las métricas a menudo, y de seguir preguntando qué se suponía que me dijera el número.
 
+## Quién es quién
+
+- [Charles Goodhart](https://en.wikipedia.org/wiki/Charles_Goodhart): Economista británico (nacido en 1936).
+- [Marilyn Strathern](https://es.wikipedia.org/wiki/Marilyn_Strathern): Antropóloga británica.
+
 ## Para seguir
 
 - [Medir cambia lo que ves](/es/guia-de-campo/conceptos/lo-que-mides-decide-lo-que-ves)

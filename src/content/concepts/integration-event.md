@@ -18,6 +18,10 @@ Graham Wallas described the same arc in _The Art of Thought_ (1926): preparation
 
 In my words: "I call this an integration event when I finally realize all the pieces coming together, aligning, and me understanding what I need to do, and it's all about action." The last one I had was the decision to write for fun again.
 
+## Who's who
+
+- [Graham Wallas](https://en.wikipedia.org/wiki/Graham_Wallas): English intellectual (1858–1932).
+
 ## Go next
 
 - [Integration gap](/field-guide/concepts/integration-gap)

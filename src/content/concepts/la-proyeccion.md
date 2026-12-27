@@ -17,6 +17,10 @@ También hay una forma más suave. Algunos psicoanalistas ven la proyección com
 
 Una vez me pregunté: "¿Proyecté? Me vi en ella. ¿Es lo mismo?" No del todo. Verte en alguien puede ser proyección, o un reconocimiento real. La prueba es el contacto: pasa más tiempo con la persona y mira si lo que viste sigue ahí.
 
+## Quién es quién
+
+- [Sigmund Freud](https://es.wikipedia.org/wiki/Sigmund_Freud): Neurólogo austriaco fundador del psicoanálisis.
+
 ## Para seguir
 
 - [La sombra](/es/guia-de-campo/conceptos/la-sombra)

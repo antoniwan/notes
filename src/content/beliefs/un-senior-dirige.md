@@ -9,7 +9,11 @@ topic: 'el liderazgo'
 
 ## La creencia
 
-Un senior dirige. Tener un título, una edad o una posición no es tener nada. Las preguntas que importan son qué estás sosteniendo de verdad: ¿acción? ¿inspiración? ¿alegría? ¿calidez? ¿fuerza con contención? ¿inteligencia con empatía e intención? ¿bondad?
+Piensa en alguien a quien seguirías en una semana difícil. Lo más seguro no es por su título.
+
+Un senior dirige. Tener un título, una edad o una posición no es tener nada. El rango es una etiqueta. Lo que importa es lo que de verdad le traes a la gente: acción, inspiración, alegría, calidez, fuerza con contención, inteligencia con empatía e intención, bondad.
+
+Así que aquí hay una pregunta para pensarla con calma. Si mañana desapareciera tu título, ¿quién te seguiría todavía, y por qué?
 
 ## De dónde viene
 
@@ -22,6 +26,10 @@ El Tao Te Ching dice que el mejor líder casi no se nota, y que cuando el trabaj
 Para mí, dirigir se ve como amor en acción: atención, detalle, respeto, respeto propio, límites, comunicación, escuchar, feedback, y vivir la vida de verdad, con honestidad y apertura. Aplica en la casa con mis hijos tanto como con un equipo.
 
 Me quedo corto cuando estoy cansado. Esos días recurro al "porque lo digo yo", que es exactamente el rango en el que digo que no creo.
+
+## Quién es quién
+
+- [Robert K. Greenleaf](https://en.wikipedia.org/wiki/Robert_K._Greenleaf): Escritor estadounidense que fundó el movimiento del liderazgo de servicio (1904–1990).
 
 ## Para seguir
 

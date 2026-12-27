@@ -17,6 +17,10 @@ Marsha Linehan described the "invalidating environment" in the 1990s as part of 
 
 "You're overreacting" comes out of me faster than I'd like. Even when I think it's true, saying it first never helps. "That sounds hard" first, and then we can talk about the size of it.
 
+## Who's who
+
+- [Marsha M. Linehan](https://en.wikipedia.org/wiki/Marsha_M._Linehan): American psychologist, creator of DBT (1943–2026).
+
 ## Go next
 
 - [Gaslighting](/field-guide/concepts/gaslighting)

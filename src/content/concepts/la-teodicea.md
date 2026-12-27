@@ -17,6 +17,10 @@ Gottfried Wilhelm Leibniz acuñó la palabra en 1710, del griego para "Dios" y "
 
 Esta pregunta es buena parte de por qué soy ateo. Ninguna teodicea que leí podía explicar el sufrimiento de un niño de una manera que yo pudiera decirle en voz alta a sus padres. Todavía respeto a la gente que sigue luchando con ella.
 
+## Quién es quién
+
+- [Gottfried Leibniz](https://es.wikipedia.org/wiki/Gottfried_Leibniz): Filósofo y matemático alemán.
+
 ## Para seguir
 
 - [If God had gentle-parented us](/p/if-god-had-gentle-parented-us)

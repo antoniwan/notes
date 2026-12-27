@@ -19,6 +19,10 @@ La teoría de la autodeterminación de Deci y Ryan separa los dos motores de aqu
 
 Mucho de mi empuje ha sido Vegeta: demostrarle a alguien que estaba equivocado, dejar atrás una versión vieja de mí. Cuando miré lo que más he sostenido en el tiempo, todo era de la categoría de lo divertido. Ese es el combustible al que estoy tratando de cambiarme.
 
+## Quién es quién
+
+- [Edward L. Deci](https://en.wikipedia.org/wiki/Edward_L._Deci): Psicólogo estadounidense (1942–2026).
+
 ## Para seguir
 
 - [Alegría](/es/guia-de-campo/valores/alegria)

@@ -17,6 +17,10 @@ Los intentos no siempre vienen en un formato limpio. A veces vienen de lado, env
 
 Mi falla es evaluar el intento en vez de recibirlo: "si querías conectar, debiste decirlo de esta otra forma." Eso soy yo protegiéndome. Cuando me doy cuenta, trato de responder al gesto, no a la envoltura.
 
+## Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Para seguir
 
 - [El bloqueo para recibir](/es/guia-de-campo/conceptos/el-bloqueo-para-recibir)

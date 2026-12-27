@@ -20,6 +20,10 @@ Lo hago mucho, y parece competencia. En el trabajo y en la casa, prefiero arregl
 
 La pregunta que todavía no siempre puedo contestar: ¿cuándo absorber es lo correcto, y cuándo es evasión disfrazada de competencia?
 
+## Quién es quién
+
+- [Harriet Lerner](https://en.wikipedia.org/wiki/Harriet_Lerner): Psicóloga y autora estadounidense.
+
 ## Para seguir
 
 - [Locus de control](/es/guia-de-campo/conceptos/locus-de-control), donde cargar con todo se vuelve control.

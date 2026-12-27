@@ -17,6 +17,10 @@ Lo que una empresa hace, y cómo lo hace, está atado a cómo está organizada. 
 
 He visto los dos lados. Un equipo donde "la manera en que hacemos las cosas" le ahorraba horas a todo el mundo, y el mismo equipo dos años después defendiendo un proceso que ya nadie podía explicar. Cuando oigo "así es que se hace aquí", pregunto qué decisión fue esa, y si todavía funciona.
 
+## Quién es quién
+
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): Analista estadounidense de tecnología y negocios.
+
 ## Para seguir
 
 - [Sistemas y procedimientos](/es/guia-de-campo/creencias/sistemas-y-procedimientos)

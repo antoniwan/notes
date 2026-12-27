@@ -17,6 +17,10 @@ Nietzsche is the name most tied to it. He saw nihilism as a crisis that would wr
 
 I don't believe in a meaning handed down from above, and for a while that felt like falling. What I found at the bottom was that meaning can be made, by hand, in small things. That's where this whole notebook comes from.
 
+## Who's who
+
+- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
+
 ## Go next
 
 - [The ever-expanding universe](/field-guide/beliefs/the-ever-expanding-universe)

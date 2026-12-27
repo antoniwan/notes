@@ -18,6 +18,10 @@ Aristóteles dio el mismo consejo: para enderezar un palo torcido, dóblalo un r
 
 Yo me mezo bastante. Paso de demasiado intenso a tan cuidadoso que casi ni estoy. Verlo como un péndulo y no como un fracaso me deja ajustar sin botar todo el esfuerzo.
 
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Para seguir
 
 - [Mejora](/es/guia-de-campo/valores/mejorar)

@@ -17,6 +17,11 @@ Munger's balance is to borrow the hard sciences' rigor, especially about cause a
 
 I love a good spreadsheet, so I'm vulnerable to this. When a model of my budget or my week looks too clean, I assume something important got left out.
 
+## Who's who
+
+- [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger): American businessman (1924–2023).
+- [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein): German-born theoretical physicist (1879–1955).
+
 ## Go next
 
 - [Keep it simple](/field-guide/concepts/keep-it-simple), and its limit.

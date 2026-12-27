@@ -16,6 +16,10 @@ George Ritzer called it McDonaldization (1993): efficiency, calculability, predi
 
 I named it after a multi-hour line at a theme park, surrounded by people who had paid extra to wait slightly less. Including me. It made me laugh, and then it made me look at how many of my days are built the same way.
 
+## Who's who
+
+- [George Ritzer](https://en.wikipedia.org/wiki/George_Ritzer): American sociologist (born 1940).
+
 ## Go next
 
 - [Capture](/field-guide/concepts/capture)

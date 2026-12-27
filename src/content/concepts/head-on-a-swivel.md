@@ -18,6 +18,10 @@ Jeff Cooper's color code calls this condition yellow: relaxed, alert, not afraid
 
 I practice it with my kids in parking lots and on walks. It's not fear, it's attention. The rule I care about most is the "stop there" part, so awareness doesn't turn into suspicion of strangers.
 
+## Who's who
+
+- [Jeff Cooper](https://en.wikipedia.org/wiki/Jeff_Cooper): American firearms expert (1920–2006).
+
 ## Go next
 
 - [Presence](/field-guide/values/presence)

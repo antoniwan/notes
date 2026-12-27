@@ -19,6 +19,12 @@ A related idea I find useful is emotional sovereignty: feeling your emotions ful
 
 I'm strong at perceiving emotion and weaker at managing my own in the moment. Knowing which branch I'm weak in made the work specific instead of vague.
 
+## Who's who
+
+- [Peter Salovey](https://en.wikipedia.org/wiki/Peter_Salovey): American psychologist and academic (born 1958).
+- [John D. Mayer](https://en.wikipedia.org/wiki/John_D._Mayer): American psychologist.
+- [Daniel Goleman](https://en.wikipedia.org/wiki/Daniel_Goleman): American author and science journalist (born 1946).
+
 ## Go next
 
 - [The traffic light](/field-guide/concepts/the-traffic-light)

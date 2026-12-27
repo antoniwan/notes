@@ -20,6 +20,10 @@ I learned that equation young, and I still catch myself running it. A hug that's
 
 The correction I'm practicing is truth over image. Less looking right, more being here.
 
+## Who's who
+
+- [Carl Rogers](https://en.wikipedia.org/wiki/Carl_Rogers): American psychologist (1902–1987).
+
 ## Go next
 
 - [Contingent self-worth](/field-guide/concepts/contingent-self-worth)

@@ -26,6 +26,11 @@ For most of my life, every wall was soft. Work harder, learn more, and it moved.
 
 So I give what I can: I hold him after every feeding. It's not nothing. It just isn't everything. It felt like grief, and it also made me kinder to people who've been hitting hard walls their whole lives.
 
+## Who's who
+
+- [Epictetus](https://en.wikipedia.org/wiki/Epictetus): Greek Stoic philosopher (c. 50 – c. 135).
+- [Reinhold Niebuhr](https://en.wikipedia.org/wiki/Reinhold_Niebuhr): American Reformed theologian (1892–1971).
+
 ## Go next
 
 - [The First Wall](/p/the-first-wall)
