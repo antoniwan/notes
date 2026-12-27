@@ -14,6 +14,10 @@ One image helps me: anger is the bodyguard standing in front of the hurt. Tellin
 
 Aristotle said the same about anger: the skill is being angry at the right person, to the right degree, at the right time.
 
+### Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## How it shows up for me
 
 I'm learning to ask what my anger is guarding before I act on it. Usually it's something tender, and saying that out loud works better than the heat ever did.

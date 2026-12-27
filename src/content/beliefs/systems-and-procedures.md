@@ -21,6 +21,10 @@ It's the one thing my dad taught me, and taught me well: _sistemas y procedimien
 
 A line commonly attributed to W. Edwards Deming says it: a bad system will beat a good person every time.
 
+### Who's who
+
+- [W. Edwards Deming](https://en.wikipedia.org/wiki/W._Edwards_Deming): American engineer and statistician (1900–1993).
+
 ## How it shows up for me
 
 I build a system for almost everything: cooking, money, writing, the way this site gets made. When something keeps going wrong, my first question isn't "who failed" but "what's the procedure, and where does it break."

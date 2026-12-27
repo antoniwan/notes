@@ -13,6 +13,10 @@ An abstraction captures the essential pattern and drops the specifics. That's no
 
 David Deutsch makes it concrete. When a computer beats you at chess, it's really the program that beat you, not the silicon. That program can move unchanged through neurons, radio waves and memory chips. To explain why you lost, you have to talk about the abstraction itself.
 
+### Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## How it shows up for me
 
 Software taught me this before philosophy did. Good code names the pattern and hides the particulars, so the same idea works in ten places.

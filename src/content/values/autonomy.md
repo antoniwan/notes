@@ -16,6 +16,12 @@ Immanuel Kant, the 18th-century German philosopher, built his ethics on the idea
 
 Where do you defend your own freedom hard, and quietly manage someone else's?
 
+### Who's who
+
+- [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant): German philosopher (1724–1804).
+- [Edward L. Deci](https://en.wikipedia.org/wiki/Edward_L._Deci): American psychologist and academic (1942–2026).
+- [Richard M. Ryan](https://en.wikipedia.org/wiki/Richard_M._Ryan): American psychologist.
+
 ## How it shows up for me
 
 I once said autonomy and freedom were my number one and number two values, for me and for everyone around me. I still believe that. It's why I don't like controlling people, and why I hate being controlled. It also shows up in my friendships, which are the one kind of relationship where I get to be 100% myself. Autonomy doesn't mean doing everything alone. It means owning my part.

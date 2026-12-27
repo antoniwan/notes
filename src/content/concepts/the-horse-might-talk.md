@@ -13,6 +13,10 @@ A prisoner sentenced to death wins a reprieve by promising to teach the king's h
 
 David Deutsch's point: the prisoner's real enemy is insufficient knowledge, and some of the opportunities that progress brings are inconceivable in advance. He might not teach the horse to talk, but he might discover something else entirely.
 
+### Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## How it shows up for me
 
 It's my favorite argument for buying time. When a problem looks impossible, I ask whether I can make a deal that gets me a year. Things change, and I learn.

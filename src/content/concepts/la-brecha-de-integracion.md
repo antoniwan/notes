@@ -14,6 +14,11 @@ Ayuda tratar la brecha como latencia en vez de como fracaso. Una condición que 
 
 Los griegos le llamaban _akrasia_, saber lo correcto y hacer otra cosa. Pfeffer y Sutton le llaman a la versión de negocios la brecha entre saber y hacer.
 
+### Quién es quién
+
+- [Jeffrey Pfeffer](https://es.wikipedia.org/wiki/Jeffrey_Pfeffer): Académico estadounidense.
+- [Robert I. Sutton](https://en.wikipedia.org/wiki/Robert_I._Sutton): Académico estadounidense de gerencia en Stanford.
+
 ## Cómo se ve en mí
 
 Soy muy bueno entendiendo. Demasiado, quizás. He redescubierto algunas de mis propias lecciones tres veces. Ahora mido el progreso por qué tan rápido cojo el reflejo viejo, no por si todavía salta.

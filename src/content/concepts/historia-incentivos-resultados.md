@@ -18,6 +18,10 @@ Cuando la historia y los resultados no cuadran, créele a los incentivos.
 
 La versión de Charlie Munger: "Enséñame el incentivo y te enseño el resultado."
 
+### Quién es quién
+
+- [Charlie Munger](https://es.wikipedia.org/wiki/Charlie_Munger): Empresario estadounidense.
+
 ## Cómo se ve en mí
 
 Le aplica a las empresas de IA, pero funciona para cualquiera, incluyéndome. Cuando la historia que cuento sobre mí no cuadra con lo que pasa a mi alrededor, miro qué es lo que de verdad me recompensa.

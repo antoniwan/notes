@@ -11,6 +11,10 @@ origin: 'Seth Klarman, inversionista, vía las notas de Noah Zender'
 
 Hay valores que no se quedan quietos. Seth Klarman señala que aunque juntaras todos los datos posibles sobre un negocio, su valor real seguiría siendo incierto, porque se mueve con el crédito, las tasas de interés y cien cosas más. Así que la pregunta cambia de "¿cómo consigo certeza?" a "¿cómo actúo bien sin certeza?".
 
+### Quién es quién
+
+- [Seth Klarman](https://en.wikipedia.org/wiki/Seth_Klarman): Inversionista estadounidense.
+
 ## Cómo se ve en mí
 
 Lo aprendí con el dinero, por las malas. Hoy prefiero construir un margen para equivocarme que pasar otra semana fingiendo que una hoja de cálculo me puede decir el futuro.

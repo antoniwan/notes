@@ -21,6 +21,10 @@ He aprendido casi todo lo que sé de gente que lo regaló: blogs, foros, código
 
 Thomas Jefferson escribió en 1813 que quien enciende su vela con la mía recibe luz sin dejarme a oscuras. Los movimientos de software libre y código abierto están construidos sobre la misma idea.
 
+### Quién es quién
+
+- [Thomas Jefferson](https://es.wikipedia.org/wiki/Thomas_Jefferson): 3.ᵉʳ presidente de los Estados Unidos.
+
 ## Cómo se ve en mí
 
 Todo en este sitio es gratis y se va a quedar gratis. Sin anuncios, sin paywall. Si te ayuda y lo quieres apoyar, está [Patreon](https://patreon.com/antoniwan), y ya.

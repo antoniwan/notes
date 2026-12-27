@@ -12,6 +12,11 @@ When the voice says you're a fraud, answer with evidence. Write down the work yo
 
 The feeling it answers was named the impostor phenomenon by Pauline Clance and Suzanne Imes in 1978.
 
+### Who's who
+
+- **Pauline Rose Clance**: American psychologist who named the impostor phenomenon.
+- **Suzanne Imes**: American psychologist who named the impostor phenomenon with Pauline Clance.
+
 ## How it shows up for me
 
 I've done it for years. My list has the projects, the teams, the skills I learned the hard way. Focus on your wins and the tangible.

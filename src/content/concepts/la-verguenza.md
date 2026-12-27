@@ -14,6 +14,10 @@ La vergüenza sana puede funcionar como una brújula moral, una señal de que cr
 
 La psicóloga Helen Block Lewis trazó la línea clásica en 1971: la culpa es sobre lo que hiciste, la vergüenza es sobre quién eres.
 
+### Quién es quién
+
+- [Helen Block Lewis](https://en.wikipedia.org/wiki/Helen_Block_Lewis): Psiquiatra estadounidense (1913–1987).
+
 ## Cómo se ve en mí
 
 Cuando convierto un error en un veredicto sobre todo mi ser, crucé de la culpa a la vergüenza. Lo que me funciona es volver al acto específico: ¿qué hice, y qué puedo hacer ahora?

@@ -12,6 +12,10 @@ El caos hermoso es una manera de recibir el desorden como es. Los bebés, los ne
 
 Jon Kabat-Zinn tomó prestada la "catástrofe completa" de Zorba el griego para la misma idea: abrazar la vida entera, con todo y reguero (_Full Catastrophe Living_, 1990).
 
+### Quién es quién
+
+- [Jon Kabat-Zinn](https://es.wikipedia.org/wiki/Jon_Kabat-Zinn): Académico estadounidense.
+
 ## Cómo se ve en mí
 
 El primer día en casa con un recién nacido me enseñó esto. Todo era ruido y nada iba a tiempo, y en el momento en que dejé de tratar de arreglarlo, pude de verdad disfrutar cargarlo. Todavía busco el control, solo que ahora lo busco un poco más tarde.

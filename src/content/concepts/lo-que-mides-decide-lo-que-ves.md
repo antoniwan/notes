@@ -13,6 +13,11 @@ Arthur Eddington contaba de unos pescadores cuya red tenía huecos de cierto tam
 
 El otro lado da esperanza. En 1887, Charles Vernon Boys quería hilos de vidrio muy finos para un experimento, así que disparó con una ballesta una flecha pegada a vidrio derretido. Los hilos salieron sorprendentemente fuertes, y ese descubrimiento abrió camino hacia la fibra de vidrio. Las nuevas maneras de medir muchas veces abren nuevas maneras de hacer.
 
+### Quién es quién
+
+- [Arthur Stanley Eddington](https://es.wikipedia.org/wiki/Arthur_Stanley_Eddington): Astrofísico británico (1882–1944).
+- [Charles Vernon Boys](https://es.wikipedia.org/wiki/Charles_Vernon_Boys): Físico británico.
+
 ## Cómo se ve en mí
 
 En el trabajo y con el dinero, trato de preguntarme qué no puede ver mi métrica. Un presupuesto que mide los gastos pero no el estrés es una red con huecos grandes.

@@ -21,6 +21,10 @@ Mis padres nos lo enseñaron a mi hermana y a mí haciéndolo. Llevo diciendo "h
 
 Max Weber rastreó la idea del trabajo como carácter en _La ética protestante y el espíritu del capitalismo_ (1905).
 
+### Quién es quién
+
+- [Max Weber](https://es.wikipedia.org/wiki/Max_Weber): Filósofo, economista, jurista, historiador, politólogo y sociólogo alemán.
+
 ## Cómo se ve en mí
 
 Me gusta la gente fajona, y trato de ser uno de ellos. Cuando algo es difícil, trato la dificultad como parte de lo que estoy ganando, no como señal de que debo parar.

@@ -23,6 +23,11 @@ I think our real crisis is one of honesty and integrity. I mean the country, and
 
 Kant held that lying is always wrong, and Sissela Bok's _Lying_ (1978) shows the hidden costs even small lies put on trust.
 
+### Who's who
+
+- [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant): German philosopher (1724–1804).
+- [Sissela Bok](https://en.wikipedia.org/wiki/Sissela_Bok): Swedish-American philosopher (born 1934).
+
 ## How it shows up for me
 
 I try to say the true thing early, while it's still small. It makes work easier, and it makes love easier. It costs me something every single time, and I'd choose it again every single time.

@@ -15,6 +15,11 @@ Identity, in this view, isn't one fixed thing. It's a kaleidoscope, shifting wit
 
 William James wrote in 1890 that a person has as many social selves as there are people who know them.
 
+### Who's who
+
+- [Marcel Proust](https://en.wikipedia.org/wiki/Marcel_Proust): French novelist, literary critic, and essayist (1871–1922).
+- [William James](https://en.wikipedia.org/wiki/William_James): American philosopher and psychologist (1842–1910).
+
 ## How it shows up for me
 
 I'm a different person to my kids, my coworkers, and the readers of this site, and all of them are partly right. It used to stress me out. Now it reminds me to keep my values steady, since my image will never be.

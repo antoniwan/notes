@@ -12,6 +12,10 @@ Intelligence without direction is friendly fire. Intellect without empathy is li
 
 Aristotle separated cleverness, which serves any goal, from practical wisdom, which serves good ones (_Nicomachean Ethics_ VI).
 
+### Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## How it shows up for me
 
 My image is Cyclops from the X-Men. I wear a visor. I choose where I aim, and I decide when it's safe to take the filter off. The practice is simple: I pause, I breathe, I aim. Sometimes the most intelligent move is restraint.

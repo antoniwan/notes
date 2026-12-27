@@ -12,6 +12,10 @@ Una frase es a lo que recurres cuando, en el fondo, no quieres hacer todo el tra
 
 John Gottman le llama a esto descartar la emoción, lo contrario de acompañarla, en _Raising an Emotionally Intelligent Child_ (1997).
 
+### Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Cómo se ve en mí
 
 La mía es "está bueno, está bueno". Puede significar: eres suficiente, ahora mismo, en reposo, no debes nada. También puede significar: ya, ya es suficiente, por favor baja lo que sientes a un nivel que yo pueda aguantar. Esa segunda es una tapa.

@@ -19,6 +19,10 @@ Una pieza sana pesa mucho en las dos primeras, es honesta sobre la tercera, y es
 
 La definición de encuadre de Robert Entman (1993) es la versión académica: escoger algunos aspectos de la realidad y hacerlos resaltar.
 
+### Quién es quién
+
+- [Robert Entman](https://en.wikipedia.org/wiki/Robert_Entman): Politólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Lo construí porque ya no podía leer las noticias sin sentir que me estaban manipulando. Ahora leo con las capas en mente, y cuando una noticia es mayormente capa cuatro, cierro la pestaña.

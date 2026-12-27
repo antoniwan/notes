@@ -14,6 +14,10 @@ Cuando el cariño fue condicional al crecer, el cerebro puede aprender una ecuac
 
 Carl Rogers le llamó a la versión de rendimiento "condiciones de valía": un cariño que hay que ganarse.
 
+### Quién es quién
+
+- [Carl Rogers](https://es.wikipedia.org/wiki/Carl_Rogers): Psicólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Aprendí esa ecuación de chamaco, y todavía me cojo usándola. Un abrazo que en realidad es para parecer buen papá es actuación apuntada a un niño.

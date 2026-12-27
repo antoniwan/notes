@@ -16,6 +16,12 @@ Immanuel Kant, el filósofo alemán del siglo 18, construyó su ética sobre la 
 
 ¿Dónde defiendes tu libertad con uñas y dientes, y a la vez manejas callaíto la de otra persona?
 
+### Quién es quién
+
+- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
+- [Edward L. Deci](https://en.wikipedia.org/wiki/Edward_L._Deci): Psicólogo estadounidense (1942–2026).
+- [Richard M. Ryan](https://en.wikipedia.org/wiki/Richard_M._Ryan): Psicólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Una vez dije que la autonomía y la libertad eran mis valores número uno y número dos, para mí y para todos a mi alrededor. Todavía lo creo. Por eso no me gusta controlar a la gente, y por eso detesto que me controlen. También se ve en mis amistades, que son el único tipo de relación donde puedo ser yo al 100%. La autonomía no significa hacerlo todo solo. Significa hacerme cargo de mi parte.

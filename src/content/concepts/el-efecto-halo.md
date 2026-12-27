@@ -13,6 +13,10 @@ El efecto halo es un sesgo donde una buena impresión en un área afecta cómo j
 
 También funciona al revés. Un rasgo malo puede hacer que todo lo demás de alguien se vea peor.
 
+### Quién es quién
+
+- [Edward Thorndike](https://es.wikipedia.org/wiki/Edward_Thorndike): Psicólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Soy más vulnerable con la gente que habla bien. Alguien que se expresa bien recibe de mí mucho crédito por cosas que no tienen nada que ver con hablar bien. Trato de separar la voz del historial.

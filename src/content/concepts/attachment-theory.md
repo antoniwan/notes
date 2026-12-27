@@ -13,6 +13,11 @@ Attachment theory says our first bonds, usually with parents, leave us with inte
 
 These aren't life sentences. They're starting points, and they're passed down. Patterns we never chose tend to repeat across generations until somebody notices them.
 
+### Who's who
+
+- [John Bowlby](https://en.wikipedia.org/wiki/John_Bowlby): British psychiatrist and psychoanalyst (1907–1990).
+- [Mary Ainsworth](https://en.wikipedia.org/wiki/Mary_Ainsworth): American-Canadian psychologist & scholar.
+
 ## How it shows up for me
 
 I think about it most as a parent. I can't give my kids a perfect childhood, but I can try to be predictable, warm and present, even from far away. A daily video call can build security, too.

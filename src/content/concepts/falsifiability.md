@@ -13,6 +13,10 @@ A claim is falsifiable when it says what observation would prove it wrong. Karl 
 
 "Everything that happens confirms my theory" sounds strong. It's actually a sign the theory isn't saying anything.
 
+### Who's who
+
+- [Karl Popper](https://en.wikipedia.org/wiki/Karl_Popper): Austrian–British philosopher of science (1902–1994).
+
 ## How it shows up for me
 
 I use it on myself most. When I'm sure about someone's motives, I ask: what would they have to do for me to change my mind? If the answer is "nothing," I'm not reading them, I'm writing them.

@@ -18,6 +18,10 @@ A question worth sitting with: with the person closest to you, when did you last
 
 Martin Buber's _I and Thou_ (1923) describes the same thing: meeting a person as a whole being, not as an object or a use.
 
+### Who's who
+
+- [Martin Buber](https://en.wikipedia.org/wiki/Martin_Buber): Austrian-Israeli philosopher (1878–1965).
+
 ## How it shows up for me
 
 It's the value I rank first, and it's the hardest one for me. Relating to other adults takes a lot out of me. Efficiency, which serves me well at work, works against me here, so I try to notice which room I'm in before I start optimizing. [_Templanza_, temperance,](/field-guide/concepts/temperance) is my mom's word, and it's the part of this I practice most.

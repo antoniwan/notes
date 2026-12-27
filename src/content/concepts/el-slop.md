@@ -13,6 +13,10 @@ Merriam-Webster escogió "slop" (algo así como "bazofia") como su palabra del a
 
 El programador Simon Willison ayudó a popularizarla en 2024, comparándola con el spam: respuestas de IA no pedidas y sin revisar empujadas a gente que no las pidió.
 
+### Quién es quién
+
+- [Simon Willison](https://es.wikipedia.org/wiki/Simon_Willison): Programador informático británico.
+
 ## Cómo se ve en mí
 
 Construyo cosas con IA todos los días, así que me ha tocado pensar dónde me paro. Creo que el slop sigue siendo arte, solo que descuidado. La línea para mí no es si la IA lo tocó. Es si una persona le importó, lo revisó y da la cara por ello.

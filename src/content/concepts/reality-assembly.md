@@ -13,6 +13,10 @@ Proust describes waking in the dark, unsure where he is. The room spins. Before 
 
 The point: perception isn't a camera. Reality is assembled, constantly, by body and mind working together.
 
+### Who's who
+
+- [Marcel Proust](https://en.wikipedia.org/wiki/Marcel_Proust): French novelist, literary critic, and essayist (1871–1922).
+
 ## How it shows up for me
 
 I notice it most when I travel, and after bad sleep. It makes me gentler with myself on mornings when nothing feels quite real yet. The body is still assembling.

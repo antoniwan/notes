@@ -14,6 +14,11 @@ It helps to treat the gap as latency rather than failure. A condition you either
 
 The Greeks called it _akrasia_, knowing better and doing otherwise. Pfeffer and Sutton call the business version the knowing-doing gap.
 
+### Who's who
+
+- [Jeffrey Pfeffer](https://en.wikipedia.org/wiki/Jeffrey_Pfeffer): American business theorist.
+- [Robert I. Sutton](https://en.wikipedia.org/wiki/Robert_I._Sutton): American management scholar at Stanford.
+
 ## How it shows up for me
 
 I'm very good at insight. Too good, maybe. I've rediscovered some of my own lessons three times. Now I measure progress by how quickly I catch the old reflex, not by whether it still fires.

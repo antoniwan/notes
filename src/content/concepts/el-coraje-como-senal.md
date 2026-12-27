@@ -14,6 +14,10 @@ Una imagen me ayuda: el coraje es el guardaespaldas parado frente al dolor. Deci
 
 Aristóteles dijo lo mismo del coraje: la destreza está en enojarte con la persona correcta, en la medida correcta, en el momento correcto.
 
+### Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Cómo se ve en mí
 
 Estoy aprendiendo a preguntarme qué está protegiendo mi coraje antes de actuar. Casi siempre es algo tierno, y decir eso en voz alta funciona mejor de lo que el calor funcionó nunca.

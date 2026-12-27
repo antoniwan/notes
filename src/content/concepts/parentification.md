@@ -13,6 +13,11 @@ Parentification is a collapse of roles in a family: a child takes on responsibil
 
 It can be practical (raising younger siblings, running the house) or emotional (being a parent's confidant, keeping the peace). Some researchers count it as a form of neglect. It can also leave real strengths behind, which is part of why it's hard to see.
 
+### Who's who
+
+- [Ivan Boszormenyi-Nagy](https://en.wikipedia.org/wiki/Ivan_Boszormenyi-Nagy): Hungarian-American family therapist (1920–2007).
+- **Geraldine Spark**: American family therapist.
+
 ## How it shows up for me
 
 The person who finally told me to get help was a teenager, a kid who shouldn't have had to carry that. It still humbles me. I try hard now to keep the adult jobs in my house with the adults.

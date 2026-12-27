@@ -16,6 +16,10 @@ To call something captured, I try to name the idea, who benefits, what the divis
 
 Economists call the institutional version regulatory capture (George Stigler, 1971): the watchdog ends up serving the ones it watches.
 
+### Who's who
+
+- [George Stigler](https://en.wikipedia.org/wiki/George_Stigler): American economist and Nobel Laureate (1911–1991).
+
 ## How it shows up for me
 
 I've been captured. Whole evenings on my phone, feeling worse, and then calling it a discipline problem. Naming the arrangement didn't fix me, but it helped me stop blaming only myself, and start changing the arrangement.

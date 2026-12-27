@@ -13,6 +13,11 @@ Clayton Christensen noticed that great companies often fail not because they're 
 
 That's disruption in Christensen's sense. Ben Thompson adds a useful caution: the framework is powerful, but it doesn't explain everything. Some companies win by integrating everything for a premium experience, and disruption theory has repeatedly predicted their downfall wrongly.
 
+### Who's who
+
+- [Clayton Christensen](https://en.wikipedia.org/wiki/Clayton_Christensen): American business scholar (1952–2020).
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): American technology and business analyst.
+
 ## How it shows up for me
 
 I see a small version of it in my own habits. The way I've always done something is optimized for the old version of me, and the better way often looks worse at first.

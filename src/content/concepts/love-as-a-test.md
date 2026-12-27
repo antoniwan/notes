@@ -14,6 +14,11 @@ It's a test more than a feeling. You can check an action against it: is this the
 
 Thomas Aquinas defined love the same way: to will the good of another. Erich Fromm's _The Art of Loving_ (1956) treats it as a practice, not a feeling.
 
+### Who's who
+
+- [Thomas Aquinas](https://en.wikipedia.org/wiki/Thomas_Aquinas): Italian Dominican friar and philosopher (1225–1274).
+- [Erich Fromm](https://en.wikipedia.org/wiki/Erich_Fromm): German-American psychologist (1900–1980).
+
 ## How it shows up for me
 
 I use it as a measuring stick even for big things. I think love "has to be objective enough to judge scripture." If a teaching can't pass the test of love, I don't think it deserves my obedience.

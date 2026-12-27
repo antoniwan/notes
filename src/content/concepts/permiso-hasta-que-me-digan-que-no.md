@@ -14,6 +14,10 @@ La diferencia en velocidad puede ser enorme, porque muchas veces el permiso ya h
 
 Grace Hopper lo dijo así: es más fácil pedir perdón que conseguir permiso.
 
+### Quién es quién
+
+- [Grace Murray Hopper](https://es.wikipedia.org/wiki/Grace_Murray_Hopper): Informática y militar estadounidense.
+
 ## Cómo se ve en mí
 
 Así trabajo yo, y me ha servido. También tiene bordes con los que tengo cuidado: sirve para trabajo que se puede deshacer, y está mal para cualquier cosa que no se puede deshacer o que le pertenece a otra persona. Nunca he probado si se puede enseñar.

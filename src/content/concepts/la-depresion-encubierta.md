@@ -13,6 +13,10 @@ La depresión encubierta es el término de Terrence Real para la depresión en l
 
 Su argumento es que a muchos hombres nunca les enseñaron a llegar a su vida interior, así que el dolor busca otras salidas.
 
+### Quién es quién
+
+- **Terrence Real**: Terapeuta familiar y autor estadounidense.
+
 ## Cómo se ve en mí
 
 Esta me tocó de cerca. Por años habría dicho que no estaba deprimido, que solo estaba ocupado e irritable. Leer a Real me hizo preguntarme de qué me estaba protegiendo tanto ajetreo.

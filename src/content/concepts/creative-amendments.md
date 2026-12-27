@@ -13,6 +13,10 @@ Nobody receives an idea passively. As David Deutsch observes, listeners filter e
 
 That variation isn't a flaw in how knowledge travels. It's how good explanations get tested. The parts that are truly essential survive, and the rest adapts to new contexts.
 
+### Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
+
 ## How it shows up for me
 
 It makes me relaxed about being misread. Once something is published, it's yours to amend. If an idea here breaks when you reshape it, it probably wasn't a good idea.

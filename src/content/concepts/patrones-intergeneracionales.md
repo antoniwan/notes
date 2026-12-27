@@ -14,6 +14,11 @@ Las familias transmiten conductas, creencias, maneras de lidiar y maneras de rel
 
 Selma Fraiberg les llamó "fantasmas en el cuarto del bebé" (1975), y la teoría de sistemas familiares de Murray Bowen le llama transmisión multigeneracional.
 
+### Quién es quién
+
+- [Selma Fraiberg](https://en.wikipedia.org/wiki/Selma_Fraiberg): Psicóloga infantil estadounidense (1918–1981).
+- [Murray Bowen](https://en.wikipedia.org/wiki/Murray_Bowen): Psiquiatra y terapeuta familiar estadounidense (1913–1990).
+
 ## Cómo se ve en mí
 
 Estoy tratando de construir un apego seguro para mis hijos, valores que de verdad vivo, y relaciones que sean reales. Quiero que el legado sea una práctica, no una marca. También tengo claro que estoy pasando cosas que todavía no puedo ver. Mis hijos tendrán su propia lista.

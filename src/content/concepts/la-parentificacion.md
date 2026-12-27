@@ -13,6 +13,11 @@ La parentificación es un colapso de roles en una familia: un niño asume respon
 
 Puede ser práctica (criar a los hermanos menores, llevar la casa) o emocional (ser el confidente de un padre, mantener la paz). Algunos investigadores la cuentan como una forma de negligencia. También puede dejar fortalezas reales, y por eso es difícil de ver.
 
+### Quién es quién
+
+- [Ivan Boszormenyi-Nagy](https://en.wikipedia.org/wiki/Ivan_Boszormenyi-Nagy): Terapeuta familiar húngaro-estadounidense (1920–2007).
+- **Geraldine Spark**: Terapeuta familiar estadounidense.
+
 ## Cómo se ve en mí
 
 La persona que por fin me dijo que buscara ayuda fue un adolescente, un muchacho que no debió haber tenido que cargar con eso. Todavía me baja los humos. Ahora trato con todo de que los trabajos de adulto en mi casa se queden con los adultos.

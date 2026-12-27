@@ -13,6 +13,10 @@ A line goes around the internet: Roman citizens weren't told the empire collapse
 
 Joseph Tainter gives the scholarly version: complex societies take more and more energy just to maintain themselves, and when that return falls, maintenance is the first thing to quietly go.
 
+### Who's who
+
+- [Joseph Tainter](https://en.wikipedia.org/wiki/Joseph_Tainter): American anthropologist and historian (born 1949).
+
 ## How it shows up for me
 
 I apply it small. In a house, a codebase, a body or a relationship, deferred maintenance is the early warning. The leak you keep meaning to fix tells you more about where things are going than any big plan.

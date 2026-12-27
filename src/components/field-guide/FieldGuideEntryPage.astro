@@ -364,6 +364,29 @@ const schemas = [
     margin-top: 0;
   }
 
+  /* Who's who: a quiet footnote naming the people a section cites,
+     so it never outranks the gold section labels. */
+  .guide-entry__prose :global(h3) {
+    margin: 2rem 0 0.5rem;
+    color: rgb(var(--color-text-muted));
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    line-height: var(--leading-tight);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .guide-entry__prose :global(h3 + ul) {
+    margin-top: 0;
+    color: rgb(var(--color-text-muted));
+    font-size: 0.9375rem;
+  }
+
+  .guide-entry__prose :global(h3 + ul li) {
+    margin: 0.25rem 0;
+  }
+
   /* Go next: one link per line, led by a gold arrow instead of a bullet. */
   .guide-entry__prose :global(h2:last-of-type + ul) {
     display: grid;

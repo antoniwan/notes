@@ -13,6 +13,11 @@ Literature works through our ability to see ourselves in others. A story is more
 
 The term comes from neuroscience, where Vittorio Gallese and colleagues use it for the way the brain partly re-enacts actions and feelings it observes. The psychologists Keith Oatley and Raymond Mar carried the idea to fiction: a story as a simulation of social life you get to run from the inside.
 
+### Who's who
+
+- [Vittorio Gallese](https://en.wikipedia.org/wiki/Vittorio_Gallese): Italian physiologist (born 1959).
+- [Keith Oatley](https://en.wikipedia.org/wiki/Keith_Oatley): British-Canadian psychologist and novelist (born 1939).
+
 ## How it shows up for me
 
 It's why I read fiction and watch anime without guilt. Some of my most useful lessons about courage and loyalty came from characters, not lectures.

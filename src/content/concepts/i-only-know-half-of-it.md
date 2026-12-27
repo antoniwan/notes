@@ -12,6 +12,11 @@ A standing assumption: whatever I think I understand, I only know half of it. I'
 
 Socrates claimed his only wisdom was knowing what he didn't know, and Daniel Kahneman's "what you see is all there is" names the trap on the other side.
 
+### Who's who
+
+- [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
+- [Daniel Kahneman](https://en.wikipedia.org/wiki/Daniel_Kahneman): Israeli-American psychologist and economist (1934–2024).
+
 ## How it shows up for me
 
 It makes me better in arguments, at work and at home. "I only know half of it" opens the door for the other person's half.

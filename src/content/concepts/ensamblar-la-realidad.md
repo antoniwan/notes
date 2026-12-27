@@ -13,6 +13,10 @@ Proust describe despertar a oscuras, sin saber dónde está. El cuarto da vuelta
 
 El punto: la percepción no es una cámara. La realidad se ensambla, constantemente, entre el cuerpo y la mente.
 
+### Quién es quién
+
+- [Marcel Proust](https://es.wikipedia.org/wiki/Marcel_Proust): Escritor francés.
+
 ## Cómo se ve en mí
 
 Lo noto más cuando viajo, y después de dormir mal. Me hace más paciente conmigo las mañanas en que nada se siente del todo real todavía. El cuerpo sigue ensamblando.

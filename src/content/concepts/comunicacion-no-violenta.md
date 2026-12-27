@@ -18,6 +18,10 @@ La _Comunicación no violenta_ de Marshall Rosenberg describe una manera de habl
 
 "Tú nunca ayudas" es una evaluación. "Los platos estaban en el fregadero esta mañana, me sentí abrumado, necesito ayuda con la casa, ¿los puedes fregar esta noche?" tiene las cuatro.
 
+### Quién es quién
+
+- [Marshall Rosenberg](https://es.wikipedia.org/wiki/Marshall_Rosenberg): Psicólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Un amigo cercano se leyó el libro en dos días y dijo que le ayudó muchísimo. Mi uso es más torpe. La trampa en la que he caído es usar su vocabulario como arma, nombrando las necesidades de la otra persona por ella. Los cuatro pasos solo funcionan cuando son sobre mí.

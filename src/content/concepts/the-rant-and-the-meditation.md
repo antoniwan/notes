@@ -14,6 +14,10 @@ Pure meditation reads like a sermon delivered from above. Pure rant spends autho
 
 Nietzsche's Apollonian and Dionysian (_The Birth of Tragedy_, 1872) is the classic pairing of order and frenzy.
 
+### Who's who
+
+- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
+
 ## How it shows up for me
 
 This is my writing problem in one entry. I want to sound like someone down here in the mud with everyone else, writing to help people thrive in a muddy world, not like a guru. So I keep both voices, and I keep adjusting the mix.

@@ -13,6 +13,10 @@ Arthur C. Clarke said there are two reasons we fail to anticipate the future: fa
 
 So our forecasts come out flat: a slightly tweaked version of today.
 
+### Who's who
+
+- [Arthur C. Clarke](https://en.wikipedia.org/wiki/Arthur_C._Clarke): English science fiction writer (1917–2008).
+
 ## How it shows up for me
 
 I've done it at work: seen where something was clearly going and softened it into "we should keep an eye on this." Now I try to say the bold version, label it as a prediction, and let the skeptics come.

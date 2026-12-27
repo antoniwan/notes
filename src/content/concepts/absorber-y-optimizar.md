@@ -14,6 +14,10 @@ Es distinto a escoger, abiertamente, cargar con un costo por tu equipo. El patr�
 
 La teoría de sistemas familiares tiene nombre para esta pareja: sobrefuncionar y subfuncionar. Harriet Lerner la popularizó en _The Dance of Anger_ (1985).
 
+### Quién es quién
+
+- [Harriet Lerner](https://en.wikipedia.org/wiki/Harriet_Lerner): Psicóloga y autora estadounidense.
+
 ## Cómo se ve en mí
 
 Lo hago mucho, y parece competencia. En el trabajo y en la casa, prefiero arreglar la cosa antes que tener la conversación incómoda sobre la cosa.

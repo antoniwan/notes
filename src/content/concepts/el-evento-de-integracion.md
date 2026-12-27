@@ -14,6 +14,10 @@ Son raros, y no se pueden programar. Solo puedes hacer el trabajo que los hace p
 
 Graham Wallas describió el mismo arco en _The Art of Thought_ (1926): preparación, incubación, iluminación, verificación.
 
+### Quién es quién
+
+- [Graham Wallas](https://es.wikipedia.org/wiki/Graham_Wallas): Sociólogo, profesor y escritor británico.
+
 ## Cómo se ve en mí
 
 En mis palabras: "Le llamo evento de integración a cuando por fin me doy cuenta de que todas las piezas se juntan, se alinean, y entiendo lo que tengo que hacer, y todo es acción." El último que tuve fue la decisión de volver a escribir por gusto.

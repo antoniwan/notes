@@ -13,6 +13,10 @@ The end-of-history illusion is our tendency to underestimate how much we'll chan
 
 Psychologist Dan Gilbert's research found that because we expect our preferences to stay stable, we overpay for them now, and our future selves aren't always thrilled with the decisions we made for them.
 
+### Who's who
+
+- [Daniel Gilbert](<https://en.wikipedia.org/wiki/Daniel_Gilbert_(psychologist)>): American social psychologist and writer.
+
 ## How it shows up for me
 
 Turning 40 made this obvious. The me of ten years ago would not recognize my habits, my values or my house. I try to make decisions my future self can undo, and to hold today's certainties a bit more loosely.

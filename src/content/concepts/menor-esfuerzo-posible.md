@@ -14,6 +14,10 @@ I use it as the counterpoint to my effort ethic. And the honest part is that the
 
 George Zipf called it the principle of least effort (1949). The judging half is close to the fundamental attribution error: reading someone's situation as their character.
 
+### Who's who
+
+- [George Kingsley Zipf](https://en.wikipedia.org/wiki/George_Kingsley_Zipf): American linguist (1902–1950).
+
 ## How it shows up for me
 
 I come from people who worked hard and I'm proud of that, but I've learned that my judgment of "lazy" people can be its own failure. Sometimes what looks like MEP is exhaustion. Sometimes it's someone choosing rest better than I do.

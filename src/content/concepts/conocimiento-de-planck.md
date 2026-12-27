@@ -13,6 +13,11 @@ Charlie Munger contaba una historia, probablemente inventada, sobre Max Planck r
 
 El **conocimiento de Planck** es de la gente que pagó el precio y de verdad entiende. El **conocimiento de chofer** es poder repetir información sin ese entendimiento. Puede sonar exactamente igual, hasta la pregunta de seguimiento.
 
+### Quién es quién
+
+- [Charlie Munger](https://es.wikipedia.org/wiki/Charlie_Munger): Empresario estadounidense.
+- [Max Planck](https://es.wikipedia.org/wiki/Max_Planck): Físico y matemático alemán.
+
 ## Cómo se ve en mí
 
 Con la IA, el conocimiento de chofer nunca ha sido tan barato, para mí también. Mi prueba es si puedo contestar la segunda pregunta sin buscar nada. Si no puedo, todavía no lo sé de verdad.

@@ -21,6 +21,10 @@ I've watched people, at work and in families, claim authority because of the ran
 
 The Tao Te Ching says the best leader is barely noticed, and when the work is done the people say "we did it ourselves" (chapter 17). Robert Greenleaf called it servant leadership (1970).
 
+### Who's who
+
+- [Robert K. Greenleaf](https://en.wikipedia.org/wiki/Robert_K._Greenleaf): American writer who founded the servant leadership movement (1904–1990).
+
 ## How it shows up for me
 
 For me, leading looks like love in action: attention, detail, respect, self-respect, boundaries, communication, listening, feedback, and actually living life, honestly and openly. It applies at home with my kids as much as with a team.

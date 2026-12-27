@@ -13,6 +13,10 @@ En la ética y las ciencias sociales, el valor es el grado de importancia de alg
 
 El psicólogo Shalom Schwartz define los valores como "concepciones de lo deseable" que guían cómo la gente escoge y juzga.
 
+### Quién es quién
+
+- [Shalom H. Schwartz](https://es.wikipedia.org/wiki/Shalom_H._Schwartz): Psicólogo israelí.
+
 ## Cómo se ve en mí
 
 Preguntarme qué quiere decir valor de verdad me llevó por el camino que terminó siendo el estante de Valores en este cuaderno. Escribir los míos los convirtió en algo con lo que puedo medir mis días, en vez de algo que solo sentía.

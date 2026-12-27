@@ -23,6 +23,11 @@ Creo alguna versión de esto desde mis veinte. Una vez le dije a mi mamá que mi
 
 "La fuerza de los lazos débiles" de Mark Granovetter (1973) y el trabajo de Robert Putnam sobre capital social miden lo que vale una red.
 
+### Quién es quién
+
+- [Mark Granovetter](https://es.wikipedia.org/wiki/Mark_Granovetter): Sociólogo estadounidense.
+- [Robert Putnam](https://es.wikipedia.org/wiki/Robert_Putnam): Sociólogo y politólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Escojo el trabajo por la gente más que por el trabajo. Cuando no puedo hacer algo bien, nombro a alguien que sí puede, y le doy el crédito cuando lo hace.

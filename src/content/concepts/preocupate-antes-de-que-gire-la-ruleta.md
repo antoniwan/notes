@@ -13,6 +13,10 @@ Un ejecutivo con debilidad por la ruleta notó que los jugadores se preocupaban 
 
 William James dijo algo parecido: una vez empieza la ejecución, suelta la responsabilidad y la preocupación por el resultado, y entrégate por completo a hacerlo.
 
+### Quién es quién
+
+- [William James](https://es.wikipedia.org/wiki/William_James): Filósofo y psicólogo estadounidense (1842–1910).
+
 ## Cómo se ve en mí
 
 Por naturaleza me preocupo después de decidir. Ahora le doy a la preocupación un turno, antes de comprometerme, y cuando me cojo repasando una decisión que ya tomé, me recuerdo que la ruleta está girando.

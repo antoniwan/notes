@@ -13,6 +13,10 @@ Nadie recibe una idea de manera pasiva. Como observa David Deutsch, quienes escu
 
 Esa variación no es un defecto en cómo viaja el conocimiento. Es como se ponen a prueba las buenas explicaciones. Las partes de verdad esenciales sobreviven, y el resto se adapta a nuevos contextos.
 
+### Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Cómo se ve en mí
 
 Me relaja con eso de que me malinterpreten. Una vez algo se publica, es tuyo para enmendarlo. Si una idea de aquí se rompe cuando la reformas, probablemente no era una buena idea.

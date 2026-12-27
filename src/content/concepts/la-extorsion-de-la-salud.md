@@ -14,6 +14,10 @@ Creo que al "health insurance" hay que cambiarle el nombre a "health extortion."
 
 Los economistas le llaman job lock, quedarse atado al empleo (Brigitte Madrian, 1994). En Estados Unidos, el vínculo entre empleo y seguro médico viene de los controles de salario de la Segunda Guerra Mundial, cuando los patronos competían con beneficios en vez de sueldo.
 
+### Quién es quién
+
+- [Brigitte C. Madrian](https://en.wikipedia.org/wiki/Brigitte_C._Madrian): Economista conductual estadounidense.
+
 ## Cómo se ve en mí
 
 He cuadrado operaciones alrededor del deducible, como quien espera una venta. Nadie debería tener que planificar la salud de su familia alrededor de un calendario fiscal. Lo digo con humor porque la alternativa es la rabia.

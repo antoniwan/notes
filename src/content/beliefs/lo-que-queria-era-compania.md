@@ -23,6 +23,10 @@ Me encanta estar solo. De verdad. Siempre pensé que eso no era del todo natural
 
 D. W. Winnicott escribió sobre "la capacidad de estar solo" (1958), que empieza como estar solo en presencia de alguien.
 
+### Quién es quién
+
+- [Donald Woods Winnicott](https://es.wikipedia.org/wiki/Donald_Woods_Winnicott): Pediatra británico y psicoanalista.
+
 ## Cómo se ve en mí
 
 Cambió lo que le pido a la gente. Necesito menos actuación y más presencia: alguien en el cuarto, haciendo lo suyo mientras yo hago lo mío.

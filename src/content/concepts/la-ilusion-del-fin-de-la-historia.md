@@ -13,6 +13,10 @@ La ilusión del fin de la historia es nuestra tendencia a subestimar cuánto vam
 
 La investigación del psicólogo Dan Gilbert encontró que, como esperamos que nuestras preferencias se mantengan, pagamos de más por ellas ahora, y nuestro yo futuro no siempre está contento con las decisiones que tomamos por él.
 
+### Quién es quién
+
+- [Daniel Gilbert](<https://es.wikipedia.org/wiki/Daniel_Gilbert_(psic%C3%B3logo)>): Psicólogo social y escritor estadounidense.
+
 ## Cómo se ve en mí
 
 Cumplir 40 lo hizo obvio. El yo de hace diez años no reconocería mis hábitos, mis valores ni mi casa. Trato de tomar decisiones que mi yo futuro pueda deshacer, y de sostener las certezas de hoy con un poco menos de fuerza.

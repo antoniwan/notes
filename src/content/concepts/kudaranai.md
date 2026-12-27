@@ -14,6 +14,10 @@ I use it for a specific state: a checked-out neutrality where nothing seems wort
 
 Early Christian monks had a word for a cousin of this: acedia, the "noonday demon" Evagrius Ponticus described, a listless not-caring that passes itself off as rest.
 
+### Who's who
+
+- [Evagrius Ponticus](https://en.wikipedia.org/wiki/Evagrius_Ponticus): 4th-century Christian monk.
+
 ## How it shows up for me
 
 It can pass for peace, and it isn't. When I go kudaranai, I'm not calm, I'm absent. The difference is that peace still cares. Kudaranai has decided not to.

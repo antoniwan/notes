@@ -21,6 +21,11 @@ Es rey en todo lo que hago, y me lo enseñó el trabajo, una y otra vez. Algunos
 
 Las investigaciones de Anders Ericsson sobre práctica deliberada encontraron que mejorar requiere feedback específico, y John Stuart Mill argumentó en _Sobre la libertad_ que solo conoces tu postura cuando has oído la del otro lado.
 
+### Quién es quién
+
+- [K. Anders Ericsson](https://en.wikipedia.org/wiki/K._Anders_Ericsson): Psicólogo sueco (1947–2020).
+- [John Stuart Mill](https://es.wikipedia.org/wiki/John_Stuart_Mill): Filósofo, matemático, político y economista inglés.
+
 ## Cómo se ve en mí
 
 Pido revisión de casi todo, incluyendo lo que escribo en este sitio. Trato de ver una crítica dura como un regalo, porque alguien le dedicó su atención a mi trabajo.

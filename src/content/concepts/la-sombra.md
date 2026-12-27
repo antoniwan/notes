@@ -13,6 +13,10 @@ En la psicología de Carl Jung, la sombra es la parte del psiquismo que no recon
 
 Sin reconocerla, la sombra tiende a salir de lado, muchas veces viéndola en otras personas. Reconocida, se vuelve energía que de verdad puedes usar.
 
+### Quién es quién
+
+- [Carl Gustav Jung](https://es.wikipedia.org/wiki/Carl_Gustav_Jung): Psicólogo y psiquiatra suizo.
+
 ## Cómo se ve en mí
 
 Hacer un inventario honesto de mis sombras fue de lo más incómodo y útil que he hecho. Lo que más duro juzgaba en otros casi siempre estaba ahí mismo en mí.

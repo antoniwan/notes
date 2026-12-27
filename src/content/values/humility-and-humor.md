@@ -16,6 +16,11 @@ There's a fake version of both. Putting yourself down so someone will rush to di
 
 Iris Murdoch defined humility as "selfless respect for reality." Socrates' only claim to wisdom was knowing that he didn't know.
 
+### Who's who
+
+- [Iris Murdoch](https://en.wikipedia.org/wiki/Iris_Murdoch): Irish-born British writer and philosopher (1919–1999).
+- [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
+
 ## How it shows up for me
 
 Turning 40, I joke that I'm a lot closer to death now. It's a joke, and it's also true, and laughing about it makes it easier to talk about the real things, like a will. Humor is how I lower the temperature in hard conversations. Humility is remembering that I might be the one who's wrong.

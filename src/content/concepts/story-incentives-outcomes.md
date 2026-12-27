@@ -18,6 +18,10 @@ When the story and the outcomes disagree, believe the incentives.
 
 Charlie Munger's version: "Show me the incentive and I'll show you the outcome."
 
+### Who's who
+
+- [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger): American businessman (1924–2023).
+
 ## How it shows up for me
 
 It fits AI companies, but it works for anyone, including me. When my story about myself doesn't match what happens around me, I look at what I'm actually rewarded for.

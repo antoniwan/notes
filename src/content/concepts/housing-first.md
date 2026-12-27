@@ -13,6 +13,10 @@ Housing First is an approach to homelessness that starts with a permanent home, 
 
 Sam Tsemberis developed the model in New York in the 1990s. Finland made it national policy in 2008 and is the only country in the European Union where homelessness has kept falling.
 
+### Who's who
+
+- [Sam Tsemberis](https://en.wikipedia.org/wiki/Sam_Tsemberis): Greek Canadian psychologist.
+
 ## How it shows up for me
 
 It matches what I believe about dignity: you don't have to earn the floor. Make the floor solid first, and people can build from there.

@@ -13,6 +13,10 @@ En el sentido clásico, eros es más que sexualidad. Es el impulso que genera: e
 
 Visto así, la misma energía aparece en un beso, una canción, un jardín y un trabajo bien hecho.
 
+### Quién es quién
+
+- [Platón](https://es.wikipedia.org/wiki/Plat%C3%B3n): Filósofo griego clásico.
+
 ## Cómo se ve en mí
 
 Cambió cómo pienso el deseo. Las ganas de construir algo hermoso y las ganas de estar cerca de alguien se sienten como el mismo río. Prefiero honrar eso que avergonzarme de ello.

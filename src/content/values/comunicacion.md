@@ -18,6 +18,10 @@ La _comunicación no violenta_ de Marshall Rosenberg se reduce a cuatro partes s
 
 Piensa en un conflicto que tengas ahora mismo. ¿Has dicho, en palabras sencillas, qué necesitas y qué estás pidiendo?
 
+### Quién es quién
+
+- [Marshall Rosenberg](https://es.wikipedia.org/wiki/Marshall_Rosenberg): Psicólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Esto lo aprendí a la mala, en una relación donde la comunicación se rompió. Después de eso, me prometí que nunca más la iba a dejar pasar, y que iba a aspirar a la comunicación no violenta, no solo a hablar más. Mi amigo Nizar me regaló el libro de Rosenberg cuando mi comunicación era, digamos, no muy saludable, y trabajar en cómo me comunico ha sido transformador cada vez. Aun después de que empecé a sentirme un experto en comunicación, sigo practicando y sigo encontrando brechas. No se acaba, y está bien. En el trabajo es la misma destreza. Casi todos los problemas que he visto en equipos eran problemas de comunicación disfrazados de otra cosa.

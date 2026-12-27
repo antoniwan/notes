@@ -21,6 +21,10 @@ My parents taught it to my sister and me by doing it. I've been saying "hard wor
 
 Max Weber traced the idea of work as character in _The Protestant Ethic and the Spirit of Capitalism_ (1905).
 
+### Who's who
+
+- [Max Weber](https://en.wikipedia.org/wiki/Max_Weber): German social scientist (1864–1920).
+
 ## How it shows up for me
 
 I like people who put in the work, and I try to be one of them. When something is hard, I treat the difficulty as part of what I'm getting, not a sign I should stop.

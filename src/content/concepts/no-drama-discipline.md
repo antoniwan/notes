@@ -13,6 +13,11 @@ _No-Drama Discipline_, by psychiatrist Daniel J. Siegel and psychotherapist Tina
 
 It asks parents to account for the child's age, brain development and point of view, to stay connected and loving even during extreme behavior, and to keep the limits clear. The goal is lasting skills, for behavior and for relationships, over short-term punishment. The authors talk about nurturing the "upstairs" brain, the part tied to decision-making and empathy.
 
+### Who's who
+
+- [Daniel J. Siegel](https://en.wikipedia.org/wiki/Daniel_J._Siegel): American psychiatrist and author.
+- **Tina Payne Bryson**: American psychotherapist and author.
+
 ## How it shows up for me
 
 Connect first is the hardest part for me, because my instinct is to fix the behavior immediately. When I get down on the floor and connect first, the redirect takes a fraction of the time.

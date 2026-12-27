@@ -18,6 +18,10 @@ La próxima vez que todo se calme, fíjate cuánto tardas en buscar algo que hac
 
 Blaise Pascal, el matemático y filósofo francés del siglo 17, escribió que nuestros problemas vienen de no poder quedarnos tranquilos solos en un cuarto. Unos investigadores lo pusieron a prueba en [un estudio de 2014 publicado en _Science_](https://doi.org/10.1126/science.1250830): a solas con sus pensamientos por quince minutos, dos de cada tres hombres y una de cada cuatro mujeres se dieron por lo menos un choque eléctrico leve antes que quedarse ahí sentados.
 
+### Quién es quién
+
+- [Blaise Pascal](https://es.wikipedia.org/wiki/Blaise_Pascal): Matemático, físico, inventor, teólogo y escritor francés.
+
 ## Cómo se ve en mí
 
 Para mí, la paz es menos un valor que persigo y más un estado que estoy aprendiendo a tolerar sin llenarlo. Suena raro, pero es honesto. Cuando por fin todo se calma, mi primer instinto es empezar un proyecto, abrir la computadora o buscar un problema. Aprender a sentarme en la calma, y dejar que sea suficiente, es la práctica.

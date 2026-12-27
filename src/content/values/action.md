@@ -16,6 +16,10 @@ Aristotle said we become just by doing just acts: virtue is a practice, not a be
 
 Pick the smallest piece of that thing and do it today. Then look at how you did it, not only whether you did.
 
+### Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## How it shows up for me
 
 I'm a doer, and I trust action more than talk. But I added a limit to this value: action without presence or integrity is drag. Doing a lot fast, in the wrong spirit, creates more work for everyone, including me. So the question isn't only "did I act?" It's also "how did I act?"

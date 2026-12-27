@@ -16,6 +16,10 @@ Para decir que algo está capturado, trato de nombrar la idea, quién se benefic
 
 Los economistas le llaman a la versión institucional captura regulatoria (George Stigler, 1971): el que vigila termina sirviéndole al vigilado.
 
+### Quién es quién
+
+- [George Stigler](https://es.wikipedia.org/wiki/George_Stigler): Economista estadounidense.
+
 ## Cómo se ve en mí
 
 Me han capturado. Noches enteras en el celular, sintiéndome peor, y luego llamándolo un problema de disciplina. Nombrar el arreglo no me arregló, pero me ayudó a dejar de culparme solo a mí, y a empezar a cambiar el arreglo.

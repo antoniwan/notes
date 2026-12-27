@@ -14,6 +14,11 @@ Por eso no puedes fingir calma por mucho tiempo, y por eso el cambio de verdad t
 
 Los investigadores le llaman contagio emocional (Hatfield, Cacioppo y Rapson, 1994): los ánimos se pasan de persona a persona, casi siempre sin que nadie lo note.
 
+### Quién es quién
+
+- [Elaine Hatfield](https://es.wikipedia.org/wiki/Elaine_Hatfield): Psicóloga social estadounidense.
+- [John Cacioppo](https://es.wikipedia.org/wiki/John_Cacioppo): Académico estadounidense.
+
 ## Cómo se ve en mí
 
 Después de un tiempo de trabajo interior de verdad, la gente empezó a tratarme distinto antes de que yo dijera nada. Mis nenes lo notaron primero, hasta por FaceTime. Esa fue la evidencia más convincente que tuve de que el cambio era real.

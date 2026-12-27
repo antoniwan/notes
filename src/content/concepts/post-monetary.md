@@ -14,6 +14,10 @@ By post-monetary I meant working together for real, not poetically: each country
 
 John Maynard Keynes imagined something close in "Economic Possibilities for our Grandchildren" (1930): a future where the love of money as a possession would look like a "somewhat disgusting morbidity."
 
+### Who's who
+
+- [John Maynard Keynes](https://en.wikipedia.org/wiki/John_Maynard_Keynes): British economist (1883–1946).
+
 ## How it shows up for me
 
 I'm keeping this one as a record of who I was in my late twenties, not as a plan. It's naive, and I still like the kid who wrote it. The part I'd keep is the question: what would we build if money weren't the point?

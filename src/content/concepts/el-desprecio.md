@@ -15,6 +15,10 @@ John Gottman lo llama el más corrosivo de los "cuatro jinetes" en una relación
 
 Una fórmula sencilla: el desprecio es observación más un veredicto de rango. "Esto está pasando" es observación. "Esto está pasando, y por eso ellos valen menos, y yo estoy por encima" es desprecio.
 
+### Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Cuando en verdad es duelo
 
 "La gente es una porquería" puede sentirse como un juicio, pero muchas veces es el duelo buscando una salida. Recibes un daño contra el que no puedes hacer nada, la energía moral no tiene adónde ir, y un veredicto sobre una categoría entera termina tanto la curiosidad como la obligación.

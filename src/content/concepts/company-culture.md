@@ -13,6 +13,10 @@ Ben Thompson describes culture as the accumulated result of a company's successf
 
 What a company makes, and how it makes it, is tied up with how it's structured. You can't change one without the other.
 
+### Who's who
+
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): American technology and business analyst.
+
 ## How it shows up for me
 
 I've seen both sides. A team where "the way we do things" saved everyone hours, and the same team two years later defending a process nobody could explain anymore. When I hear "that's just how we do it here," I ask which decision that was, and whether it still works.

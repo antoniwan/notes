@@ -14,6 +14,11 @@ Otras señales: entregar de más en un salón que no lo puede absorber, entregar
 
 Funciona como la rueda hedónica (Brickman y Campbell, 1971): cada nivel nuevo se vuelve rápido el esperado.
 
+### Quién es quién
+
+- **Philip Brickman**: Psicólogo social estadounidense.
+- [Donald T. Campbell](https://es.wikipedia.org/wiki/Donald_T._Campbell): Sociólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Este es mío. La prueba que uso: ¿estoy haciendo esto para el récord, o para la relación? Hazte lento al mostrarlo, no al trabajarlo.

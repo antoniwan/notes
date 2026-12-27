@@ -13,6 +13,10 @@ El flujo (_flow_) es "el estado mental en el que una persona que realiza una act
 
 Nombró tres condiciones: metas claras, feedback claro e inmediato, y un balance entre el reto que tienes al frente y la destreza que traes. Muy fácil es aburrimiento. Muy difícil es ansiedad.
 
+### Quién es quién
+
+- [Mihály Csíkszentmihályi](https://es.wikipedia.org/wiki/Mih%C3%A1ly_Cs%C3%ADkszentmih%C3%A1lyi): Psicólogo húngaroestadounidense.
+
 ## Cómo se ve en mí
 
 Me llega cocinando, programando y tocando guitarra. La advertencia que me guardo es que el flujo se siente bien no importa lo que estés haciendo, así que se puede estar en flujo en lo equivocado, por horas, mientras la gente que quiero espera.

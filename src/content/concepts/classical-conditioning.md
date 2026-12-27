@@ -15,6 +15,10 @@ Ivan Pavlov's work with dogs, published in 1897, is the best-known early account
 
 Undoing it, called extinction, isn't erasing. It's new learning laid over the old, which is why an old response can come back under stress or in a new place.
 
+### Who's who
+
+- [Ivan Pavlov](https://en.wikipedia.org/wiki/Ivan_Pavlov): Russian physiologist (1849–1936).
+
 ## How it shows up for me
 
 It explains a lot of what I thought was "just how I am." A certain tone of voice, a certain sound at night, and my body is already bracing before my mind has decided anything. Knowing it was learned means I can lay new learning over it, slowly. When the old reaction comes back on a hard day, that isn't failure. It's how this works.

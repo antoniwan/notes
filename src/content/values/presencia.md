@@ -18,6 +18,10 @@ Nadie lo logra todo el tiempo, y planificar o soñar despierto no son fallas. La
 
 Simone Weil escribió que "la atención es la forma más rara y más pura de la generosidad".
 
+### Quién es quién
+
+- [Simone Weil](https://es.wikipedia.org/wiki/Simone_Weil): Filósofa, activista social y mística cristiana francesa.
+
 ## Cómo se ve en mí
 
 El ejemplo más claro que tengo es peinar a mi hija. Por mucho tiempo fue una tarea que trataba de terminar rápido. Cuando empecé a darle toda mi atención, esa hora se convirtió en parte del mejor tiempo que pasamos juntos. La tarea no cambió. Cambié yo.

@@ -18,6 +18,10 @@ Aristotle separated making, done for a product, from acting, done for its own sa
 
 What are you optimizing right now that was never meant to be finished quickly?
 
+### Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## How it shows up for me
 
 I'm good at it, maybe too good. For years I thought efficiency had a place in building and nurturing relationships too, and part of the messes I made came from exactly that. Very misguided. It took me until 39 to learn that with people, warmth beats efficiency. Brushing my daughter's hair "efficiently" meant missing the whole point of it. So the question I ask now is which setting I'm in before I optimize anything. At a desk, efficiency. With people I love, warmth.

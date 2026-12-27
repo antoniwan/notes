@@ -14,6 +14,11 @@ A **hard limit** can't be overcome by any amount of effort, skill or will. It's 
 
 **Finding a hard limit** has its own feeling. Not jealousy of someone else, but the physical recognition of meeting an edge to your own agency, often for the first time. Low anger, warmth, sadness, vulnerability, and a strange weight.
 
+### Who's who
+
+- [Epictetus](https://en.wikipedia.org/wiki/Epictetus): Greek Stoic philosopher (c. 50 – c. 135).
+- [Reinhold Niebuhr](https://en.wikipedia.org/wiki/Reinhold_Niebuhr): American Reformed theologian (1892–1971).
+
 ## The first hard wall
 
 For people who've solved most things with effort, the first hard wall is a shock: a limit that work can't move. Some limits aren't puzzles. They're just facts.

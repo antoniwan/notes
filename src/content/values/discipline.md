@@ -18,6 +18,10 @@ Aristotle's word was _enkrateia_, self-mastery, the opposite of _akrasia_: knowi
 
 Which small promise to yourself did you let slide this week? And who ended up paying for it?
 
+### Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
+
 ## How it shows up for me
 
 My one-sentence version: I show up, 100%, for myself first. Not selfishly. If I don't keep promises to myself, like the workout, the sleep, or the work I said I'd finish, I have less to give everyone else. Do I always live it? I like to think so. Some weeks are better than others.

@@ -14,6 +14,11 @@ Un **límite duro** no se supera con ninguna cantidad de esfuerzo, destreza o vo
 
 **Encontrar un límite duro** tiene su propia sensación. No es envidia de otra persona, sino el reconocimiento físico de llegar a un borde de tu propia capacidad, muchas veces por primera vez. Un coraje bajito, calor, tristeza, vulnerabilidad, y un peso extraño.
 
+### Quién es quién
+
+- [Epicteto](https://es.wikipedia.org/wiki/Epicteto): Filósofo estoico griego.
+- [Reinhold Niebuhr](https://es.wikipedia.org/wiki/Reinhold_Niebuhr): Teólogo y politólogo estadounidense.
+
 ## La primera pared dura
 
 Para la gente que ha resuelto casi todo con esfuerzo, la primera pared dura es un golpe: un límite que el trabajo no puede mover. Algunos límites no son rompecabezas. Son simplemente hechos.

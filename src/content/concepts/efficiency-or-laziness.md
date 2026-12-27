@@ -12,6 +12,10 @@ A simple test. **Efficiency** is removing steps that don't add value. **Laziness
 
 Laziness often looks like efficiency for a while. It's just laziness that hasn't been invoiced yet.
 
+### Who's who
+
+- [Larry Wall](https://en.wikipedia.org/wiki/Larry_Wall): American computer programmer (born 1954).
+
 ## The good kind of lazy
 
 Laziness gets a bad name, but a certain kind of it is a method: the refusal to do the same tedious thing twice. Its tools are automating processes, relearning fundamentals, careful planning and execution, and building expertise in the roughest areas so they stop being rough.

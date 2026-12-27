@@ -13,6 +13,11 @@ Competitive authoritarianism is a hybrid regime that sits between a full democra
 
 It can grow out of a collapsed dictatorship, or out of a democracy that's slowly decaying.
 
+### Who's who
+
+- [Steven Levitsky](https://en.wikipedia.org/wiki/Steven_Levitsky): American political scientist.
+- **Lucan Way**: Political scientist at the University of Toronto.
+
 ## How it shows up for me
 
 It gave me a word for a feeling I didn't know how to say: that something can still look like a democracy and not quite be one. I try to watch the referees, not just the scoreboard.

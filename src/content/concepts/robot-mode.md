@@ -14,6 +14,10 @@ The cost is that the person inside the robot doesn't get looked after. An AI onc
 
 It's the opposite of flow as Mihaly Csikszentmihalyi described it: flow is absorbed and rewarding in itself, this is grim focus you pay for later.
 
+### Who's who
+
+- [Mihaly Csikszentmihalyi](https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi): Hungarian-American psychologist (1934–2021).
+
 ## How it shows up for me
 
 In my own words: "It's just robot mode, let's perform. I hate it, but I love it because it gives me money, skills, relationships, everything." I'm not trying to get rid of it. I'm trying to make sure I come back out of it and take care of the guy who did all that work.

@@ -14,6 +14,10 @@ I'm an atheist, so the word doesn't point to a supernatural being. It points to 
 
 The Latin _spiritus_ and the Greek _pneuma_ both first meant breath. Robert C. Solomon's _Spirituality for the Skeptic_ (2002) argues for keeping the word without the supernatural.
 
+### Who's who
+
+- [Robert C. Solomon](https://en.wikipedia.org/wiki/Robert_C._Solomon): American philosopher.
+
 ## How it shows up for me
 
 I didn't want to give up good words just because I gave up religion. Spirit, soul, grace: they still name things I care about, and I'd rather reclaim them than leave them behind.

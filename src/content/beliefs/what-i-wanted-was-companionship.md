@@ -23,6 +23,10 @@ I love being alone. I really do. I always thought that wasn't completely natural
 
 D. W. Winnicott wrote about "the capacity to be alone" (1958), which begins as being alone in someone's presence.
 
+### Who's who
+
+- [Donald Winnicott](https://en.wikipedia.org/wiki/Donald_Winnicott): English paediatrician and psychoanalyst (1896–1971).
+
 ## How it shows up for me
 
 It changed what I ask of people. I need less performance and more presence: someone in the room, doing their thing while I do mine.

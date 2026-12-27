@@ -14,6 +14,10 @@ El costo no es que los adultos jueguen. Jugar es bueno. El costo son adultos a l
 
 El teórico político Benjamin Barber hizo un argumento parecido en _Consumed_ (2007), sobre mercados que infantilizan a los adultos.
 
+### Quién es quién
+
+- [Benjamin Barber](https://en.wikipedia.org/wiki/Benjamin_Barber): Teórico político estadounidense (1939–2017).
+
 ## Cómo se ve en mí
 
 Lo noté mirando a uno de mis nenes jugar, y después dándome cuenta de que las aplicaciones de mi propio teléfono usaban exactamente los mismos trucos conmigo. Quiero quedarme con lo juguetón y soltar la parte que me están entrenando.

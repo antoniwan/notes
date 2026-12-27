@@ -21,6 +21,10 @@ I've always been the kid, and then the adult, who asks one more question. When I
 
 The Socratic method runs on questions, and Karl Popper argued that knowledge grows from problems, not from piling up observations.
 
+### Who's who
+
+- [Karl Popper](https://en.wikipedia.org/wiki/Karl_Popper): Austrian–British philosopher of science (1902–1994).
+
 ## How it shows up for me
 
 I try to ask before I assume, at work, at home, and with my kids, who are much better at asking than I am.

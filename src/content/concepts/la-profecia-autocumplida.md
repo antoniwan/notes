@@ -13,6 +13,10 @@ Robert K. Merton acuñó el término en 1948: "al principio, una definición fal
 
 La clave es que empieza siendo falsa. La creencia es lo que la hace cierta.
 
+### Quién es quién
+
+- [Robert King Merton](https://es.wikipedia.org/wiki/Robert_King_Merton): Sociólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Lo veo más en cómo hablo de mis nenes. Si decido que uno es "el difícil," empiezo a tratarlo así, y él empieza a estar a la altura. Así que trato de tener cuidado con las etiquetas que digo en voz alta.

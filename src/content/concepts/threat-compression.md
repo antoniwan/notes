@@ -14,6 +14,10 @@ It looks like hanging up abruptly, cutting someone off in a heated moment, or sm
 
 J. A. Easterbrook described it in 1959: under arousal, attention narrows to fewer and fewer cues.
 
+### Who's who
+
+- **J. A. Easterbrook**: Psychologist.
+
 ## How it shows up for me
 
 It's one of the two reasons my boundaries have come out miscalibrated. The other is [mixing up the limit with the force](/field-guide/concepts/boundary-conflation). Under pressure, I collapsed nuance in favor of speed and safety. Now when I feel the urge to end something right now, I take it as a sign I'm overloaded, not as proof I'm right.

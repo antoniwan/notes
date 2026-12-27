@@ -15,6 +15,11 @@ Para mí ha sido un principio de vida: autonomía radical, nadie me dice cómo v
 
 "Dos conceptos de libertad" de Isaiah Berlin (1958) separa la libertad de que no te estorben de la libertad de dirigir tu propia vida.
 
+### Quién es quién
+
+- [Bad Bunny](https://es.wikipedia.org/wiki/Bad_Bunny): Cantante y productor discográfico puertorriqueño.
+- [Isaiah Berlin](https://es.wikipedia.org/wiki/Isaiah_Berlin): Politólogo y filosófo británico (1909–1997).
+
 ## Cómo se ve en mí
 
 Cuarenta años de YHLQMDLG encontraron su primer límite absoluto con un recién nacido. Las necesidades de un bebé no se negocian. Creo que sigo siendo autónomo, pero ahora escojo lo que entrego en vez de fingir que no tengo que entregar nada.

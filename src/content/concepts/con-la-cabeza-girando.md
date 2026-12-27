@@ -14,6 +14,10 @@ Pero eso es todo. Detente ahí. No necesitas un juicio ni una teoría, solo aten
 
 El código de colores de Jeff Cooper le llama a esto condición amarilla: relajado, alerta, sin miedo.
 
+### Quién es quién
+
+- [Jeff Cooper](https://en.wikipedia.org/wiki/Jeff_Cooper): Experto estadounidense en armas de fuego (1920–2006).
+
 ## Cómo se ve en mí
 
 Lo practico con mis hijos en los estacionamientos y en las caminatas. No es miedo, es atención. La regla que más me importa es lo de "detente ahí", para que estar alerta no se convierta en sospechar de los desconocidos.

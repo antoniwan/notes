@@ -23,6 +23,11 @@ Una vez hice un póster con solo esa oración, partida en cinco líneas, para ve
 
 Alexander Pope: "Errar es humano, perdonar es divino". Las investigaciones de Kristin Neff sobre autocompasión muestran que tratarte con bondad después de un error te hace más propenso a arreglarlo, no menos.
 
+### Quién es quién
+
+- [Alexander Pope](https://es.wikipedia.org/wiki/Alexander_Pope): Poeta inglés (1688–1744).
+- [Kristin Neff](https://es.wikipedia.org/wiki/Kristin_Neff): Psicóloga estadounidense.
+
 ## Cómo se ve en mí
 
 Es lo que me deja escribir en público, sacar cosas antes de que estén perfectas, y pedir perdón sin desmoronarme.

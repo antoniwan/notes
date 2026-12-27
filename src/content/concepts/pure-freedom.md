@@ -13,6 +13,10 @@ Kant described a dove that feels the air's resistance and imagines it would fly 
 
 André Gide applied it to art: "Art is always the result of constraint. To believe that it rises higher as it becomes freer is to believe that what keeps a kite from rising is its string."
 
+### Who's who
+
+- [Immanuel Kant](https://en.wikipedia.org/wiki/Immanuel_Kant): German philosopher (1724–1804).
+
 ## How it shows up for me
 
 My best work has always had a box around it: a deadline, a budget, a kid waking up at six. I still fantasize about unlimited time, but I know that I'd mostly waste it.

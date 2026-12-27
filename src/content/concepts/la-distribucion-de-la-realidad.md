@@ -13,6 +13,10 @@ Nuestra experiencia personal es una fracción pequeñita de lo que pasa en el mu
 
 A John F. Kennedy le preguntaron una vez sobre la Gran Depresión. Admitió que no la conoció de primera mano: la fortuna de su familia valía más que nunca, y su experiencia fueron casas más grandes y más sirvientes. Millones estaban sufriendo. Él vivía en otra distribución.
 
+### Quién es quién
+
+- [John F. Kennedy](https://es.wikipedia.org/wiki/John_F._Kennedy): 35.º presidente de los Estados Unidos.
+
 ## Cómo se ve en mí
 
 Por eso trato de escribir "en mi experiencia" y que lo diga en serio. Mi tajada es real, y es una tajada.

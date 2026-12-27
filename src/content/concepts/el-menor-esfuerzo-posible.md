@@ -14,6 +14,10 @@ Lo uso como contrapeso de mi ética de esfuerzo. Y la parte honesta es que el pr
 
 George Zipf le llamó el principio del menor esfuerzo (1949). La parte de juzgar se parece al error fundamental de atribución: leer la situación de alguien como si fuera su carácter.
 
+### Quién es quién
+
+- [George Kingsley Zipf](https://es.wikipedia.org/wiki/George_Kingsley_Zipf): Lingüista y filólogo estadounidense.
+
 ## Cómo se ve en mí
 
 Vengo de gente que trabajó duro y me enorgullece, pero he aprendido que mi juicio sobre la gente "vaga" puede ser su propia falla. A veces lo que parece MEP es agotamiento. A veces es alguien que descansa mejor que yo.

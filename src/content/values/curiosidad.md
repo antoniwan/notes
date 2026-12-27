@@ -16,6 +16,10 @@ George Loewenstein describió la curiosidad como una brecha de información (199
 
 ¿Cuándo fue la última vez que cambiaste de opinión porque de verdad fuiste y verificaste?
 
+### Quién es quién
+
+- [George Loewenstein](https://en.wikipedia.org/wiki/George_Loewenstein): Economista estadounidense (nacido en 1955).
+
 ## Cómo se ve en mí
 
 Le llamo el motor de casi todo lo que me funciona. La cocina, el código, la crianza, este sitio: todo empezó con una pregunta que no podía soltar. Creo que las preguntas son la raíz de todo el conocimiento humano, así que trato de seguir haciéndolas, aunque incomoden, y sobre todo cuando creo que ya sé la respuesta.

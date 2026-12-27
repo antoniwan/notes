@@ -12,6 +12,10 @@ revised: 2026-12-26
 
 Psychologists call it self-licensing (Uzma Khan and Ravi Dhar, 2006): using past good behavior as permission for the next indulgence.
 
+### Who's who
+
+- [Ravi Dhar](https://en.wikipedia.org/wiki/Ravi_Dhar): American behavioral scientist.
+
 ## How it shows up for me
 
 I say "I deserve some solo time" a lot. The need for solitude is fine; I'm an introvert and I need it. What I'm working on is taking it because I need it, not because I earned it.

@@ -13,6 +13,10 @@ Un preso condenado a muerte consigue un aplazamiento prometiendo enseñarle a ha
 
 El punto de David Deutsch: el verdadero enemigo del preso es la falta de conocimiento, y algunas de las oportunidades que trae el progreso son inconcebibles de antemano. Quizás no le enseñe a hablar al caballo, pero podría descubrir algo totalmente distinto.
 
+### Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
+
 ## Cómo se ve en mí
 
 Es mi argumento favorito para ganar tiempo. Cuando un problema parece imposible, me pregunto si puedo hacer un trato que me dé un año. Las cosas cambian, y yo aprendo.

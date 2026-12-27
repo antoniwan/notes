@@ -14,6 +14,10 @@ Their behavior tracks the price, not the lesson you think you're teaching.
 
 B. F. Skinner showed why the opposite is so sticky: rewards that come unpredictably, intermittent reinforcement, keep people hooked longest.
 
+### Who's who
+
+- [B. F. Skinner](https://en.wikipedia.org/wiki/B._F._Skinner): American psychologist and social philosopher (1904–1990).
+
 ## How it shows up for me
 
 When I realized my kids had learned my price, I was a little impressed and a little embarrassed. The fix was making the first answer the real one, every time. It took a couple of rough weeks, and then the asking dropped.

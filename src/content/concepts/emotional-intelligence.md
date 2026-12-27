@@ -15,6 +15,12 @@ It can be measured three ways: ability tests that score your answers to tasks, l
 
 A related idea I find useful is emotional sovereignty: feeling your emotions fully without being controlled by them, with enough room to choose a response instead of reacting automatically.
 
+### Who's who
+
+- [Peter Salovey](https://en.wikipedia.org/wiki/Peter_Salovey): American psychologist and academic (born 1958).
+- [John D. Mayer](https://en.wikipedia.org/wiki/John_D._Mayer): American psychologist.
+- [Daniel Goleman](https://en.wikipedia.org/wiki/Daniel_Goleman): American author and science journalist (born 1946).
+
 ## How it shows up for me
 
 I'm strong at perceiving emotion and weaker at managing my own in the moment. Knowing which branch I'm weak in made the work specific instead of vague.

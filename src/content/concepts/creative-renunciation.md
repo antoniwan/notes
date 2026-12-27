@@ -13,6 +13,10 @@ Simone Weil argued that the highest art comes not from self-expression but from 
 
 The paradox is that the less you assert yourself, the more honest the work can become.
 
+### Who's who
+
+- [Simone Weil](https://en.wikipedia.org/wiki/Simone_Weil): French philosopher (1909–1943).
+
 ## How it shows up for me
 
 I feel it when I cook or write well. The good days are the ones where I stop trying to be impressive and just pay attention to the food, or the sentence, or the person I'm writing for.

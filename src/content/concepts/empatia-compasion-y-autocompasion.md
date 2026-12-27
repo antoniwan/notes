@@ -14,6 +14,12 @@ La **empatía** es entender lo que otra persona siente. La **compasión** es act
 
 Kristin Neff divide la autocompasión en tres partes: bondad contigo, humanidad compartida y atención plena. Las investigaciones de Tania Singer y Olga Klimecki muestran que la empatía y la compasión funcionan por circuitos distintos (2014).
 
+### Quién es quién
+
+- [Kristin Neff](https://es.wikipedia.org/wiki/Kristin_Neff): Psicóloga estadounidense.
+- [Tania Singer](https://es.wikipedia.org/wiki/Tania_Singer): Neurocientífica social alemana (nacida en 1969).
+- **Olga Klimecki**: Psicóloga y neurocientífica que estudia la compasión.
+
 ## Cómo se ve en mí
 
 En momentos de conflicto o angustia, me hago las preguntas que le haría a un amigo:

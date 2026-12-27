@@ -18,6 +18,11 @@ También se puede torcer. Proveer se puede convertir en control, o en una manera
 
 La ética del cuidado, en Joan Tronto y Nel Noddings, trata esto como trabajo moral: que te importe, hacerte cargo, cuidar.
 
+### Quién es quién
+
+- [Joan Tronto](https://es.wikipedia.org/wiki/Joan_Tronto): Politóloga estadounidense.
+- [Nel Noddings](https://es.wikipedia.org/wiki/Nel_Noddings): Filósofa estadounidense.
+
 ## Cómo se ve en mí
 
 Es uno de los instintos más viejos que tengo como padre. Cuando algo amenaza la estabilidad de mi familia, lo primero que hago es buscar cómo cubrirlo, aunque me cueste más de lo que me toca. Pero no creo que proveer sea solo dinero. Cocinar la cena es proveer. Estar presente es proveer.

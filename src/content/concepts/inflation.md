@@ -13,6 +13,11 @@ In Carl Jung's psychology, inflation is what happens when a person is so taken o
 
 It feels like insight or destiny from the inside. From the outside, it looks like grandiosity.
 
+### Who's who
+
+- [Carl Jung](https://en.wikipedia.org/wiki/Carl_Jung): Swiss psychiatrist and psychotherapist (1875–1961).
+- [Alasdair MacIntyre](https://en.wikipedia.org/wiki/Alasdair_MacIntyre): Scottish-American philosopher (1929–2025).
+
 ## How it shows up for me
 
 I've had moments after a big realization where I felt like I'd figured out everything. That's my warning sign now. Real insight tends to make me quieter and more ordinary. Inflation makes me want a podium.

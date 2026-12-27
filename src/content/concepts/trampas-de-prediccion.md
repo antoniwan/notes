@@ -11,6 +11,10 @@ origin: 'Benjamin Graham, El inversor inteligente (1949), vía las notas de Noah
 
 Benjamin Graham advertía que la mayoría de los inversionistas saben que las predicciones diarias del mercado no valen nada, y aun así se las toman en serio, asumiendo que un profesional tiene que saber más que ellos. El hábito convierte poco a poco a los inversionistas cuidadosos en especuladores. En un mercado alcista largo, cuando es fácil hacer dinero nadando con la corriente, la gente suelta lo fundamental por la emoción de "ganarle al mercado", olvidando que ellos mismos son el mercado.
 
+### Quién es quién
+
+- [Benjamin Graham](https://es.wikipedia.org/wiki/Benjamin_Graham): Economista estadounidense.
+
 ## Cómo se ve en mí
 
 Me he sentido tentado, sobre todo cuando parecía que todo el mundo a mi alrededor se estaba haciendo rico. Lo que me protege es aburrido: un fondo de emergencia, aportaciones regulares, y no mirar.

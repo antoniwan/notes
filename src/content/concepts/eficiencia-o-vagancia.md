@@ -12,6 +12,10 @@ Una prueba sencilla. La **eficiencia** es quitar pasos que no añaden valor. La 
 
 La vagancia muchas veces parece eficiencia por un tiempo. Es solo vagancia a la que todavía no le han pasado la factura.
 
+### Quién es quién
+
+- [Larry Wall](https://es.wikipedia.org/wiki/Larry_Wall): Programador y escritor estadounidense.
+
 ## La vagancia buena
 
 La vagancia tiene mala fama, pero cierto tipo es un método: negarse a hacer la misma cosa tediosa dos veces. Sus herramientas son automatizar procesos, volver a aprender lo fundamental, planificar y ejecutar con cuidado, y volverte experto en las partes más difíciles para que dejen de serlo.

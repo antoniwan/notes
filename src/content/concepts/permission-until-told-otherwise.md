@@ -14,6 +14,10 @@ The difference in speed can be huge, because often the permission already arrive
 
 Grace Hopper put it this way: it's easier to ask forgiveness than to get permission.
 
+### Who's who
+
+- [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper): U.S. naval officer and computer scientist (1906–1992).
+
 ## How it shows up for me
 
 This is how I work, and it has served me well. It also has edges I'm careful with: it fits reversible work, and it's wrong for anything that can't be undone or that belongs to someone else. I've never tested whether it can be taught.

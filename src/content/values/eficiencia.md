@@ -18,6 +18,10 @@ Aristóteles separó el hacer, que busca un producto, del actuar, que vale por s
 
 ¿Qué estás optimizando ahora mismo que nunca fue hecho para terminarse rápido?
 
+### Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
+
 ## Cómo se ve en mí
 
 Soy bueno en eso, quizás demasiado. Por años pensé que la eficiencia también tenía su lugar en construir y cuidar relaciones, y parte de los regueretes que formé vinieron de ahí mismo. Bien equivocado. Me tomó hasta los 39 aprender que con la gente, la calidez le gana a la eficiencia. Peinar a mi hija "eficientemente" era perderme el propósito completo. Así que la pregunta que me hago ahora es en qué escenario estoy antes de optimizar nada. En el escritorio, eficiencia. Con la gente que quiero, calidez.

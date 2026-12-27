@@ -15,6 +15,10 @@ The name comes from Patrick Hamilton's 1938 play _Gas Light_ and the 1944 film _
 
 The word has spread fast, and some clinicians worry it's now used for ordinary disagreement. Remembering something differently isn't gaslighting. A sustained effort to make someone distrust their own mind is.
 
+### Who's who
+
+- [Patrick Hamilton](<https://en.wikipedia.org/wiki/Patrick_Hamilton_(writer)>): English playwright and novelist (1904–1962).
+
 ## How it shows up for me
 
 I try to save this word for what it means. When I'm hurt, it's tempting to use the heaviest word I know. Most of the time, what happened between me and someone else was two honest memories that don't match.

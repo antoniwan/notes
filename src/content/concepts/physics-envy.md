@@ -13,6 +13,11 @@ Charlie Munger warned against "physics envy": the temptation to squeeze complex 
 
 Munger's balance is to borrow the hard sciences' rigor, especially about cause and effect, while respecting how tangled these systems really are. False precision leads to false confidence, and false confidence leads to expensive mistakes.
 
+### Who's who
+
+- [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger): American businessman (1924–2023).
+- [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein): German-born theoretical physicist (1879–1955).
+
 ## How it shows up for me
 
 I love a good spreadsheet, so I'm vulnerable to this. When a model of my budget or my week looks too clean, I assume something important got left out.

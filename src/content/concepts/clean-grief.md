@@ -14,6 +14,10 @@ It isn't smaller grief. It's often bigger, because nothing is getting in the way
 
 The Buddha's parable of the second arrow makes the same split: the first arrow is the pain, the second is what we add to it.
 
+### Who's who
+
+- [The Buddha](https://en.wikipedia.org/wiki/The_Buddha): Founder of Buddhism.
+
 ## How it shows up for me
 
 My instinct is to turn sadness into a project: fix something, blame something, plan something. Clean grief is when I let myself just be sad, and it passes more honestly that way.

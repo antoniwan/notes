@@ -17,6 +17,11 @@ La regla 50/30/20 divide el ingreso neto, lo que queda después de impuestos, en
 
 Elizabeth Warren y su hija Amelia Warren Tyagi la hicieron popular en _All Your Worth_ (2005). Se debate si la inventaron; lo que es seguro es que la popularizaron.
 
+### Quién es quién
+
+- [Elizabeth Warren](https://es.wikipedia.org/wiki/Elizabeth_Warren): Política estadounidense, senadora por Massachusetts.
+- [Amelia Warren Tyagi](https://en.wikipedia.org/wiki/Amelia_Warren_Tyagi): Consultora de negocios estadounidense (nacida en 1971).
+
 ## Cómo se ve en mí
 
 Me gusta como primer mapa, no como ley. En un año caro, las necesidades se comen más de la mitad, y eso también es información: me dice dónde está la presión antes de que empiece a culparme.

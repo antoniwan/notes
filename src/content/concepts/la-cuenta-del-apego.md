@@ -14,6 +14,11 @@ La idea es conexión al por mayor para evitar conflicto al detal. Un nene que tu
 
 Stephen Covey le llamó la cuenta bancaria emocional en _Los 7 hábitos de la gente altamente efectiva_ (1989), y las investigaciones de John Gottman sobre responder a los pequeños llamados de atención apuntan a lo mismo.
 
+### Quién es quién
+
+- [Stephen Covey](https://es.wikipedia.org/wiki/Stephen_Covey): Profesor, autor y empresario estadounidense.
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
+
 ## Cómo se ve en mí
 
 Cuando me salto los depósitos, lo pago después en rabietas y negociaciones. Cuando los hago, la casa está más tranquila y yo también. Cuesta una hora al día y me ahorra más que eso.

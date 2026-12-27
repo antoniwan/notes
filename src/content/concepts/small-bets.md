@@ -13,6 +13,10 @@ After Enron collapsed and 9/11 nearly sank his airline, Richard Branson built Vi
 
 Small bets let you learn cheaply, survive the ones that fail, and double down on the ones that work.
 
+### Who's who
+
+- [Richard Branson](https://en.wikipedia.org/wiki/Richard_Branson): English business magnate (born 1950).
+
 ## How it shows up for me
 
 This site is a small bet. So are most of my side projects. None of them can sink me, and every one of them teaches me something.

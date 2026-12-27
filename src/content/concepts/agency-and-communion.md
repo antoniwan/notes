@@ -13,6 +13,10 @@ Psychologist David Bakan described two modes of existence. **Agency** is the ind
 
 Bakan warned that agency without communion is destructive. Later researchers found the same thing in people: unmitigated agency, or unmitigated communion, both cost something.
 
+### Who's who
+
+- [David Bakan](https://en.wikipedia.org/wiki/David_Bakan): American psychologist (1921–2004).
+
 ## How it shows up for me
 
 It gave me words for something in my own values. A lot of mine lean toward agency: efficiency, autonomy, precision. The ones I find hardest, like intimacy, are about communion. I don't think I need fewer agentic values. I need the other side strong enough to balance them.

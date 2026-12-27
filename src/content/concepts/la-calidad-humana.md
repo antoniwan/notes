@@ -14,6 +14,10 @@ Es lo que de verdad quiero saber de alguien, y lo que un résumé nunca te dice.
 
 Platón hizo la misma pregunta con el anillo de Giges en la _República_: ¿qué harías si nadie pudiera verte nunca?
 
+### Quién es quién
+
+- [Platón](https://es.wikipedia.org/wiki/Plat%C3%B3n): Filósofo griego clásico.
+
 ## Cómo se ve en mí
 
 Así lo pregunto yo: "¿Eres de Cornell? Ah, ok, pero háblame de tu calidad humana, de cómo tratas al débil y al indefenso. Háblame de tus valores. Dime cómo vives tu vida cuando nadie te está mirando." Me hago la misma pregunta a mí, y no siempre me gusta la respuesta.

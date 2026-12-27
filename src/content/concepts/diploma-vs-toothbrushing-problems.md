@@ -13,6 +13,10 @@ Adam Mastroianni splits problems in two. **Diploma problems** you solve once and
 
 He found that feeling well was a toothbrushing problem. Progress came when he stopped looking for the fix that would work forever and accepted the daily practice. Resenting it doesn't make it easier; it just means you haven't accepted what kind of problem it is.
 
+### Who's who
+
+- **Adam Mastroianni**: American psychologist and writer.
+
 ## How it shows up for me
 
 Most of what matters to me is toothbrushing: fitness, money, my temper, my relationships, this site. I still catch myself hunting for the diploma version, the one system that will finally solve it. Then I go brush my teeth.

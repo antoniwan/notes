@@ -15,6 +15,12 @@ Se puede medir de tres maneras: pruebas de habilidad que evalúan tus respuestas
 
 Una idea relacionada que me sirve es la soberanía emocional: sentir tus emociones por completo sin que te controlen, con suficiente espacio para escoger una respuesta en vez de reaccionar en automático.
 
+### Quién es quién
+
+- [Peter Salovey](https://es.wikipedia.org/wiki/Peter_Salovey): Psicólogo Americano.
+- [John D. Mayer](https://es.wikipedia.org/wiki/John_D._Mayer): Psicólogo estadounidense.
+- [Daniel Goleman](https://es.wikipedia.org/wiki/Daniel_Goleman): Autor y periodista científico estadounidense (nacido en 1946).
+
 ## Cómo se ve en mí
 
 Soy fuerte percibiendo emociones y más débil manejando las mías en el momento. Saber en qué rama estoy flojo hizo el trabajo específico en vez de vago.

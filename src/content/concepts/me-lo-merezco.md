@@ -12,6 +12,10 @@ revised: 2026-12-26
 
 Los psicólogos le llaman autolicencia (Uzma Khan y Ravi Dhar, 2006): usar el buen comportamiento de antes como permiso para el próximo gusto.
 
+### Quién es quién
+
+- [Ravi Dhar](https://en.wikipedia.org/wiki/Ravi_Dhar): Científico conductual estadounidense.
+
 ## Cómo se ve en mí
 
 Digo mucho "me merezco un rato solo". La necesidad de estar solo está bien; soy introvertido y la necesito. En lo que estoy trabajando es en tomarlo porque lo necesito, no porque me lo gané.

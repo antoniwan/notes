@@ -12,6 +12,10 @@ The sheep machine is a name for the systems that process humans like livestock w
 
 George Ritzer called it McDonaldization (1993): efficiency, calculability, predictability and control, applied to people.
 
+### Who's who
+
+- [George Ritzer](https://en.wikipedia.org/wiki/George_Ritzer): American sociologist (born 1940).
+
 ## How it shows up for me
 
 I named it after a multi-hour line at a theme park, surrounded by people who had paid extra to wait slightly less. Including me. It made me laugh, and then it made me look at how many of my days are built the same way.

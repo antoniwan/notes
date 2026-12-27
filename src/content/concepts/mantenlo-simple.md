@@ -13,6 +13,12 @@ Si quieres tener razón más a menudo, quita las suposiciones que no hacen falta
 
 La falacia de la conjunción de Amos Tversky y Daniel Kahneman muestra por qué. En su ejemplo más conocido, la gente lee sobre Linda, una activista brillante, y cree que "cajera de banco y feminista" es más probable que solo "cajera de banco". La historia detallada se siente más real, pero dos cosas juntas nunca pueden ser más probables que una sola. Mantenlo simple, como le decía el ingeniero Kelly Johnson a su equipo en Lockheed.
 
+### Quién es quién
+
+- [Amos Tversky](https://es.wikipedia.org/wiki/Amos_Tversky): Psicólogo israelí.
+- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
+- [Kelly Johnson](<https://es.wikipedia.org/wiki/Kelly_Johnson_(ingeniero)>): Ingeniero Aeronáutico.
+
 ## Cómo se ve en mí
 
 En el software, cada dependencia es un error futuro. En la vida, cada "y entonces seguro van a..." es una historia que me estoy contando. Trato de cortar las dos.

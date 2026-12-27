@@ -13,6 +13,11 @@ John Cleese says creativity needs an "oasis of quiet": a protected space with cl
 
 Richard Hamming did something similar for years, reserving Friday afternoons for "great thoughts" about where computing was going. He said it was well worth 10% of his time, because otherwise you stay immersed in the sea of detail, like a drunken sailor whose random steps cancel each other out.
 
+### Who's who
+
+- [John Cleese](https://en.wikipedia.org/wiki/John_Cleese): English comedian and actor (born 1939).
+- [Richard Hamming](https://en.wikipedia.org/wiki/Richard_Hamming): American mathematician and information theorist (1915–1998).
+
 ## How it shows up for me
 
 My oasis is early morning, before anyone else is awake. When I skip it for a week, I can feel my work getting reactive.

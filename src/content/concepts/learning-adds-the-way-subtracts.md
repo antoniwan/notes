@@ -13,6 +13,10 @@ Chapter 48 of the Tao Te Ching describes two operations. In the pursuit of learn
 
 Both are useful. They're just not the same work.
 
+### Who's who
+
+- [Laozi](https://en.wikipedia.org/wiki/Laozi): Semi-legendary Chinese philosopher, founder of Taoism.
+
 ## How it shows up for me
 
 I'm very good at the first operation and clumsy at the second. My notes, my tools, my systems: always adding. The Field Guide is partly an exercise in subtraction, keeping only what helps.

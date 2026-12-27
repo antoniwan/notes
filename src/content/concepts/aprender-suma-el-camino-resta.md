@@ -13,6 +13,10 @@ El capítulo 48 del Tao Te Ching describe dos operaciones. En la búsqueda del a
 
 Las dos sirven. Solo que no son el mismo trabajo.
 
+### Quién es quién
+
+- [Lao-Tse](https://es.wikipedia.org/wiki/Lao-Tse): Figura china semilegendaria, atribuido al siglo VI, considerado autor del Tao Te Ching y fundador del taoísmo.
+
 ## Cómo se ve en mí
 
 Soy muy bueno en la primera operación y torpe en la segunda. Mis notas, mis herramientas, mis sistemas: siempre añadiendo. La Guía de campo es en parte un ejercicio de resta, quedarme solo con lo que ayuda.

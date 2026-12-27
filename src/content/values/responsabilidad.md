@@ -18,6 +18,10 @@ Una pregunta que corta para los dos lados: ¿qué estás cargando que no es tuyo
 
 _El principio de responsabilidad_ de Hans Jonas (1979) defiende una responsabilidad que mira hacia adelante, a lo que van a causar nuestros actos.
 
+### Quién es quién
+
+- [Hans Jonas](https://es.wikipedia.org/wiki/Hans_Jonas): Filósofo alemán.
+
 ## Cómo se ve en mí
 
 Como padre, mucho de esto es dinero y tiempo: asegurarme de que la gente que quiero esté cubierta, aunque me cueste. A los 40 también significa cosas como hacer el testamento, que lo digo jajajeando pero lo tomo en serio. Donde me tengo que vigilar es en la línea entre responsabilidad y control. Echarme todo encima no es responsable. Es solo pesado.

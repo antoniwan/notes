@@ -13,6 +13,10 @@ El ritmo y el momento importan tanto como el plan. Después de que eligieron a F
 
 Lo que haces importa. Cómo y cuándo lo haces puede importar igual.
 
+### Quién es quién
+
+- [Franklin D. Roosevelt](https://es.wikipedia.org/wiki/Franklin_D._Roosevelt): 32.º presidente de los Estados Unidos.
+
 ## Cómo se ve en mí
 
 En el trabajo aprendí que la misma propuesta puede fracasar un viernes y pasar un martes. En la casa, la conversación correcta en el momento equivocado es la conversación equivocada.

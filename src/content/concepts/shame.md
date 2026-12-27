@@ -14,6 +14,10 @@ Healthy shame can work like a moral compass, a signal that you crossed your own 
 
 The psychologist Helen Block Lewis drew the classic line in 1971: guilt is about what you did, shame is about who you are.
 
+### Who's who
+
+- [Helen Block Lewis](https://en.wikipedia.org/wiki/Helen_Block_Lewis): American psychiatrist (1913–1987).
+
 ## How it shows up for me
 
 When I turn a mistake into a verdict on my whole self, I've crossed from guilt into shame. The fix that works for me is going back to the specific act: what did I do, and what can I do about it now?

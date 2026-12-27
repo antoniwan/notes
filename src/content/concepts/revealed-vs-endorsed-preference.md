@@ -15,6 +15,10 @@ The main defense of engagement optimization treats revealed preference as what p
 
 The economist Paul Samuelson introduced revealed preference in 1938: what people choose says what they want, whatever they say.
 
+### Who's who
+
+- [Paul Samuelson](https://en.wikipedia.org/wiki/Paul_Samuelson): American economist and Nobel laureate (1915–2009).
+
 ## How it shows up for me
 
 I try to design my phone for the morning version of me, not the 1 a.m. version. That means fewer apps, more friction, and trusting the person who thought about it over the person who's tired.

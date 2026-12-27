@@ -18,6 +18,11 @@ Empathy here isn't surrender. It's protection, frugality for the soul. You don't
 
 Psychologists call the opposite habit the fundamental attribution error (Lee Ross, 1977): reading other people's bad moments as their character. David Foster Wallace's "This Is Water" (2005) is the best-known argument for choosing the generous reading.
 
+### Who's who
+
+- [Lee Ross](https://en.wikipedia.org/wiki/Lee_Ross): American academic (1942–2021).
+- [David Foster Wallace](https://en.wikipedia.org/wiki/David_Foster_Wallace): American writer (1962–2008).
+
 ## How it shows up for me
 
 I use it in traffic, in comment sections and in grocery lines. "I don't know their story" ends the movie in my head before it costs me the afternoon.

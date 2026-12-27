@@ -14,6 +14,10 @@ I think it predicts current harm better than speculation about capability, becau
 
 Frank Pasquale's _The Black Box Society_ (2015) is the standard book on systems that decide without showing their reasons.
 
+### Who's who
+
+- [Frank Pasquale](https://en.wikipedia.org/wiki/Frank_Pasquale): American legal scholar.
+
 ## How it shows up for me
 
 I work with these systems every day, and I like them. That's exactly why I want the boring questions answered first. Who can see why it decided that? What happens when it's wrong? Who is responsible?

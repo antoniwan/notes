@@ -13,6 +13,11 @@ El autoritarismo competitivo es un régimen híbrido entre una democracia comple
 
 Puede salir de una dictadura que colapsó, o de una democracia que se va pudriendo despacio.
 
+### Quién es quién
+
+- [Steven Levitsky](https://es.wikipedia.org/wiki/Steven_Levitsky): Politólogo estadounidense.
+- **Lucan Way**: Politólogo de la Universidad de Toronto.
+
 ## Cómo se ve en mí
 
 Me dio una palabra para algo que no sabía cómo decir: que algo puede seguir pareciendo una democracia y no serlo del todo. Trato de mirar a los árbitros, no solo la pizarra.

@@ -13,6 +13,10 @@ _Logos_ es griego para "palabra," pero para Heráclito significaba mucho más: e
 
 Los estoicos construyeron su física sobre esa idea, y más tarde el Evangelio de Juan abrió con ella: "En el principio era el Verbo."
 
+### Quién es quién
+
+- [Heráclito](https://es.wikipedia.org/wiki/Her%C3%A1clito): Filósofo griego.
+
 ## Cómo se ve en mí
 
 Soy ateo, y la idea igual me conmueve: que hay un orden en las cosas que puedes encontrar si prestas atención. Una vez pregunté, medio en broma, "¿Soy logos ahora?" No. Pero sí le puedo prestar atención.

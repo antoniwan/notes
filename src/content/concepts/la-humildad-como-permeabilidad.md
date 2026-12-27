@@ -14,6 +14,10 @@ Una persona humilde puede tener confianza y aun así dejarse mover. Una persona 
 
 Iris Murdoch definió la humildad como "respeto desinteresado por la realidad" (_La soberanía del bien_).
 
+### Quién es quién
+
+- [Iris Murdoch](https://es.wikipedia.org/wiki/Iris_Murdoch): Escritora y ensayista británica.
+
 ## Cómo se ve en mí
 
 Los días en que me siento más seguro de mí son los días en que menos aprendo. Cuando noto que ya nada me sorprende, esa es mi señal para ir a buscar a alguien que sepa más que yo.

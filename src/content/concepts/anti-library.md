@@ -13,6 +13,11 @@ A good library is mostly books you haven't read. Nassim Taleb calls it the anti-
 
 When someone walks into your house and asks "have you read all of these?", they're showing they misunderstand how knowledge works.
 
+### Who's who
+
+- [Nassim Nicholas Taleb](https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb): Lebanese-American author (born 1960).
+- [Umberto Eco](https://en.wikipedia.org/wiki/Umberto_Eco): Italian semiotician, philosopher and writer (1932–2016).
+
 ## How it shows up for me
 
 It took a weight off me. I used to feel guilty about unread books, saved articles and half-finished courses. Now I treat them as a pantry, not a debt.

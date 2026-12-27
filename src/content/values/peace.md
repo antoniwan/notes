@@ -18,6 +18,10 @@ Next time things get quiet, notice how long it takes before you reach for someth
 
 Blaise Pascal, the 17th-century French mathematician and philosopher, wrote that our troubles come from not being able to sit quietly in a room alone. Researchers tested it in [a 2014 study published in _Science_](https://doi.org/10.1126/science.1250830): left alone with their thoughts for fifteen minutes, two out of three men and one in four women gave themselves at least one mild electric shock rather than just sit there.
 
+### Who's who
+
+- [Blaise Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal): French polymath (1623–1662).
+
 ## How it shows up for me
 
 For me, peace is less a value I pursue and more a state I'm learning to tolerate without filling it. That sounds strange, but it's honest. When things finally get quiet, my first instinct is to start a project, open a laptop, or find a problem. Learning to sit in the quiet, and let it be enough, is the practice.

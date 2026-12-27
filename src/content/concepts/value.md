@@ -13,6 +13,10 @@ In ethics and the social sciences, value is the degree of importance of somethin
 
 The psychologist Shalom Schwartz defines values as "conceptions of the desirable" that guide how people choose and judge.
 
+### Who's who
+
+- [Shalom H. Schwartz](https://en.wikipedia.org/wiki/Shalom_H._Schwartz): Israeli psychologist (born 1936).
+
 ## How it shows up for me
 
 Asking what value really means sent me down the path that became the Values shelf in this notebook. Writing mine down made them something I could check my days against, instead of something I just felt.

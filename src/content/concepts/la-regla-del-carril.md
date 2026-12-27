@@ -12,6 +12,10 @@ Una regla para trabajar con IA: ella hace la infraestructura, mover, organizar, 
 
 Joan Didion lo dijo claro en "Why I Write" (1976): "Escribo solamente para descubrir lo que estoy pensando."
 
+### Quién es quién
+
+- [Joan Didion](https://es.wikipedia.org/wiki/Joan_Didion): Novelista, periodista y guionista estadounidense.
+
 ## Cómo se ve en mí
 
 Dos ajustes. Dictar cuenta como mis propias palabras: el resultado es el mismo, mis ideas en papel, con honestidad. Y un pulido ligero está bien en material sencillo. Si estoy explicando que una bola es roja, no me molesta que lo suavicen un poco.

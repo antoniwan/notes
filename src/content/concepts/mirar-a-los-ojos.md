@@ -12,6 +12,10 @@ Mirar a los ojos es una de las formas más sencillas de presencia. Dice: estoy a
 
 El filósofo Emmanuel Levinas puso el rostro del otro al principio mismo de la ética: ver una cara ya es que te pidan algo.
 
+### Quién es quién
+
+- [Emmanuel Lévinas](https://es.wikipedia.org/wiki/Emmanuel_L%C3%A9vinas): Filósofo y escritor francés.
+
 ## Cómo se ve en mí
 
 Mi mamá me enseñó a mirar a la gente a los ojos cuando me habla. Me tomó años entender que me estaba enseñando dignidad: cuando miro a alguien a los ojos, veo a una persona.

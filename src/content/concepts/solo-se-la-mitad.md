@@ -12,6 +12,11 @@ Una suposición permanente: lo que creo que entiendo, solo sé la mitad. Siempre
 
 Sócrates decía que su única sabiduría era saber lo que no sabía, y el "lo que ves es todo lo que hay" de Daniel Kahneman le pone nombre a la trampa del otro lado.
 
+### Quién es quién
+
+- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
+- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
+
 ## Cómo se ve en mí
 
 Me hace mejor en las discusiones, en el trabajo y en la casa. "Solo sé la mitad" le abre la puerta a la mitad de la otra persona.

@@ -14,6 +14,10 @@ It's harsh when you aim it at other people. It's useful when you aim it at yours
 
 Heidegger called this mode _das Man_, "the They" (_Being and Time_, 1927): living the way "one" does things instead of choosing.
 
+### Who's who
+
+- [Martin Heidegger](https://en.wikipedia.org/wiki/Martin_Heidegger): German philosopher (1889–1976).
+
 ## How it shows up for me
 
 For a while I had stood by like a lifeless NPC, fumbling through a river of bland decisions and reactions, floating in what I felt was inertia and complacency. NPCs go around scripted and inconsequential. I was done with that and got the help I needed.
