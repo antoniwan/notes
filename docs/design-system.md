@@ -56,6 +56,7 @@ The guide looks like a pocket reference, not a blog.
 
 - **No horizontal rules and no boxes** on shelves or entries. Space and type do the separating.
 - Gold accent (see Color), serif tabs (Concepts, Values, Beliefs), italic serif subtitles.
+- The index cover carries a kraft paper "beta" tag on its elastic band while the guide is in beta (`FIELD_GUIDE_COPY.tag`).
 - The Concepts shelf has a gold A–Z thumb index; on phones it scrolls instead of losing letters.
 - Entry structure and writing rules: [field-guide.md](./field-guide.md).
 

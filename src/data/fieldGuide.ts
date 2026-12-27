@@ -29,6 +29,8 @@ export const FIELD_GUIDE_COPY: Record<
     title: string;
     /** What the notebook on the index cover says. */
     cover: [string, string];
+    /** The paper tag tied to the cover's band while the guide is in beta. */
+    tag: { label: string; note: string; spoken: string };
     description: string;
     revised: string;
     origin: string;
@@ -48,6 +50,7 @@ export const FIELD_GUIDE_COPY: Record<
   en: {
     title: 'Field Guide',
     cover: ['Modern', 'Life'],
+    tag: { label: 'beta', note: 'Still writing', spoken: 'Beta: still being written.' },
     description: 'A pocket dictionary for modern life. Short, plain, no essay required.',
     revised: 'Revised',
     origin: 'From',
@@ -66,6 +69,7 @@ export const FIELD_GUIDE_COPY: Record<
   es: {
     title: 'Guía de campo',
     cover: ['Vida', 'moderna'],
+    tag: { label: 'beta', note: 'Sigo escribiendo', spoken: 'Beta: todavía la estoy escribiendo.' },
     description: 'Un diccionario de bolsillo para la vida moderna. Corto, sencillo, sin ensayos.',
     revised: 'Revisado',
     origin: 'Viene de',
