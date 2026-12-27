@@ -12,7 +12,9 @@ Someone made your week a little easier. Maybe they covered for you, or remembere
 
 Gratitude is noticing what other people do for you, and telling them. The feeling counts for less than the saying. And it matters most with the people you're having a hard time with, because that's when it's least expected.
 
-It can be misused. "Be grateful you have a job" is a way to shut down a fair complaint. Thanks shouldn't replace fairness.
+It can be misused. "Be grateful you have a job" is how a boss shuts down a fair complaint about pay or hours. "At least you have a roof over your head" does the same to a tenant asking for repairs. "Be thankful anyone puts up with you" does it to someone who isn't being treated well. Each time, gratitude is being used to make you stop asking.
+
+The answer isn't to be less grateful. It's to hold both. You can be thankful for the job and still ask for the raise. Gratitude is about what you have. Fairness is about what you're owed. One doesn't cancel the other.
 
 Cicero called gratitude the parent of all the other virtues, and Emmons and McCullough (2003) found that simple gratitude practices raised well-being.
 

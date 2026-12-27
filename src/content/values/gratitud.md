@@ -12,7 +12,9 @@ Alguien te hizo la semana un poco más fácil. Quizás te cubrió, o se acordó 
 
 La gratitud es darte cuenta de lo que otras personas hacen por ti, y decírselo. Sentirla cuenta menos que decirla. Y donde más importa es con la gente con quien las cosas están difíciles, porque es cuando menos se espera.
 
-Se puede usar mal. "Da gracias que tienes trabajo" es una forma de callar una queja justa. Dar las gracias no debe sustituir lo justo.
+Se puede usar mal. "Da gracias que tienes trabajo" es como un jefe calla una queja justa sobre la paga o el horario. "Por lo menos tienes un techo" le hace lo mismo a un inquilino que pide reparaciones. "Da gracias que alguien te aguanta" se lo hace a alguien a quien no están tratando bien. Cada vez, la gratitud se usa para que dejes de pedir.
+
+La solución no es ser menos agradecido. Es sostener las dos cosas. Puedes estar agradecido por el trabajo y aun así pedir el aumento. La gratitud es sobre lo que tienes. Lo justo es sobre lo que te deben. Una no cancela la otra.
 
 Cicerón llamó a la gratitud la madre de todas las demás virtudes, y Emmons y McCullough (2003) encontraron que prácticas sencillas de gratitud subían el bienestar.
 
