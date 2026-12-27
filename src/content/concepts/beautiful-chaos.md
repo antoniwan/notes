@@ -3,14 +3,18 @@ title: 'Beautiful chaos'
 summary: 'Meeting the mess of life with presence instead of trying to manage it out of existence.'
 language: en
 translationGroup: beautiful-chaos
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-Beautiful chaos is a way of meeting disorder as it is. Babies, kids, a full house, life in general: they bring chaos that can't be eliminated, only met. The frame says you don't have to control it before you're allowed to be present in it.
+Beautiful chaos is meeting disorder as it is, instead of waiting to manage it out of existence. Some mess can't be eliminated, only met, and you don't have to control it before you're allowed to be present in it.
 
-Jon Kabat-Zinn borrowed Zorba the Greek's "the full catastrophe" for the same idea: embracing the whole of life, mess included (_Full Catastrophe Living_, 1990).
+A newborn. A full house on a holiday. A week at work where nothing goes to plan. The instinct is to fix first and enjoy later. But later keeps moving, and the mess is often where the good part is happening. Presence doesn't have to wait for order.
+
+The mindfulness teacher Jon Kabat-Zinn borrowed Zorba the Greek's "the full catastrophe" for the same idea: embracing the whole of life, mess included (_Full Catastrophe Living_, 1990).
+
+What are you waiting to get under control before you let yourself enjoy it?
 
 ## How it shows up for me
 

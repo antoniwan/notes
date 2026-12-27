@@ -3,12 +3,14 @@ title: 'Liderazgo de guerrero'
 summary: 'Un código pequeño para dirigir con fuerza y con cariño a la vez.'
 language: es
 translationGroup: warrior-leadership
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-Un grupo de principios para dirigir con fuerza y amor juntos:
+El liderazgo de guerrero trata la fuerza y el amor como una sola práctica: actuar con decisión, decir la verdad, poner límites firmes, y hacerlo sin odio ni desprecio.
+
+Mucha gente piensa que tiene que escoger. O eres bueno y te pasan por encima, o eres firme y te vuelves frío. Y entonces van de un lado al otro. Esto es un código personal pequeño, no una escuela de pensamiento, para sostener las dos cosas:
 
 - **Misericordia por la espada:** exponer las ilusiones y la debilidad con acción firme, sin odio ni crueldad.
 - **Lealtad a la verdad, no a la comodidad:** decir y vivir la verdad aunque cause incomodidad pasajera.
@@ -16,6 +18,8 @@ Un grupo de principios para dirigir con fuerza y amor juntos:
 - **Golpea sin odio:** actuar con decisión cuando hace falta, sin dejar que el coraje corrompa el acto.
 - **Corta sin arrepentirte:** confiar en que los límites duros, aun los dolorosos, pueden ser un acto de amor.
 - **Deja la puerta abierta, sigue caminando:** la compasión es dejar que otros te encuentren cuando estén listos; la disciplina es no quedarte esperándolos.
+
+Después de tu última decisión difícil, pregúntate dos cosas: ¿había desprecio en ella, y dejaste la puerta abierta?
 
 ## Cómo se ve en mí
 

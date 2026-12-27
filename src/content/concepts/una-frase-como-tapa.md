@@ -3,14 +3,16 @@ title: 'Una frase como tapa'
 summary: 'Algunas frases no consuelan. Son una tapa que le ponemos a lo que alguien siente para no tener que hacer todo el trabajo.'
 language: es
 translationGroup: a-phrase-as-a-lid
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-Una frase es a lo que recurres cuando, en el fondo, no quieres hacer todo el trabajo. Las familias heredan oracioncitas que se usan para todo y que terminan un momento en vez de atenderlo. Las mismas palabras pueden ser un regalo o una tapa, según por qué las dices.
+Una tapa es una frase de consuelo que se usa para cerrar lo que alguien siente en vez de atenderlo. Las mismas palabras pueden ser un regalo o una tapa. Lo que decide es por qué las dices: por la otra persona, o por tu propio alivio.
 
-John Gottman le llama a esto descartar la emoción, lo contrario de acompañarla, en _Raising an Emotionally Intelligent Child_ (1997).
+Toda familia tiene unas cuantas. "Eso no es nada". "No llores". "Ya se te pasa". Se heredan y se usan para todo, casi siempre con cariño. Pero una frase también es a lo que recurres cuando, en el fondo, no quieres hacer todo el trabajo: quedarte, escuchar y dejar que el sentimiento siga su curso.
+
+El psicólogo John Gottman le llama a esto descartar la emoción, lo contrario de acompañarla, en _Raising an Emotionally Intelligent Child_ (1997).
 
 ## Cómo se ve en mí
 
@@ -20,7 +22,7 @@ Ninguna frase mejor lo arregla. Una frase nunca va a reemplazar sentarte en el p
 
 ## Prueba esto
 
-Fíjate qué frase usas. Luego fíjate qué te estabas saltando cuando la usaste.
+Fíjate qué frase usas. Luego fíjate qué te estabas saltando cuando la usaste. ¿Lo estabas ayudando a sentirlo, o a que se le pasara?
 
 ## Quién es quién
 

@@ -3,10 +3,14 @@ title: 'Empathy as armor'
 summary: "Empathy doesn't mean agreeing or excusing. It means not letting strangers hijack your brain."
 language: en
 translationGroup: empathy-as-armor
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
+
+Empathy as armor is the habit of remembering, right when you start judging a stranger, that you don't know their story. It doesn't excuse them, and it doesn't mean you agree. It just keeps them from taking your peace.
+
+Someone cuts you off in traffic. Within seconds your brain has written a whole movie: they're selfish, they're reckless, people like that are the problem. The movie keeps playing for an hour, and they never even knew you were there.
 
 Three steps:
 
@@ -16,7 +20,9 @@ Three steps:
 
 Empathy here isn't surrender. It's protection, frugality for the soul. You don't spend your peace on a stranger who cut you off in traffic.
 
-Psychologists call the opposite habit the fundamental attribution error (Lee Ross, 1977): reading other people's bad moments as their character. David Foster Wallace's "This Is Water" (2005) is the best-known argument for choosing the generous reading.
+The psychologist Lee Ross called the opposite habit the fundamental attribution error (1977): reading other people's bad moments as their character. The writer David Foster Wallace's "This Is Water" (2005) is the best-known argument for choosing the generous reading.
+
+Think of the last stranger who ruined your mood. What's one ordinary reason they might have acted that way?
 
 ## How it shows up for me
 

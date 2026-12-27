@@ -3,18 +3,22 @@ title: 'Love, as a test'
 summary: 'Love is the best for each person, without attachment, as objectively as we can get.'
 language: en
 translationGroup: love-as-a-test
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-My own definition: "Love is the best for each individual without attachment. It includes the individual and their health, very objectively, as objectively as we can get."
+Love, used as a test, is wanting what is genuinely best for a person, their health included, without attachment to what you get back, and judging that as objectively as you can.
 
-It's a test more than a feeling. You can check an action against it: is this the best for that person, or the best for my need to be needed?
+Most of us think of love as a feeling. The feeling is real, but on its own it's a poor guide. It can make you rescue someone who needed to struggle, or hold on to someone who needed to go. Used as a test, love is something you can check.
 
-Thomas Aquinas defined love the same way: to will the good of another. Erich Fromm's _The Art of Loving_ (1956) treats it as a practice, not a feeling.
+Take any action and ask: is this the best for that person, or the best for my need to be needed?
+
+The theologian Thomas Aquinas defined love the same way: to will the good of another. The psychologist Erich Fromm's _The Art of Loving_ (1956) treats it as a practice, not a feeling.
 
 ## How it shows up for me
+
+This is my own definition, in my words: "Love is the best for each individual without attachment. It includes the individual and their health, very objectively, as objectively as we can get."
 
 I use it as a measuring stick even for big things. I think love "has to be objective enough to judge scripture." If a teaching can't pass the test of love, I don't think it deserves my obedience.
 

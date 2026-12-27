@@ -3,14 +3,18 @@ title: 'Curar al animal'
 summary: 'Somos animales. La sabiduría no es escapar de eso, sino escoger qué patrones animales alimentar.'
 language: es
 translationGroup: curating-the-animal
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
 
-Mucho de la vida moderna alimenta al animal que consume, hace scroll y compra, y mata de hambre al animal que crea, sintoniza y descansa. La vieja división entre "inteligencia" y "animalidad" no corresponde a cómo funcionan los cuerpos. La jugada no es trascender al animal. Es curarlo, como se cura una colección: escoger qué patrones de mamífero alimentar y a cuáles ponerles límites.
+Curar al animal, como se cura una colección, es aceptar que eres un mamífero y escoger qué patrones de mamífero alimentar: los que crean, sintonizan y descansan, o los que consumen, hacen scroll y compran.
+
+Mucho de la vida moderna alimenta al segundo animal y mata de hambre al primero. El celular a medianoche, la merienda que en verdad no querías, el carrito lleno de cosas que no vas a usar. Ese también es un animal, y hay mucha gente a la que le pagan por alimentarlo. La vieja división entre "inteligencia" y "animalidad" no corresponde a cómo funcionan los cuerpos. La jugada no es trascender al animal. Es curarlo: escoger qué alimentar, y ponerle límites al resto.
 
 La filósofa Mary Midgley argumentó en _Beast and Man_ (1978) que la razón es parte de nuestra naturaleza animal, no su contrario.
+
+¿A qué animal alimentó tu día de hoy?
 
 ## Cómo se ve en mí
 

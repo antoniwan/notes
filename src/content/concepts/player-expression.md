@@ -3,12 +3,16 @@ title: 'Player expression'
 summary: 'How much a game lets you choose your own way to fight, move, look and earn.'
 language: en
 translationGroup: player-expression
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## What it is
 
 Player expression is the depth of a game's systems that lets each player choose how to play: how to fight, how to move across the map, how to look, how to make money. A game with high player expression feels like yours, because two people can play it very differently and both be right.
+
+The idea travels well beyond games. A classroom, a team, a kitchen, a house rule: anything you design either has one right way through it or many. One right way is easier to check. Many right ways is what makes people feel the thing belongs to them.
+
+Think of something you run or built. How many right ways are there to do it?
 
 ## How it shows up for me
 

@@ -3,14 +3,20 @@ title: 'Empieza por la confusión'
 summary: 'Comparte la pregunta con la que estás luchando, no solo la conclusión a la que llegaste.'
 language: es
 translationGroup: lead-with-confusion
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## Qué es
 
+Empezar por la confusión es compartir la pregunta con la que todavía estás luchando, no solo la conclusión a la que llegaste. Invita a la gente a entrar, mientras que una conclusión solo les pide que estén de acuerdo o que discutan.
+
 Cuando ya entendimos algo, tendemos a predicarlo. ¿Y si empezaras por la confusión en vez de por las conclusiones?
 
-En vez de "obviamente, los límites son actos de amor", prueba: "algo raro pasó cuando empecé a poner límites. La gente se acercó, no se alejó. Todavía estoy tratando de entender por qué".
+En vez de "obviamente, los límites son actos de amor", prueba: "algo raro pasó cuando empecé a poner límites. La gente se acercó, no se alejó. Todavía estoy tratando de entender por qué". La primera versión pide un sí o una pelea. La segunda le hace espacio a la otra persona para pensar contigo.
+
+Funciona mucho más allá de escribir. En una reunión, en la mesa, con un nene que no para de preguntar por qué: empieza por lo que te dejó pensando, y la gente se acerca.
+
+La próxima vez que vayas a explicar algo que descubriste, ¿puedes empezar por lo que te confundió?
 
 ## Cómo se ve en mí
 

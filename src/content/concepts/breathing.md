@@ -3,14 +3,18 @@ title: 'Breathing'
 summary: 'Slowing your breath on purpose, to calm down and put your attention on one thing.'
 language: en
 translationGroup: breathing
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-Deliberate, deep breathing: the simplest tool you always have with you. Slowing the breath down on purpose helps your body settle and narrows your attention to one thing at a time.
+Deliberate breathing is slowing your breath on purpose, usually with a longer exhale, to help your body settle and bring your attention back to one thing at a time. It's the simplest calming tool there is, and the only one you can't leave at home.
+
+Breathing runs on autopilot almost all day, and that's fine. What makes it useful is that it's one of the few automatic things you can also take over by hand. When you slow it down, the rest of you tends to slow down with it.
 
 Yoga has worked with breath for centuries as pranayama. A 2023 Stanford study (Balban and colleagues) found that five minutes a day of slow, exhale-heavy breathing lifted mood more than mindfulness meditation did.
+
+Before your next hard conversation, take three breaths where the exhale is longer than the inhale. Then notice whether you answer any differently.
 
 ## How it shows up for me
 

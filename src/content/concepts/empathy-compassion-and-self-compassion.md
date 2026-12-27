@@ -3,18 +3,24 @@ title: 'Empathy, compassion and self-compassion'
 summary: 'Understanding what someone feels, acting to ease it, and doing the same for yourself.'
 language: en
 translationGroup: empathy-compassion-and-self-compassion
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
 **Empathy** is understanding what someone else feels. **Compassion** is acting to ease their suffering. **Self-compassion** is turning that same care toward yourself.
 
-How can I offer compassion to others if I won't use it to dignify myself as a human being?
+Most of us are decent at the first two and terrible at the third. A friend makes a mistake and we know exactly what to say: it happens, you're not a bad person, what do you need? We make the same mistake and the voice in our head says things we'd never say to anyone.
 
-Kristin Neff breaks self-compassion into three parts: kindness to yourself, common humanity and mindfulness. Tania Singer and Olga Klimecki's research shows empathy and compassion run on different circuits (2014).
+The three belong together. Care that never turns inward runs dry, and harshness with yourself tends to leak out onto everyone else.
+
+The psychologist Kristin Neff breaks self-compassion into three parts: kindness to yourself, common humanity and mindfulness. The neuroscientists Tania Singer and Olga Klimecki showed that empathy and compassion run on different circuits (2014).
+
+Next time you get something wrong, ask: how would I talk to a friend who did what I just did?
 
 ## How it shows up for me
+
+How can I offer compassion to others if I won't use it to dignify myself as a human being?
 
 In moments of conflict or agony, I ask myself the questions I'd ask a friend:
 

@@ -3,14 +3,18 @@ title: 'Accountability systems'
 summary: "Ways of keeping your commitments visible against what actually happens, for the days motivation doesn't show up."
 language: en
 translationGroup: accountability-systems
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-Accountability is keeping your values and commitments visible next to what actually happened. Practices, deadlines, public promises and other people can all give you feedback when motivation alone won't carry the work.
+An accountability system is anything that keeps a commitment visible next to what actually happened: a practice, a deadline, a public promise, a person who will ask. It does the work on the days motivation doesn't show up.
 
-Behavioral economists call these commitment devices. The oldest one on record is Odysseus, tied to the mast so he could hear the Sirens and not steer toward them.
+Motivation is a good starter and a bad engine. The promises that live only in your head are the easiest ones to break, because nobody notices when you miss them, not even you. The fix isn't more willpower. It's putting the promise somewhere it can talk back. Some systems make a miss visible, like a written goal or a date on the calendar. Some make it social, like a friend who checks in. Some take the choice away ahead of time.
+
+Behavioral economists call that last kind a commitment device. The oldest one on record is Odysseus, tied to the mast so he could hear the Sirens and not steer toward them.
+
+Name one commitment that lives only in your head right now. Where could it live so that someone, or something, notices when you miss it?
 
 ## How it shows up for me
 

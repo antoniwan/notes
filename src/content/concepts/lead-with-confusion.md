@@ -3,14 +3,20 @@ title: 'Lead with confusion'
 summary: 'Share the question you are wrestling with, not just the conclusion you reached.'
 language: en
 translationGroup: lead-with-confusion
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## What it is
 
+Leading with confusion means sharing the question you're still working on, not just the conclusion you reached. It invites people in, where a conclusion only asks them to agree or argue.
+
 When we've figured something out, we tend to preach it. What if you led with confusion instead of conclusions?
 
-Instead of "obviously, boundaries are acts of love," try: "something weird happened when I started setting boundaries. People got closer, not further away. I'm still trying to figure out why."
+Instead of "obviously, boundaries are acts of love," try: "something weird happened when I started setting boundaries. People got closer, not further away. I'm still trying to figure out why." The first version asks for a yes or a fight. The second makes room for the other person to think with you.
+
+It works well beyond writing. In a meeting, at the dinner table, with a kid who keeps asking why: start with what puzzled you, and people lean in.
+
+Next time you're about to explain something you figured out, can you start with what confused you?
 
 ## How it shows up for me
 

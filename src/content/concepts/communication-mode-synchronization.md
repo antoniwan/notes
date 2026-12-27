@@ -3,18 +3,22 @@ title: 'Communication mode synchronization'
 summary: 'Sometimes communication fails not because of what you said, but because of the speed and mode you said it in.'
 language: en
 translationGroup: communication-mode-synchronization
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## What it is
 
-A lot of miscommunication is a mode mismatch, not a content problem. Three ideas help:
+Communication mode synchronization is matching the pace and mode of a conversation to the person you're talking with, so what you say can actually land. A lot of miscommunication is a mode mismatch, not a content problem.
+
+You've probably been on one side of it. One person goes fast, sure and complete, while the other is still on the first point. At that moment being right stops mattering. Three ideas help:
 
 - **Throughput:** how fast you express things.
 - **Synchronization:** shared pacing, both people at the same place in the conversation.
 - **Latency:** an intentional pause before responding, so what you say actually lands.
 
-Optimizing for throughput, fast and correct and complete, can push alignment down. The intent is precision. The impact is that people feel excluded and unheard.
+Optimizing for throughput, fast and correct and complete, can push alignment down. The intent is precision. The impact is that people feel excluded and unheard. In a conversation, warmth usually does more than efficiency.
+
+Think about your last frustrating conversation. Who was going faster? What would one deliberate pause have changed?
 
 ## How it shows up for me
 
