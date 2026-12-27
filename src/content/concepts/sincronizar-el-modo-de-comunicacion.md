@@ -22,7 +22,7 @@ Piensa en tu última conversación frustrante. ¿Quién iba más rápido? ¿Qué
 
 ## Cómo se ve en mí
 
-Este soy yo. Mi patrón viejo era pensar y contestar de un solo golpe. El nuevo es en secuencia: escuchar, entender, procesar, y luego responder. Es más lento, baja la fricción, y se siente como cariño, que es lo que quería decir desde el principio.
+El que va rápido, seguro y completo soy yo. Mi patrón viejo era pensar y contestar de un solo golpe. El nuevo es en secuencia: escuchar, entender, procesar, y luego responder. Es más lento, baja la fricción, y se siente como cariño, que es lo que quería decir desde el principio.
 
 Parte de esto es calibrar: aprender qué formas de comunicación le llegan de verdad a una persona en particular, versus lo que a mí me sale natural decir.
 

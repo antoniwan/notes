@@ -20,7 +20,7 @@ The fix isn't working slower. It's noticing why you're fast, because relationshi
 
 ## How it shows up for me
 
-This one is mine. That question is the self-test I use, and the rule I keep coming back to is short: slow the reveal, not the work.
+Speed as identity is mine. "Am I doing this for the record, or for the relationship?" is the self-test I use, and the rule I keep coming back to is short: slow the reveal, not the work.
 
 ## Who's who
 

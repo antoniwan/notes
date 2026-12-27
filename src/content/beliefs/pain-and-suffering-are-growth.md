@@ -3,7 +3,7 @@ title: 'Pain and suffering are growth'
 summary: 'Most growth comes through some kind of tearing down and rebuilding, though it is easier to see looking back.'
 language: en
 translationGroup: pain-and-suffering-are-growth
-revised: 2026-12-26
+revised: 2026-12-27
 topic: 'work'
 ---
 
@@ -25,7 +25,7 @@ Nietzsche: "What does not kill me makes me stronger." Tedeschi and Calhoun's res
 
 When something hurts, I try to ask what it's building, not only how to make it stop.
 
-This one needs care, and I'm careful with it. Not all suffering is useful, and nobody should be told their pain is "good for them" while they're in it. I believe it about my own pain, looking back. I try not to preach it at anyone else's.
+This belief needs care, and I'm careful with it. Not all suffering is useful, and nobody should be told their pain is "good for them" while they're in it. I believe it about my own pain, looking back. I try not to preach it at anyone else's.
 
 ## Who's who
 

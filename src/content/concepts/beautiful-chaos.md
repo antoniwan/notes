@@ -18,7 +18,7 @@ What are you waiting to get under control before you let yourself enjoy it?
 
 ## How it shows up for me
 
-The first day home with a newborn taught me this one. Everything was loud and nothing was on schedule, and the moment I stopped trying to fix it, I could actually enjoy holding him. I still reach for control, I just reach a little later now.
+The first day home with a newborn taught me to stop waiting for order. Everything was loud and nothing was on schedule, and the moment I stopped trying to fix it, I could actually enjoy holding him. I still reach for control, I just reach a little later now.
 
 ## Who's who
 

@@ -3,7 +3,7 @@ title: 'La depresión encubierta'
 summary: 'La depresión en los hombres que se ve como coraje, exceso de trabajo y distancia en vez de tristeza visible.'
 language: es
 translationGroup: covert-depression
-revised: 2026-10-27
+revised: 2026-12-27
 origin: "Terrence Real, I Don't Want to Talk About It (1997)"
 ---
 
@@ -15,7 +15,7 @@ Su argumento es que a muchos hombres nunca les enseñaron a llegar a su vida int
 
 ## Cómo se ve en mí
 
-Esta me tocó de cerca. Por años habría dicho que no estaba deprimido, que solo estaba ocupado e irritable. Leer a Real me hizo preguntarme de qué me estaba protegiendo tanto ajetreo.
+Leer sobre la depresión encubierta me tocó de cerca. Por años habría dicho que no estaba deprimido, que solo estaba ocupado e irritable. Leer a Real me hizo preguntarme de qué me estaba protegiendo tanto ajetreo.
 
 ## Quién es quién
 

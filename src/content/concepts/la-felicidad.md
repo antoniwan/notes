@@ -26,7 +26,7 @@ La próxima vez que no te sientas feliz, pregúntate dónde no estás alineado c
 
 Lo de la paz lo resolví un primero de enero, y me parece apropiado. Había pasado años persiguiendo momentos felices y sintiéndome vacío entre uno y otro. Apuntar a la paz hizo que el espacio entre los picos fuera vivible.
 
-La trampa para mí es aprobar el destello después, en mi práctica de gratitud de la noche, en vez de recibirlo en el momento. Estoy tratando de cogerlo mientras pasa. Y cuando no estoy feliz, lo primero que reviso ahora es dónde no estoy alineado conmigo. Creo que todo ser humano puede vivir esto. No necesita dinero ni suerte, solo honestidad sobre lo que valoras y el valor de actuar como tal.
+La trampa para mí es aprobar el destello después, en mi práctica de gratitud de la noche, en vez de recibirlo en el momento. Estoy tratando de cogerlo mientras pasa. Y cuando no estoy feliz, lo primero que reviso ahora es dónde no estoy alineado conmigo. Creo que todo ser humano puede vivir este tipo de felicidad. No necesita dinero ni suerte, solo honestidad sobre lo que valoras y el valor de actuar como tal.
 
 ## Quién es quién
 

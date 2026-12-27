@@ -3,7 +3,7 @@ title: 'Planck knowledge vs. chauffeur knowledge'
 summary: 'Real understanding, versus being able to repeat the words.'
 language: en
 translationGroup: planck-knowledge
-revised: 2026-10-27
+revised: 2026-12-27
 origin: "Charlie Munger, USC commencement address (2007), via Noah Zender's notes"
 ---
 
@@ -15,7 +15,7 @@ Charlie Munger told a story, probably apocryphal, about Max Planck touring Germa
 
 ## How it shows up for me
 
-With AI, chauffeur knowledge is cheaper than ever, for me too. My test is whether I can answer the second question without looking anything up. If I can't, I don't really know it yet.
+With AI, chauffeur knowledge is cheaper than ever, for me too. My test is the follow-up question: can I answer the next "but why?" without looking anything up? If I can't, I don't really know it yet.
 
 ## Who's who
 

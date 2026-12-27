@@ -3,7 +3,7 @@ title: 'El dolor y el sufrimiento son crecimiento'
 summary: 'Casi todo crecimiento viene de algún tipo de romperse y reconstruirse, aunque se ve más fácil mirando hacia atrás.'
 language: es
 translationGroup: pain-and-suffering-are-growth
-revised: 2026-12-26
+revised: 2026-12-27
 topic: 'el trabajo'
 ---
 
@@ -25,7 +25,7 @@ Nietzsche: "Lo que no me mata me hace más fuerte". Las investigaciones de Tedes
 
 Cuando algo duele, trato de preguntarme qué está construyendo, no solo cómo hacer que pare.
 
-Esta hay que tratarla con cuidado, y la trato con cuidado. No todo sufrimiento sirve, y a nadie se le debe decir que su dolor "le hace bien" mientras lo está viviendo. Lo creo sobre mi propio dolor, mirando hacia atrás. Trato de no predicarlo sobre el dolor de otros.
+Esta creencia hay que tratarla con cuidado, y la trato con cuidado. No todo sufrimiento sirve, y a nadie se le debe decir que su dolor "le hace bien" mientras lo está viviendo. Lo creo sobre mi propio dolor, mirando hacia atrás. Trato de no predicarlo sobre el dolor de otros.
 
 ## Quién es quién
 

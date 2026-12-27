@@ -10,7 +10,7 @@ revised: 2026-12-27
 
 La personalidad jurídica corporativa tiene dos capas. La aburrida le permite a una compañía firmar contratos, tener propiedad, demandar y ser demandada, que es como funcionan los negocios. La discutida le extiende derechos constitucionales, como la libertad de expresión o de culto, a las corporaciones.
 
-Casi nadie quiere eliminar la primera capa. Una compañía que no puede firmar un contrato no te puede contratar ni alquilar una oficina. Casi toda la pelea es sobre la segunda capa, sobre todo cuando "expresión" incluye gastar dinero en elecciones.
+Casi nadie quiere eliminar la capa aburrida. Una compañía que no puede firmar un contrato no te puede contratar ni alquilar una oficina. Casi toda la pelea es sobre la disputada, sobre todo cuando "expresión" incluye gastar dinero en elecciones.
 
 La idea viene de una nota del relator en _Santa Clara County v. Southern Pacific Railroad_ (1886) y llegó a su forma moderna en _Citizens United v. FEC_ (2010).
 
