@@ -12,10 +12,6 @@ A phrase is what you reach for when you don't want to do the whole thing, really
 
 John Gottman calls this emotion dismissing, as opposed to emotion coaching, in _Raising an Emotionally Intelligent Child_ (1997).
 
-### Who's who
-
-- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
-
 ## How it shows up for me
 
 Mine is _"está bueno, está bueno."_ It can mean: you are enough, right now, at rest, nothing owed. It can also mean: okay, that's enough, please bring whatever you're feeling into a range I can be around. That second one is a lid.
@@ -25,6 +21,10 @@ No better phrase fixes it. A phrase is never going to replace sitting on the flo
 ## Try this
 
 Notice which phrase you reach for. Then notice what you were skipping when you reached for it.
+
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
 
 ## Go next
 

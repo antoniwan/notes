@@ -25,15 +25,15 @@ One afternoon after basketball, a man handing out flyers about Jesus looked me i
 
 Socrates said the unexamined life is not worth living, and Buddhist practice calls the same attention _sati_, mindfulness.
 
-### Who's who
-
-- [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
-
 ## How it shows up for me
 
 It's my test for the gap between what I say I represent and what I actually do. If I say I value kindness, am I being kind right now, to this person, or just reciting it?
 
 I go unconscious all the time. Whole days on autopilot. The point isn't to never do it; it's to notice and come back.
+
+## Who's who
+
+- [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
 
 ## Go next
 

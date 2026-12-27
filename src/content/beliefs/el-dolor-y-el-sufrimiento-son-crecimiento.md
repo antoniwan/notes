@@ -21,17 +21,17 @@ Lo escribí el día que cumplí 40, pero llevaba años dándole vueltas. Mis pal
 
 Nietzsche: "Lo que no me mata me hace más fuerte". Las investigaciones de Tedeschi y Calhoun sobre crecimiento postraumático encontraron que le pasa a mucha gente, aunque no a todos.
 
-### Quién es quién
-
-- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
-- [Richard Tedeschi](https://en.wikipedia.org/wiki/Richard_Tedeschi): Psicólogo estadounidense.
-- **Lawrence G. Calhoun**: Psicólogo estadounidense que estudia el crecimiento postraumático.
-
 ## Cómo se ve en mí
 
 Cuando algo duele, trato de preguntarme qué está construyendo, no solo cómo hacer que pare.
 
 Esta hay que tratarla con cuidado, y la trato con cuidado. No todo sufrimiento sirve, y a nadie se le debe decir que su dolor "le hace bien" mientras lo está viviendo. Lo creo sobre mi propio dolor, mirando hacia atrás. Trato de no predicarlo sobre el dolor de otros.
+
+## Quién es quién
+
+- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
+- [Richard Tedeschi](https://en.wikipedia.org/wiki/Richard_Tedeschi): Psicólogo estadounidense.
+- **Lawrence G. Calhoun**: Psicólogo estadounidense que estudia el crecimiento postraumático.
 
 ## Para seguir
 

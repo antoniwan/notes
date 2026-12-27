@@ -14,13 +14,13 @@ I think "health insurance" should be renamed "health extortion."
 
 Economists call it job lock (Brigitte Madrian, 1994). The tie between jobs and health insurance in the U.S. dates from World War II wage controls, when employers competed with benefits instead of pay.
 
-### Who's who
-
-- [Brigitte C. Madrian](https://en.wikipedia.org/wiki/Brigitte_C._Madrian): American behavioral economist.
-
 ## How it shows up for me
 
 I've timed surgeries around deductibles, the way you'd time a sale. Nobody should have to plan their family's health around a fiscal calendar. I say this with humor because the alternative is rage.
+
+## Who's who
+
+- [Brigitte C. Madrian](https://en.wikipedia.org/wiki/Brigitte_C._Madrian): American behavioral economist.
 
 ## Go next
 

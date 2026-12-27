@@ -13,14 +13,14 @@ _Amor fati_ is Latin for "love of fate." It means seeing everything in your life
 
 The attitude is older than the phrase. Epictetus wrote not to wish for things to happen the way you want, but to want them to happen the way they do.
 
-### Who's who
-
-- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
-- [Epictetus](https://en.wikipedia.org/wiki/Epictetus): Greek Stoic philosopher (c. 50 – c. 135).
-
 ## How it shows up for me
 
 I don't think I love all of it. I think I'm learning to stop arguing with it. Some of the worst things that happened to me are also where the best parts of me came from, and pretending otherwise would be a kind of lie.
+
+## Who's who
+
+- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
+- [Epictetus](https://en.wikipedia.org/wiki/Epictetus): Greek Stoic philosopher (c. 50 – c. 135).
 
 ## Go next
 

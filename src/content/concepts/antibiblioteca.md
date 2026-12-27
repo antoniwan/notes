@@ -13,14 +13,14 @@ Una buena biblioteca es, en su mayoría, libros que no has leído. Nassim Taleb 
 
 Cuando alguien entra a tu casa y pregunta "¿te leíste todos estos?", está mostrando que no entiende cómo funciona el conocimiento.
 
-### Quién es quién
-
-- [Nassim Taleb](https://es.wikipedia.org/wiki/Nassim_Taleb): Ensayista, investigador y financiero libanés.
-- [Umberto Eco](https://es.wikipedia.org/wiki/Umberto_Eco): Escritor y filósofo italiano.
-
 ## Cómo se ve en mí
 
 Me quitó un peso de encima. Antes me sentía culpable por los libros sin leer, los artículos guardados y los cursos a medias. Ahora los trato como una despensa, no como una deuda.
+
+## Quién es quién
+
+- [Nassim Taleb](https://es.wikipedia.org/wiki/Nassim_Taleb): Ensayista, investigador y financiero libanés.
+- [Umberto Eco](https://es.wikipedia.org/wiki/Umberto_Eco): Escritor y filósofo italiano.
 
 ## Para seguir
 

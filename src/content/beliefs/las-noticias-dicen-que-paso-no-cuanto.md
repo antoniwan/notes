@@ -21,16 +21,16 @@ Lo noté escribiendo sobre la violencia y los feeds que la amplifican. Una histo
 
 Tversky y Kahneman le llamaron a la trampa el heurístico de disponibilidad (1973): juzgamos cuán común es algo por lo fácil que nos vienen ejemplos a la mente.
 
-### Quién es quién
-
-- [Amos Tversky](https://es.wikipedia.org/wiki/Amos_Tversky): Psicólogo israelí.
-- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
-
 ## Cómo se ve en mí
 
 Se convirtió en una regla que de verdad me ayuda a mantenerme amable y honesto, especialmente con desconocidos, y especialmente contra mis propios prejuicios. Cuando un titular me da miedo de un grupo de personas, me pregunto: ¿esto me dice que pasó, o me dice cuánto? Casi siempre solo me dice que pasó.
 
 Todavía caigo. Una mala semana de titulares puede cambiar cómo miro a la gente en un estacionamiento antes de que me dé cuenta.
+
+## Quién es quién
+
+- [Amos Tversky](https://es.wikipedia.org/wiki/Amos_Tversky): Psicólogo israelí.
+- [Daniel Kahneman](https://es.wikipedia.org/wiki/Daniel_Kahneman): Psicólogo y economista israelí-estadounidense.
 
 ## Para seguir
 

@@ -14,13 +14,13 @@ La meta no es detener el péndulo. Es acortarlo, para que cada vaivén caiga un 
 
 Aristóteles dio el mismo consejo: para enderezar un palo torcido, dóblalo un rato hacia el otro lado (_Ética a Nicómaco_ II.9).
 
-### Quién es quién
-
-- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
-
 ## Cómo se ve en mí
 
 Yo me mezo bastante. Paso de demasiado intenso a tan cuidadoso que casi ni estoy. Verlo como un péndulo y no como un fracaso me deja ajustar sin botar todo el esfuerzo.
+
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
 
 ## Para seguir
 

@@ -13,15 +13,15 @@ In 1894, physicist Albert Michelson declared that the important laws of physics 
 
 Following Karl Popper, David Deutsch separates **prediction**, conclusions drawn from good explanations, from **prophecy**, claiming to know what can't yet be known. No good explanation can predict the outcome of something that will be significantly shaped by knowledge nobody has created yet.
 
-### Who's who
+## How it shows up for me
+
+Most confident talk about the future of AI, work or my own life is prophecy dressed as prediction. I try to say which one I'm doing.
+
+## Who's who
 
 - [Karl Popper](https://en.wikipedia.org/wiki/Karl_Popper): Austrian–British philosopher of science (1902–1994).
 - [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
 - [Albert A. Michelson](https://en.wikipedia.org/wiki/Albert_A._Michelson): American physicist (1852–1931).
-
-## How it shows up for me
-
-Most confident talk about the future of AI, work or my own life is prophecy dressed as prediction. I try to say which one I'm doing.
 
 ## Go next
 

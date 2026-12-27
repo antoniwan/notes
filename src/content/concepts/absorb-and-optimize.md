@@ -14,15 +14,15 @@ It's different from choosing, openly, to carry a cost for your team. The pattern
 
 Family systems theory has a name for this pair: over-functioning and under-functioning. Harriet Lerner made it popular in _The Dance of Anger_ (1985).
 
-### Who's who
-
-- [Harriet Lerner](https://en.wikipedia.org/wiki/Harriet_Lerner): American psychologist and author.
-
 ## How it shows up for me
 
 I do this a lot, and it looks like competence. At work and at home, I'd rather fix the thing than have the awkward conversation about the thing.
 
 The question I still can't always answer: when is absorbing the right move, and when is it avoidance wearing competence?
+
+## Who's who
+
+- [Harriet Lerner](https://en.wikipedia.org/wiki/Harriet_Lerner): American psychologist and author.
 
 ## Go next
 

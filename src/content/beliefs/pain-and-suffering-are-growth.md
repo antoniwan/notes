@@ -21,17 +21,17 @@ I wrote it down on my 40th birthday, but I'd been circling it for years. My word
 
 Nietzsche: "What does not kill me makes me stronger." Tedeschi and Calhoun's research on post-traumatic growth found that it happens for many people, though not for everyone.
 
-### Who's who
-
-- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
-- [Richard Tedeschi](https://en.wikipedia.org/wiki/Richard_Tedeschi): American psychologist.
-- **Lawrence G. Calhoun**: American psychologist who studies post-traumatic growth.
-
 ## How it shows up for me
 
 When something hurts, I try to ask what it's building, not only how to make it stop.
 
 This one needs care, and I'm careful with it. Not all suffering is useful, and nobody should be told their pain is "good for them" while they're in it. I believe it about my own pain, looking back. I try not to preach it at anyone else's.
+
+## Who's who
+
+- [Friedrich Nietzsche](https://en.wikipedia.org/wiki/Friedrich_Nietzsche): German philosopher (1844–1900).
+- [Richard Tedeschi](https://en.wikipedia.org/wiki/Richard_Tedeschi): American psychologist.
+- **Lawrence G. Calhoun**: American psychologist who studies post-traumatic growth.
 
 ## Go next
 

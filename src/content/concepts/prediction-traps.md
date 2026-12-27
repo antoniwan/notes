@@ -11,13 +11,13 @@ origin: "Benjamin Graham, The Intelligent Investor (1949), via Noah Zender's not
 
 Benjamin Graham warned that most investors know daily market predictions are worthless, and still take them seriously, assuming a professional must know better than they do. The habit slowly turns careful investors into speculators. In a long bull market, when it's easy to make money by swimming with the tide, people drop the fundamentals for the thrill of "beating the market," forgetting that they themselves are the market.
 
-### Who's who
-
-- [Benjamin Graham](https://en.wikipedia.org/wiki/Benjamin_Graham): American financial analyst, investor, and professor (1894–1976).
-
 ## How it shows up for me
 
 I've been tempted, especially when everyone around me seemed to be getting rich. What protects me is boring: an emergency fund, regular contributions, and not checking.
+
+## Who's who
+
+- [Benjamin Graham](https://en.wikipedia.org/wiki/Benjamin_Graham): American financial analyst, investor, and professor (1894–1976).
 
 ## Go next
 

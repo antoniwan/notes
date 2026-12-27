@@ -13,13 +13,13 @@ Por el internet circula una línea: a los ciudadanos romanos nadie les dijo que 
 
 Joseph Tainter da la versión académica: las sociedades complejas necesitan cada vez más energía solo para mantenerse, y cuando ese rendimiento baja, el mantenimiento es lo primero que desaparece en silencio.
 
-### Quién es quién
-
-- [Joseph Tainter](https://en.wikipedia.org/wiki/Joseph_Tainter): Antropólogo e historiador estadounidense (nacido en 1949).
-
 ## Cómo se ve en mí
 
 Lo aplico en pequeño. En una casa, un código, un cuerpo o una relación, el mantenimiento diferido es la alerta temprana. La filtración que siempre vas a arreglar te dice más sobre hacia dónde van las cosas que cualquier plan grande.
+
+## Quién es quién
+
+- [Joseph Tainter](https://en.wikipedia.org/wiki/Joseph_Tainter): Antropólogo e historiador estadounidense (nacido en 1949).
 
 ## Para seguir
 

@@ -21,15 +21,15 @@ Es lo único que mi papá me enseñó, y me lo enseñó bien: sistemas y procedi
 
 Una frase que se le atribuye comúnmente a W. Edwards Deming lo dice: un mal sistema le gana a una buena persona todas las veces.
 
-### Quién es quién
-
-- [William Edwards Deming](https://es.wikipedia.org/wiki/William_Edwards_Deming): Estadístico estadounidense.
-
 ## Cómo se ve en mí
 
 Construyo un sistema para casi todo: la cocina, el dinero, la escritura, la manera en que se hace este sitio. Cuando algo sigue saliendo mal, mi primera pregunta no es "quién falló" sino "cuál es el procedimiento, y dónde se rompe".
 
 El riesgo es que puedo construir un sistema para algo que necesitaba una conversación. No todo en una familia es un proceso.
+
+## Quién es quién
+
+- [William Edwards Deming](https://es.wikipedia.org/wiki/William_Edwards_Deming): Estadístico estadounidense.
 
 ## Para seguir
 

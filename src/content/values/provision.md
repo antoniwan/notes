@@ -18,14 +18,14 @@ Who depends on you, and what do they need from you that isn't money?
 
 Care ethics, in Joan Tronto and Nel Noddings, treats this as moral work: caring about, taking care of, giving care.
 
-### Who's who
-
-- [Joan Tronto](https://en.wikipedia.org/wiki/Joan_Tronto): American political scientist.
-- [Nel Noddings](https://en.wikipedia.org/wiki/Nel_Noddings): American philosopher (1929–2022).
-
 ## How it shows up for me
 
 It's one of the oldest instincts I have as a father. When something threatens my family's footing, my first move is to figure out how to cover it, even if it costs me more than my share. I don't think provision is only money, though. Cooking dinner is provision. Showing up is provision.
+
+## Who's who
+
+- [Joan Tronto](https://en.wikipedia.org/wiki/Joan_Tronto): American political scientist.
+- [Nel Noddings](https://en.wikipedia.org/wiki/Nel_Noddings): American philosopher (1929–2022).
 
 ## Go next
 

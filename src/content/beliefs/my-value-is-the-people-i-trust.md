@@ -23,16 +23,16 @@ I've believed some version of this since my twenties. I once told my mom that my
 
 Mark Granovetter's "The Strength of Weak Ties" (1973) and Robert Putnam's work on social capital both measure what a network is worth.
 
-### Who's who
-
-- [Mark Granovetter](https://en.wikipedia.org/wiki/Mark_Granovetter): American sociologist (born 1943).
-- [Robert D. Putnam](https://en.wikipedia.org/wiki/Robert_D._Putnam): American political scientist (born 1941).
-
 ## How it shows up for me
 
 I choose work by the people more than the work. When I can't do something well, I name someone who can, and I credit them when they do.
 
 I also dread most socializing. Keeping relationships alive takes energy I don't always have, and some good people have drifted away because I didn't reach out.
+
+## Who's who
+
+- [Mark Granovetter](https://en.wikipedia.org/wiki/Mark_Granovetter): American sociologist (born 1943).
+- [Robert D. Putnam](https://en.wikipedia.org/wiki/Robert_D._Putnam): American political scientist (born 1941).
 
 ## Go next
 

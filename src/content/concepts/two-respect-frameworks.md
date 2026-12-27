@@ -14,13 +14,13 @@ Both can be real. The trouble starts when they never get reconciled, and one qui
 
 Cognitive therapy has a tool for this, David Burns's double-standard technique: talk to yourself the way you'd talk to a friend.
 
-### Who's who
-
-- [David D. Burns](https://en.wikipedia.org/wiki/David_D._Burns): American professor of psychiatry.
-
 ## How it shows up for me
 
 I give everyone else the generous standard. I give myself the harsh one, and for me it's mostly about my body: I read body fat as evidence of character. I'd never say that about someone I love. I'm learning to ask why I say it about me.
+
+## Who's who
+
+- [David D. Burns](https://en.wikipedia.org/wiki/David_D._Burns): American professor of psychiatry.
 
 ## Go next
 

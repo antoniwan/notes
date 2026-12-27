@@ -12,15 +12,15 @@ La inteligencia sin dirección es fuego amigo. El intelecto sin empatía es como
 
 Aristóteles separó la astucia, que sirve a cualquier meta, de la sabiduría práctica, que sirve a las buenas (_Ética a Nicómaco_ VI).
 
-### Quién es quién
-
-- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
-
 ## Cómo se ve en mí
 
 Mi imagen es Cíclope, de los X-Men. Uso un visor. Escojo hacia dónde apunto, y decido cuándo es seguro quitarme el filtro. La práctica es sencilla: pauso, respiro, apunto. A veces la jugada más inteligente es la contención.
 
 La otra mitad es dónde gasto el calor: con gente y en lugares hechos para mi temperatura.
+
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
 
 ## Para seguir
 

@@ -16,13 +16,13 @@ Aristóteles decía que nos volvemos justos haciendo actos justos: la virtud es 
 
 Escoge el pedacito más pequeño de eso y hazlo hoy. Después fíjate en cómo lo hiciste, no solo en si lo hiciste.
 
-### Quién es quién
-
-- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
-
 ## Cómo se ve en mí
 
 Soy de los que hacen, y confío más en la acción que en la conversación. Pero le añadí un límite a este valor: la acción sin presencia o sin integridad es un lastre. Hacer mucho y rápido, con el espíritu equivocado, le crea más trabajo a todo el mundo, incluyéndome. Así que la pregunta no es solo "¿actué?". También es "¿cómo actué?".
+
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
 
 ## Para seguir
 

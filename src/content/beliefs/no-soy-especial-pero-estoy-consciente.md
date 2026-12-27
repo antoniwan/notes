@@ -25,15 +25,15 @@ Una tarde, después de jugar baloncesto, un hombre que repartía hojas sobre Jes
 
 Sócrates dijo que la vida sin examen no vale la pena vivirla, y la práctica budista le llama a esa misma atención _sati_, atención plena.
 
-### Quién es quién
-
-- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
-
 ## Cómo se ve en mí
 
 Es mi prueba para la distancia entre lo que digo que represento y lo que de verdad hago. Si digo que valoro la bondad, ¿estoy siendo bondadoso ahora mismo, con esta persona, o solo lo estoy recitando?
 
 Me pongo en piloto automático todo el tiempo. Días enteros. La meta no es que nunca pase; es darme cuenta y regresar.
+
+## Quién es quién
+
+- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
 
 ## Para seguir
 

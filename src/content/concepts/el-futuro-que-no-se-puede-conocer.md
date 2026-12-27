@@ -13,15 +13,15 @@ En 1894, el físico Albert Michelson declaró que ya se habían descubierto toda
 
 Siguiendo a Karl Popper, David Deutsch separa la **predicción**, conclusiones sacadas de buenas explicaciones, de la **profecía**, decir que sabes lo que todavía no se puede saber. Ninguna buena explicación puede predecir el resultado de algo que va a depender mucho de un conocimiento que nadie ha creado todavía.
 
-### Quién es quién
+## Cómo se ve en mí
+
+Casi toda la charla segura sobre el futuro de la IA, del trabajo o de mi propia vida es profecía vestida de predicción. Trato de decir cuál de las dos estoy haciendo.
+
+## Quién es quién
 
 - [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
 - [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
 - [Albert Abraham Michelson](https://es.wikipedia.org/wiki/Albert_Abraham_Michelson): Físico estadounidense.
-
-## Cómo se ve en mí
-
-Casi toda la charla segura sobre el futuro de la IA, del trabajo o de mi propia vida es profecía vestida de predicción. Trato de decir cuál de las dos estoy haciendo.
 
 ## Para seguir
 

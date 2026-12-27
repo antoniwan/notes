@@ -14,13 +14,13 @@ Yo la uso para un estado específico: una neutralidad desconectada donde nada pa
 
 Los monjes cristianos antiguos tenían palabra para un primo de esto: la acedia, el "demonio del mediodía" que describió Evagrio Póntico, un no importarte nada que se hace pasar por descanso.
 
-### Quién es quién
-
-- [Evagrio Póntico](https://es.wikipedia.org/wiki/Evagrio_P%C3%B3ntico): Monje cristiano del siglo 4.
-
 ## Cómo se ve en mí
 
 Puede pasar por paz, y no lo es. Cuando me pongo kudaranai, no estoy calmado, estoy ausente. La diferencia es que la paz todavía se interesa. El kudaranai decidió no hacerlo.
+
+## Quién es quién
+
+- [Evagrio Póntico](https://es.wikipedia.org/wiki/Evagrio_P%C3%B3ntico): Monje cristiano del siglo 4.
 
 ## Para seguir
 

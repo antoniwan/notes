@@ -13,14 +13,14 @@ Arthur Eddington told a story about fishermen whose net had holes of a certain s
 
 The other side is hopeful. In 1887, Charles Vernon Boys wanted very fine glass threads for an experiment, so he fired a crossbow bolt attached to molten glass. The threads were surprisingly strong, and that discovery led toward fiberglass. New ways of measuring often unlock new ways of making.
 
-### Who's who
-
-- [Arthur Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington): British astrophysicist (1882–1944).
-- [C. V. Boys](https://en.wikipedia.org/wiki/C._V._Boys): British physicist (1855–1944).
-
 ## How it shows up for me
 
 At work and with money, I try to ask what my metric can't see. A budget that tracks spending but not stress is a net with big holes.
+
+## Who's who
+
+- [Arthur Eddington](https://en.wikipedia.org/wiki/Arthur_Eddington): British astrophysicist (1882–1944).
+- [C. V. Boys](https://en.wikipedia.org/wiki/C._V._Boys): British physicist (1855–1944).
 
 ## Go next
 

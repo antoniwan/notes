@@ -13,13 +13,13 @@ Amazon's Fire Phone had 3D tricks nobody had seen before, and it ended in a $170
 
 Everett Rogers called it relative advantage in _Diffusion of Innovations_: people switch when the new thing is clearly better than what they have.
 
-### Who's who
-
-- [Everett Rogers](https://en.wikipedia.org/wiki/Everett_Rogers): American communication theorist and sociologist.
-
 ## How it shows up for me
 
 It's my first question for any feature I build. Not "is this clever?" but "what does this save the person using it?"
+
+## Who's who
+
+- [Everett Rogers](https://en.wikipedia.org/wiki/Everett_Rogers): American communication theorist and sociologist.
 
 ## Go next
 

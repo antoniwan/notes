@@ -13,7 +13,11 @@ Socrates never wrote anything down. Most of what we know about his philosophy co
 
 David Deutsch draws the general lesson. Communicating new ideas, even simple ones like directions, depends on guesswork on both sides and is inherently fallible. Neither intelligence nor devotion protects against it. The default assumption should be that misunderstandings are everywhere.
 
-### Who's who
+## How it shows up for me
+
+It makes me humbler about being misread and about misreading others. When something I said lands wrong, I assume the gap is normal, not malicious, and try again.
+
+## Who's who
 
 - [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
 - [Socrates](https://en.wikipedia.org/wiki/Socrates): Ancient Greek philosopher (c. 470–399 BC).
@@ -21,10 +25,6 @@ David Deutsch draws the general lesson. Communicating new ideas, even simple one
 - [Xenophon](https://en.wikipedia.org/wiki/Xenophon): Greek philosopher, historian, and soldier (c.430–355/354 BC).
 - [Aristophanes](https://en.wikipedia.org/wiki/Aristophanes): Classical Athenian comic playwright (c. 446 – c. 386 BC).
 - [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
-
-## How it shows up for me
-
-It makes me humbler about being misread and about misreading others. When something I said lands wrong, I assume the gap is normal, not malicious, and try again.
 
 ## Go next
 

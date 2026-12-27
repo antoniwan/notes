@@ -18,15 +18,15 @@ Entonces, sobre tu última discusión: ¿ganarla le habría ayudado a alguien?
 
 Agustín y Tomás de Aquino trataban el orgullo como el vicio raíz, y C. S. Lewis le llamó "el gran pecado" (_Mero cristianismo_).
 
-### Quién es quién
+## Cómo se ve en mí
+
+Los momentos más claros son con la familia, donde la respuesta correcta a veces significa soltar algo que mi ego quería, como tener la razón o que me vean de cierta manera. Es uno de los valores que más me cuesta vivir cuando estoy cansado. A las 2 de la mañana, la decisión es entre ayudar o explotar, y el orgullo siempre vota por explotar.
+
+## Quién es quién
 
 - [Agustín de Hipona](https://es.wikipedia.org/wiki/Agust%C3%ADn_de_Hipona): Filósofo, teólogo y obispo romano.
 - [Tomás de Aquino](https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Aquino): Fraile dominico, filósofo y teólogo italiano (1225–1274), doctor de la Iglesia y santo católico.
 - [C. S. Lewis](https://es.wikipedia.org/wiki/C._S._Lewis): Escritor británico.
-
-## Cómo se ve en mí
-
-Los momentos más claros son con la familia, donde la respuesta correcta a veces significa soltar algo que mi ego quería, como tener la razón o que me vean de cierta manera. Es uno de los valores que más me cuesta vivir cuando estoy cansado. A las 2 de la mañana, la decisión es entre ayudar o explotar, y el orgullo siempre vota por explotar.
 
 ## Para seguir
 

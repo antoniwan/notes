@@ -13,13 +13,13 @@ Etiquetar es una de las diez distorsiones cognitivas que David Burns enumeró en
 
 Etiquetar mal es el primo: describir un evento con palabras cargadas que ya traen el veredicto adentro.
 
-### Quién es quién
-
-- [David D. Burns](https://es.wikipedia.org/wiki/David_D._Burns): Psiquiatra estadounidense.
-
 ## Cómo se ve en mí
 
 Me pillo haciéndolo con otros más rápido que conmigo, y conmigo más cruel. El arreglo es aburrido y funciona: decir lo que se hizo, y parar ahí.
+
+## Quién es quién
+
+- [David D. Burns](https://es.wikipedia.org/wiki/David_D._Burns): Psiquiatra estadounidense.
 
 ## Para seguir
 

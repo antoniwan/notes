@@ -13,14 +13,14 @@ La herida moral (en inglés, _moral injury_) es la angustia que viene de hacer, 
 
 Es distinta al trauma basado en el miedo. El sentimiento central no es el peligro. Es la culpa, la vergüenza, o una confianza rota en ti o en los que mandan.
 
-### Quién es quién
-
-- [Jonathan Shay](https://en.wikipedia.org/wiki/Jonathan_Shay): Psiquiatra estadounidense que trabajó con veteranos de guerra.
-- **Brett Litz**: Psicólogo clínico estadounidense que estudia el daño moral.
-
 ## Cómo se ve en mí
 
 Un día dije en voz alta: "Me acabo de dar cuenta de que estoy moralmente afligido. Ese es mi problema." Parte de lo que había cargado por años no era miedo. Era el peso de decisiones que tomé para sobrevivir y que no cuadraban con quien quería ser. Nombrarlo me dejó empezar a reparar en vez de solo sentirme mal.
+
+## Quién es quién
+
+- [Jonathan Shay](https://en.wikipedia.org/wiki/Jonathan_Shay): Psiquiatra estadounidense que trabajó con veteranos de guerra.
+- **Brett Litz**: Psicólogo clínico estadounidense que estudia el daño moral.
 
 ## Para seguir
 

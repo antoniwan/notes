@@ -21,15 +21,15 @@ I've said it for years, in Spanish and in English: cooking is a sort of love, an
 
 The anthropologist Richard Wrangham argues in _Catching Fire_ (2009) that cooking helped make us human, and put the shared meal at the center of life.
 
-### Who's who
-
-- [Richard Wrangham](https://en.wikipedia.org/wiki/Richard_Wrangham): British anthropologist and primatologist.
-
 ## How it shows up for me
 
 I cook almost every day. It's where I think, and it's how I show care without having to find the right words.
 
 The funny part is that I [didn't start cooking for love](/p/i-didnt-start-cooking-for-love). And the food only does its job if people aren't on their phones at the table, which in my house is its own battle.
+
+## Who's who
+
+- [Richard Wrangham](https://en.wikipedia.org/wiki/Richard_Wrangham): British anthropologist and primatologist.
 
 ## Go next
 

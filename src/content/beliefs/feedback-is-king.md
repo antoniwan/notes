@@ -21,16 +21,16 @@ It's king for everything I do, and work taught it to me, over and over. Some of 
 
 Anders Ericsson's research on deliberate practice found that improvement needs specific feedback, and John Stuart Mill argued in _On Liberty_ that you only know your view once you've heard the other side.
 
-### Who's who
-
-- [K. Anders Ericsson](https://en.wikipedia.org/wiki/K._Anders_Ericsson): Swedish psychologist (1947–2020).
-- [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill): English politician and philosopher (1806–1873).
-
 ## How it shows up for me
 
 I ask for reviews on almost everything, including the writing on this site. I try to treat a hard note as a gift, because somebody spent their attention on my work.
 
 I always listen, yes. But I can listen better, and listen more. I still get defensive in the first minute, and I'm still working on letting that minute pass before I answer.
+
+## Who's who
+
+- [K. Anders Ericsson](https://en.wikipedia.org/wiki/K._Anders_Ericsson): Swedish psychologist (1947–2020).
+- [John Stuart Mill](https://en.wikipedia.org/wiki/John_Stuart_Mill): English politician and philosopher (1806–1873).
 
 ## Go next
 

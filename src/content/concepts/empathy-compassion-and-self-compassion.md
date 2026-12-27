@@ -14,12 +14,6 @@ How can I offer compassion to others if I won't use it to dignify myself as a hu
 
 Kristin Neff breaks self-compassion into three parts: kindness to yourself, common humanity and mindfulness. Tania Singer and Olga Klimecki's research shows empathy and compassion run on different circuits (2014).
 
-### Who's who
-
-- [Kristin Neff](https://en.wikipedia.org/wiki/Kristin_Neff): American professor of psychology.
-- [Tania Singer](https://en.wikipedia.org/wiki/Tania_Singer): German social neuroscientist (1969-).
-- **Olga Klimecki**: Psychologist and neuroscientist who studies compassion.
-
 ## How it shows up for me
 
 In moments of conflict or agony, I ask myself the questions I'd ask a friend:
@@ -32,6 +26,12 @@ In moments of conflict or agony, I ask myself the questions I'd ask a friend:
 - What can I learn from this?
 
 It helps me understand what I need, and why I'm frustrated.
+
+## Who's who
+
+- [Kristin Neff](https://en.wikipedia.org/wiki/Kristin_Neff): American professor of psychology.
+- [Tania Singer](https://en.wikipedia.org/wiki/Tania_Singer): German social neuroscientist (1969-).
+- **Olga Klimecki**: Psychologist and neuroscientist who studies compassion.
 
 ## Go next
 

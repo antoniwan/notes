@@ -12,13 +12,13 @@ La máquina de ovejas es un nombre para los sistemas que procesan a los humanos 
 
 George Ritzer le llamó macdonaldización (1993): eficiencia, cálculo, previsibilidad y control, aplicados a la gente.
 
-### Quién es quién
-
-- [George Ritzer](https://es.wikipedia.org/wiki/George_Ritzer): Sociólogo estadounidense.
-
 ## Cómo se ve en mí
 
 Le puse nombre después de una fila de horas en un parque de diversiones, rodeado de gente que había pagado extra por esperar un poquito menos. Yo incluido. Me dio risa, y después me hizo mirar cuántos de mis días están construidos igual.
+
+## Quién es quién
+
+- [George Ritzer](https://es.wikipedia.org/wiki/George_Ritzer): Sociólogo estadounidense.
 
 ## Para seguir
 

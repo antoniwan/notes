@@ -14,13 +14,13 @@ La meditación pura suena a sermón desde arriba. El desahogo puro gasta autorid
 
 Lo apolíneo y lo dionisíaco de Nietzsche (_El nacimiento de la tragedia_, 1872) es la pareja clásica de orden y frenesí.
 
-### Quién es quién
-
-- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
-
 ## Cómo se ve en mí
 
 Este es mi problema al escribir en una sola entrada. Quiero sonar como alguien aquí abajo en el fango con todo el mundo, escribiendo para ayudar a la gente a prosperar en un mundo enfangado, no como un gurú. Así que me quedo con las dos voces, y sigo ajustando la mezcla.
+
+## Quién es quién
+
+- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
 
 ## Para seguir
 

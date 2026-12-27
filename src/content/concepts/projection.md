@@ -13,13 +13,13 @@ Projection is "the mental process in which an individual attributes their own in
 
 There's a milder form too. Some psychoanalysts see projection as the root of empathy: you use your own experience to understand someone else.
 
-### Who's who
-
-- [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud): Austrian neurologist and founder of psychoanalysis (1856–1939).
-
 ## How it shows up for me
 
 I once asked myself, "I projected? I saw myself in her. Is that the same?" Not quite. Seeing yourself in someone can be projection, or a real recognition. The test is contact: spend more time with the person and see if what you saw is still there.
+
+## Who's who
+
+- [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud): Austrian neurologist and founder of psychoanalysis (1856–1939).
 
 ## Go next
 

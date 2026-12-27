@@ -14,14 +14,14 @@ No siempre los escoges. Sí escoges lo que cargas al cruzar.
 
 Los antropólogos Arnold van Gennep y Victor Turner le pusieron nombre a la etapa del medio: liminalidad, cuando el yo de antes se fue y el nuevo todavía no se ha formado.
 
-### Quién es quién
-
-- [Arnold van Gennep](https://es.wikipedia.org/wiki/Arnold_van_Gennep): Antropólogo alemán (1873–1957).
-- [Victor Turner](https://es.wikipedia.org/wiki/Victor_Turner): Antropólogo escocés.
-
 ## Cómo se ve en mí
 
 Puedo nombrar algunos en mi vida: el día que alguien me dijo que buscara ayuda, la primera noche en casa con un recién nacido. Cada uno partió mi vida en un antes y un después.
+
+## Quién es quién
+
+- [Arnold van Gennep](https://es.wikipedia.org/wiki/Arnold_van_Gennep): Antropólogo alemán (1873–1957).
+- [Victor Turner](https://es.wikipedia.org/wiki/Victor_Turner): Antropólogo escocés.
 
 ## Para seguir
 

@@ -13,13 +13,13 @@ El Fire Phone de Amazon tenía trucos en 3D que nadie había visto, y terminó e
 
 Everett Rogers le llamó ventaja relativa en _Diffusion of Innovations_: la gente cambia cuando lo nuevo es claramente mejor que lo que tiene.
 
-### Quién es quién
-
-- [Everett Rogers](https://es.wikipedia.org/wiki/Everett_Rogers): Académico estadounidense.
-
 ## Cómo se ve en mí
 
 Es mi primera pregunta para cualquier funcionalidad que construyo. No "¿esto es ingenioso?" sino "¿qué le ahorra esto a quien lo usa?".
+
+## Quién es quién
+
+- [Everett Rogers](https://es.wikipedia.org/wiki/Everett_Rogers): Académico estadounidense.
 
 ## Para seguir
 

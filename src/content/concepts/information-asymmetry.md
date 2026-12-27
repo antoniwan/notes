@@ -13,13 +13,13 @@ In economics, information asymmetry is "a situation where one party has more or 
 
 It shows up anywhere one side writes the fine print and the other side signs it.
 
-### Who's who
-
-- [George Akerlof](https://en.wikipedia.org/wiki/George_Akerlof): American economist (born 1940).
-
 ## How it shows up for me
 
 Banks, insurers and app subscriptions live on this. When a notice is long and confusing, I assume the confusion is working for somebody, and it usually isn't me. Reading the fine print is boring, and it's also a way of evening the table.
+
+## Who's who
+
+- [George Akerlof](https://en.wikipedia.org/wiki/George_Akerlof): American economist (born 1940).
 
 ## Go next
 

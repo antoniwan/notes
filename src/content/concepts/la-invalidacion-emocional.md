@@ -13,13 +13,13 @@ La invalidación emocional es cualquier respuesta que le dice a una persona, o q
 
 Marsha Linehan describió el "ambiente invalidante" en los noventa, como parte de su trabajo en la terapia dialéctica conductual: un hogar donde los sentimientos de un niño se descartan o se castigan una y otra vez.
 
-### Quién es quién
-
-- [Marsha M. Linehan](https://es.wikipedia.org/wiki/Marsha_M._Linehan): Psicóloga, profesora y autora estadounidense.
-
 ## Cómo se ve en mí
 
 "Estás exagerando" me sale más rápido de lo que quisiera. Aunque crea que es verdad, decirlo primero nunca ayuda. Primero "eso suena difícil," y después podemos hablar del tamaño.
+
+## Quién es quién
+
+- [Marsha M. Linehan](https://es.wikipedia.org/wiki/Marsha_M._Linehan): Psicóloga, profesora y autora estadounidense.
 
 ## Para seguir
 

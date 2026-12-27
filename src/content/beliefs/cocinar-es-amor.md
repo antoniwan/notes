@@ -21,15 +21,15 @@ Lo llevo años diciendo, en español y en inglés: cocinar es una forma de amor,
 
 El antropólogo Richard Wrangham argumenta en _Catching Fire_ (2009) que cocinar ayudó a hacernos humanos, y puso la comida compartida en el centro de la vida.
 
-### Quién es quién
-
-- [Richard Wrangham](https://es.wikipedia.org/wiki/Richard_Wrangham): Científico británico.
-
 ## Cómo se ve en mí
 
 Cocino casi todos los días. Es donde pienso, y es como demuestro cariño sin tener que encontrar las palabras exactas.
 
 Lo gracioso es que no empecé a cocinar por amor. Y la comida solo hace su trabajo si la gente no está en el celular en la mesa, que en mi casa es otra batalla.
+
+## Quién es quién
+
+- [Richard Wrangham](https://es.wikipedia.org/wiki/Richard_Wrangham): Científico británico.
 
 ## Para seguir
 

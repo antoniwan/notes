@@ -13,14 +13,14 @@ _Amor fati_ es latín para "amor al destino." Es ver todo lo que pasa en tu vida
 
 La actitud es más vieja que la frase. Epicteto escribió que no hay que desear que las cosas pasen como uno quiere, sino querer que pasen como pasan.
 
-### Quién es quién
-
-- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
-- [Epicteto](https://es.wikipedia.org/wiki/Epicteto): Filósofo estoico griego.
-
 ## Cómo se ve en mí
 
 No creo que lo ame todo. Creo que estoy aprendiendo a dejar de discutir con ello. Algunas de las peores cosas que me pasaron son también de donde salieron las mejores partes de mí, y fingir lo contrario sería una forma de mentir.
+
+## Quién es quién
+
+- [Friedrich Nietzsche](https://es.wikipedia.org/wiki/Friedrich_Nietzsche): Filósofo, escritor, músico y filólogo alemán (1844–1900).
+- [Epicteto](https://es.wikipedia.org/wiki/Epicteto): Filósofo estoico griego.
 
 ## Para seguir
 

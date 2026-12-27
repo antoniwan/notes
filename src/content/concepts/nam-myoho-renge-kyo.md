@@ -18,15 +18,15 @@ Nam-myoho-renge-kyo es la frase que se recita en la práctica budista fundada po
 
 Myoho-renge-kyo es el título en japonés del Sutra del Loto. La Soka Gakkai describe la frase completa como un voto: la determinación de no rendirse ante la dificultad, y de ayudar a otros a no rendirse tampoco.
 
-### Quién es quién
-
-- [Nichiren](https://es.wikipedia.org/wiki/Nichiren): Monje budista japonés que fundó el budismo Nichiren (1222–1282).
-
 ## Cómo se ve en mí
 
 No soy budista, y no creo en Dios, pero la he recitado en momentos difíciles. La parte del voto me habla: negarme a rendirme, en voz alta, pensando en otros.
 
 Esta entrada es solo la explicación de la propia Soka Gakkai. No he estudiado el Sutra del Loto ni los escritos de Nichiren.
+
+## Quién es quién
+
+- [Nichiren](https://es.wikipedia.org/wiki/Nichiren): Monje budista japonés que fundó el budismo Nichiren (1222–1282).
 
 ## Para seguir
 

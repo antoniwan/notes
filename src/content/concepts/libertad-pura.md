@@ -13,13 +13,13 @@ Kant describió una paloma que siente la resistencia del aire e imagina que vola
 
 André Gide lo aplicó al arte: el arte siempre es el resultado de un límite. Creer que sube más alto mientras más libre es, es creer que lo que no deja subir a una chiringa es su hilo.
 
-### Quién es quién
-
-- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
-
 ## Cómo se ve en mí
 
 Mi mejor trabajo siempre ha tenido una caja alrededor: una fecha límite, un presupuesto, un nene que se levanta a las seis. Todavía fantaseo con tiempo ilimitado, pero sé que casi todo lo malgastaría.
+
+## Quién es quién
+
+- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
 
 ## Para seguir
 

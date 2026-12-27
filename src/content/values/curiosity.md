@@ -16,13 +16,13 @@ George Loewenstein described curiosity as an information gap (1994): the itch of
 
 When was the last time you changed your mind because you actually went and checked?
 
-### Who's who
-
-- [George Loewenstein](https://en.wikipedia.org/wiki/George_Loewenstein): American educator and economist (born 1955).
-
 ## How it shows up for me
 
 I call it the engine of most of what works for me. Cooking, code, parenting, this site: all of it started with a question I couldn't leave alone. I believe questions are the root of all human knowledge, so I try to keep asking them, even when it's uncomfortable, and especially when I think I already know the answer.
+
+## Who's who
+
+- [George Loewenstein](https://en.wikipedia.org/wiki/George_Loewenstein): American educator and economist (born 1955).
 
 ## Go next
 

@@ -15,13 +15,13 @@ The distinction matters because the two need different responses. You go with a 
 
 Roland Barthes's _Mythologies_ (1957) is about exactly this: history and design passed off as nature.
 
-### Who's who
-
-- [Roland Barthes](https://en.wikipedia.org/wiki/Roland_Barthes): French philosopher and essayist (1915–1980).
-
 ## How it shows up for me
 
 I caught myself once listing "people voting against their own interests" next to cats landing on their feet, as if both were nature. They aren't. The second one has a history, and people who benefit from it. Now, when I'm about to call something natural, I look for the designer first.
+
+## Who's who
+
+- [Roland Barthes](https://en.wikipedia.org/wiki/Roland_Barthes): French philosopher and essayist (1915–1980).
 
 ## Go next
 

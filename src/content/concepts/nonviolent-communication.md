@@ -18,13 +18,13 @@ Marshall Rosenberg's _Nonviolent Communication_ describes a way of speaking and 
 
 "You never help" is an evaluation. "The dishes were in the sink this morning, I felt overwhelmed, I need some help with the house, would you do them tonight?" is all four.
 
-### Who's who
-
-- [Marshall Rosenberg](https://en.wikipedia.org/wiki/Marshall_Rosenberg): American psychologist and mediator (1934–2015).
-
 ## How it shows up for me
 
 A close friend read the book in two days and said it helped him enormously. My own use is rougher. The trap I've fallen into is using its vocabulary as a weapon, naming the other person's needs for them. The four steps only work when they're about me.
+
+## Who's who
+
+- [Marshall Rosenberg](https://en.wikipedia.org/wiki/Marshall_Rosenberg): American psychologist and mediator (1934–2015).
 
 ## Go next
 

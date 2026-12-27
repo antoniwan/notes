@@ -13,13 +13,13 @@ La filosofía moral, en el fondo, se trata de decidir qué hacer ahora, y en gen
 
 El experimento mental de David Deutsch: imagina que de repente eres el último ser humano en la Tierra. Igual tendrías que preguntarte qué tipo de vida querer. "Haz lo que más te guste" no lo resuelve, porque lo que te gusta depende de tu juicio sobre qué es una buena vida, no al revés. Nuestras preferencias no son puntos de partida fijos. Las forman nuestras explicaciones.
 
-### Quién es quién
-
-- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
-
 ## Cómo se ve en mí
 
 Por eso escribo mis valores. No porque sean reglas, sino porque lo que quiero sigue cambiando, y quiero que cambie a propósito.
+
+## Quién es quién
+
+- [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
 
 ## Para seguir
 

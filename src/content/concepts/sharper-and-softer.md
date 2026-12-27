@@ -14,13 +14,13 @@ People tend to think these trade off. In my experience, they grow together.
 
 Kim Scott's _Radical Candor_ (2017) makes the same move: caring personally and challenging directly are two separate dials, not one.
 
-### Who's who
-
-- **Kim Scott**: American author of _Radical Candor_.
-
 ## How it shows up for me
 
 In my words: "Softening for me is about not burning the energy of people around me. It's not conceptual." If I can say something to my daughter in one gentle sentence instead of ten intense ones, that's both sharper and softer.
+
+## Who's who
+
+- **Kim Scott**: American author of _Radical Candor_.
 
 ## Go next
 

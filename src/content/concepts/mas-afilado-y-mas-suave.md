@@ -14,13 +14,13 @@ La gente tiende a pensar que una cosa cuesta la otra. En mi experiencia, crecen 
 
 _Radical Candor_ de Kim Scott (2017) hace el mismo movimiento: importarte la persona y retarla de frente son dos perillas separadas, no una.
 
-### Quién es quién
-
-- **Kim Scott**: Autora estadounidense de _Radical Candor_.
-
 ## Cómo se ve en mí
 
 En mis palabras: "Suavizarme para mí es no quemar la energía de la gente a mi alrededor. No es conceptual." Si le puedo decir algo a mi hija en una oración gentil en vez de diez intensas, eso es más afilado y más suave.
+
+## Quién es quién
+
+- **Kim Scott**: Autora estadounidense de _Radical Candor_.
 
 ## Para seguir
 

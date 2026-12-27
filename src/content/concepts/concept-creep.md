@@ -13,13 +13,13 @@ Concept creep is Nick Haslam's name for the way psychology's harm words (abuse, 
 
 Some of that widening is real progress, naming harm that used to go unnamed. Some of it can blur the difference between a bad day and a wound.
 
-### Who's who
-
-- **Nick Haslam**: Australian psychologist.
-
 ## How it shows up for me
 
 I try to hold both sides. I don't want to dismiss someone's pain, and I also don't want to use the heaviest word for every hard thing, mine included. Words that mean everything stop helping anyone.
+
+## Who's who
+
+- **Nick Haslam**: Australian psychologist.
 
 ## Go next
 

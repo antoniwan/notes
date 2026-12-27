@@ -14,13 +14,13 @@ Es duro cuando se lo apuntas a otros. Es útil cuando te lo apuntas a ti.
 
 Heidegger le llamó a este modo _das Man_, "el uno" (_Ser y tiempo_, 1927): vivir como "se" hacen las cosas en vez de escoger.
 
-### Quién es quién
-
-- [Martin Heidegger](https://es.wikipedia.org/wiki/Martin_Heidegger): Filósofo alemán.
-
 ## Cómo se ve en mí
 
 Por un tiempo me había quedado como un NPC sin vida, tropezando por un río de decisiones y reacciones sosas, flotando en lo que sentía como inercia y complacencia. Los NPC andan con libreto y sin consecuencia. Ya estaba harto de eso y busqué la ayuda que necesitaba.
+
+## Quién es quién
+
+- [Martin Heidegger](https://es.wikipedia.org/wiki/Martin_Heidegger): Filósofo alemán.
 
 ## Para seguir
 

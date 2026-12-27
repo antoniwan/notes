@@ -13,13 +13,13 @@ Un intento de conexión (en inglés, _bid_) es cualquier esfuerzo por acercarse:
 
 Los intentos no siempre vienen en un formato limpio. A veces vienen de lado, envueltos en lágrimas, en media disculpa o en un "no, así no." Igual cuentan.
 
-### Quién es quién
-
-- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
-
 ## Cómo se ve en mí
 
 Mi falla es evaluar el intento en vez de recibirlo: "si querías conectar, debiste decirlo de esta otra forma." Eso soy yo protegiéndome. Cuando me doy cuenta, trato de responder al gesto, no a la envoltura.
+
+## Quién es quién
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): Psicólogo estadounidense (nacido en 1942).
 
 ## Para seguir
 

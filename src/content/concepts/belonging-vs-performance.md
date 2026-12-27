@@ -14,15 +14,15 @@ When love was conditional growing up, the brain can learn an equation early on: 
 
 Carl Rogers called the performance kind "conditions of worth": love that has to be earned.
 
-### Who's who
-
-- [Carl Rogers](https://en.wikipedia.org/wiki/Carl_Rogers): American psychologist (1902–1987).
-
 ## How it shows up for me
 
 I learned that equation young, and I still catch myself running it. A hug that's really about looking like a good dad is performance pointed at a child.
 
 The correction I'm practicing is truth over image. Less looking right, more being here.
+
+## Who's who
+
+- [Carl Rogers](https://en.wikipedia.org/wiki/Carl_Rogers): American psychologist (1902–1987).
 
 ## Go next
 

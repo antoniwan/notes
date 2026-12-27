@@ -20,15 +20,15 @@ Cicero called gratitude the parent of all the other virtues, and Emmons and McCu
 
 Who did something for you this week that you haven't named to them yet?
 
-### Who's who
+## How it shows up for me
+
+The easy version is feeling grateful. The harder version is saying "thank you for everything you do" to someone I'm in a difficult season with. That's the one I try to practice. When I'm exhausted, gratitude is one of the first things I drop, and it's one of the things that most changes the room when I don't.
+
+## Who's who
 
 - [Cicero](https://en.wikipedia.org/wiki/Cicero): Roman statesman and lawyer (106–43 BC).
 - [Robert A. Emmons](https://en.wikipedia.org/wiki/Robert_A._Emmons): American psychologist.
 - [Michael Earl McCullough](https://en.wikipedia.org/wiki/Michael_Earl_McCullough): American psychologist (born 1969).
-
-## How it shows up for me
-
-The easy version is feeling grateful. The harder version is saying "thank you for everything you do" to someone I'm in a difficult season with. That's the one I try to practice. When I'm exhausted, gratitude is one of the first things I drop, and it's one of the things that most changes the room when I don't.
 
 ## Go next
 

@@ -14,13 +14,13 @@ Soy ateo, así que la palabra no apunta a un ser sobrenatural. Apunta a algo rea
 
 El latín _spiritus_ y el griego _pneuma_ querían decir, primero, aliento. _Spirituality for the Skeptic_ de Robert C. Solomon (2002) defiende quedarse con la palabra sin lo sobrenatural.
 
-### Quién es quién
-
-- [Robert C. Solomon](https://es.wikipedia.org/wiki/Robert_C._Solomon): Filósofo estadounidense.
-
 ## Cómo se ve en mí
 
 No quise dejar ir palabras buenas solo porque dejé la religión. Espíritu, alma, gracia: todavía nombran cosas que me importan, y prefiero recuperarlas que dejarlas atrás.
+
+## Quién es quién
+
+- [Robert C. Solomon](https://es.wikipedia.org/wiki/Robert_C._Solomon): Filósofo estadounidense.
 
 ## Para seguir
 

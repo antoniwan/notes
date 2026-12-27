@@ -16,13 +16,13 @@ El riesgo es que la gente siga confundiendo **identidad con acción**.
 
 Los psicólogos sociales le llaman a la versión de grupo el error último de atribución (Thomas Pettigrew, 1979): las fallas de los nuestros son mala suerte, las de ellos son lo que son.
 
-### Quién es quién
-
-- [Thomas F. Pettigrew](https://en.wikipedia.org/wiki/Thomas_F._Pettigrew): Psicólogo social estadounidense.
-
 ## Cómo se ve en mí
 
 Empezó con mi isla, pero lo veo también en empresas y familias. Cuando cada equipo tiene una historia donde el problema es otro, nada se mueve. El primer paso es revisar qué historia estoy contando yo.
+
+## Quién es quién
+
+- [Thomas F. Pettigrew](https://en.wikipedia.org/wiki/Thomas_F._Pettigrew): Psicólogo social estadounidense.
 
 ## Para seguir
 

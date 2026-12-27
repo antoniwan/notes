@@ -12,15 +12,15 @@ Eye contact is one of the plainest forms of presence. It says: I'm here, I see y
 
 The philosopher Emmanuel Levinas put the face of the other person at the very start of ethics: to see a face is already to be asked something.
 
-### Who's who
-
-- [Emmanuel Levinas](https://en.wikipedia.org/wiki/Emmanuel_Levinas): Lithuanian-French philosopher (1906–1995).
-
 ## How it shows up for me
 
 My mom taught me to look people in the eyes when they talk to me. It took years to understand that she was teaching dignity: when I look at someone's eyes, I see a person.
 
 With my kids, I get down to their level and look at them when it matters. It changes the whole conversation.
+
+## Who's who
+
+- [Emmanuel Levinas](https://en.wikipedia.org/wiki/Emmanuel_Levinas): Lithuanian-French philosopher (1906–1995).
 
 ## Go next
 

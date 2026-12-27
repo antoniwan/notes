@@ -13,13 +13,13 @@ Emotional invalidation is any response that tells a person, or that they hear as
 
 Marsha Linehan described the "invalidating environment" in the 1990s as part of her work on dialectical behavior therapy: a home where a child's feelings keep getting dismissed or punished.
 
-### Who's who
-
-- [Marsha M. Linehan](https://en.wikipedia.org/wiki/Marsha_M._Linehan): American psychologist, creator of DBT (1943–2026).
-
 ## How it shows up for me
 
 "You're overreacting" comes out of me faster than I'd like. Even when I think it's true, saying it first never helps. "That sounds hard" first, and then we can talk about the size of it.
+
+## Who's who
+
+- [Marsha M. Linehan](https://en.wikipedia.org/wiki/Marsha_M._Linehan): American psychologist, creator of DBT (1943–2026).
 
 ## Go next
 

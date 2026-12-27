@@ -16,14 +16,14 @@ Hay una versión falsa de las dos. Echarte abajo para que alguien corra a decirt
 
 Iris Murdoch definió la humildad como "respeto desinteresado por la realidad". La única sabiduría que reclamaba Sócrates era saber que no sabía.
 
-### Quién es quién
-
-- [Iris Murdoch](https://es.wikipedia.org/wiki/Iris_Murdoch): Escritora y ensayista británica.
-- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
-
 ## Cómo se ve en mí
 
 Cumpliendo 40, digo jajajeando que ya ando mucho más cerca de la muerte. Es un chiste, y también es verdad, y reírme de eso hace más fácil hablar de lo serio, como un testamento. El humor es como bajo la temperatura en conversaciones difíciles. La humildad es recordar que el equivocado puedo ser yo.
+
+## Quién es quién
+
+- [Iris Murdoch](https://es.wikipedia.org/wiki/Iris_Murdoch): Escritora y ensayista británica.
+- [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
 
 ## Para seguir
 

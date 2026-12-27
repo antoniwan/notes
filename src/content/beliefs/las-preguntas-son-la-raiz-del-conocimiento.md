@@ -21,15 +21,15 @@ Siempre he sido el niño, y luego el adulto, que hace una pregunta más. Cuando 
 
 El método socrático funciona a base de preguntas, y Karl Popper argumentó que el conocimiento crece a partir de problemas, no de acumular observaciones.
 
-### Quién es quién
-
-- [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
-
 ## Cómo se ve en mí
 
 Trato de preguntar antes de asumir, en el trabajo, en la casa, y con mis hijos, que son mucho mejores preguntando que yo.
 
 Donde fallo: cuando creo que ya sé, dejo de preguntar. Y es justo ahí cuando la pregunta más importa.
+
+## Quién es quién
+
+- [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
 
 ## Para seguir
 

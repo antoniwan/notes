@@ -13,14 +13,14 @@ Lenox Lohr, un expresidente de NBC, notó que las ideas le llegaban con más fac
 
 Graham Wallas le llamó incubación a la parte escondida (1926): la etapa en que la mente trabaja un problema mientras haces otra cosa.
 
-### Quién es quién
-
-- [Lenox R. Lohr](https://en.wikipedia.org/wiki/Lenox_R._Lohr): Ingeniero estadounidense que dirigió la Feria Mundial de Chicago de 1933 y luego NBC.
-- [Graham Wallas](https://es.wikipedia.org/wiki/Graham_Wallas): Sociólogo, profesor y escritor británico.
-
 ## Cómo se ve en mí
 
 Las mías llegan frente a la estufa, en la ducha y caminando. Tengo la app de notas de voz a un toque, porque se van tan rápido como llegan.
+
+## Quién es quién
+
+- [Lenox R. Lohr](https://en.wikipedia.org/wiki/Lenox_R._Lohr): Ingeniero estadounidense que dirigió la Feria Mundial de Chicago de 1933 y luego NBC.
+- [Graham Wallas](https://es.wikipedia.org/wiki/Graham_Wallas): Sociólogo, profesor y escritor británico.
 
 ## Para seguir
 

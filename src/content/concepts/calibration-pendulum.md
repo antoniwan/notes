@@ -14,13 +14,13 @@ The goal isn't to stop the pendulum. It's to shorten it, so each swing lands a l
 
 Aristotle gave the same advice: to straighten a bent stick, bend it the other way for a while (_Nicomachean Ethics_ II.9).
 
-### Who's who
-
-- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
-
 ## How it shows up for me
 
 I swing a lot. I'll go from too intense to so careful I'm barely there. Seeing it as a pendulum instead of a failure lets me adjust without throwing out the whole effort.
+
+## Who's who
+
+- [Aristotle](https://en.wikipedia.org/wiki/Aristotle): Ancient Greek philosopher and polymath (384–322 BC).
 
 ## Go next
 

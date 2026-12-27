@@ -12,15 +12,15 @@ A rule for working with AI: it does the infrastructure, the moving, organizing a
 
 Joan Didion said it plainly in "Why I Write" (1976): "I write entirely to find out what I'm thinking."
 
-### Who's who
-
-- [Joan Didion](https://en.wikipedia.org/wiki/Joan_Didion): American writer (1934–2021).
-
 ## How it shows up for me
 
 Two refinements. Dictation counts as my own words: the end result is the same, my ideas on paper, honestly. And light polish is fine on simple material. If I'm explaining that a ball is red, I don't mind a little softening.
 
 Where it stops is polish that removes a brake, or finishes a raw line I meant to leave raw. That's no longer clarity. It's someone else's voice.
+
+## Who's who
+
+- [Joan Didion](https://en.wikipedia.org/wiki/Joan_Didion): American writer (1934–2021).
 
 ## Go next
 

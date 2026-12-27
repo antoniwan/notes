@@ -14,13 +14,13 @@ Lowering the entry cost isn't softening your standards. It's improving the quali
 
 Amy Edmondson's research on psychological safety (1999) measures the same thing: how much it costs to speak up.
 
-### Who's who
-
-- [Amy Edmondson](https://en.wikipedia.org/wiki/Amy_Edmondson): American organizational behavior scholar at Harvard.
-
 ## How it shows up for me
 
 When I'm intense, people around me pay a high entry cost, and then I wonder why they didn't tell me sooner. If I want the truth, I have to make it cheap to give me.
+
+## Who's who
+
+- [Amy Edmondson](https://en.wikipedia.org/wiki/Amy_Edmondson): American organizational behavior scholar at Harvard.
 
 ## Go next
 

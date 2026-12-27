@@ -13,13 +13,13 @@ En el internet, la distribución y las transacciones casi no cuestan nada. Así 
 
 Ben Thompson les llama agregadores a los ganadores. Como son dueños de la demanda, ganan poder sobre los proveedores, que se vuelven intercambiables. Si nadie interviene, el ciclo tiende a un solo agregador con todos los clientes y todos los proveedores. La gente lo escoge porque al principio es mejor; después, su control sobre los proveedores puede hacer difícil irse.
 
-### Quién es quién
-
-- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): Analista estadounidense de tecnología y negocios.
-
 ## Cómo se ve en mí
 
 Explica mucha de mi frustración diaria con las aplicaciones, y mucho de por qué la publicidad terminó pagando tanto del internet. También es por qué mantengo este sitio en mi propio dominio. Prefiero ser dueño de mi pequeña relación contigo que alquilar una grande a una plataforma.
+
+## Quién es quién
+
+- [Ben Thompson](<https://en.wikipedia.org/wiki/Ben_Thompson_(analyst)>): Analista estadounidense de tecnología y negocios.
 
 ## Para seguir
 

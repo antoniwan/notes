@@ -18,16 +18,16 @@ La felicidad se confunde con dos cosas que no es. No es placer, y no es un nivel
 
 Epicuro puso la tranquilidad, la _ataraxia_, en la base de una buena vida, y la _eudaimonia_ de Aristóteles quiere decir vivir bien de acuerdo a la virtud, no sentirse bien.
 
-### Quién es quién
-
-- [Epicuro](https://es.wikipedia.org/wiki/Epicuro): Filósofo griego.
-- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
-
 ## Cómo se ve en mí
 
 Lo de la paz lo resolví un primero de enero, y me parece apropiado. Había pasado años persiguiendo momentos felices y sintiéndome vacío entre uno y otro. Apuntar a la paz hizo que el espacio entre los picos fuera vivible.
 
 La trampa para mí es aprobar el destello después, en mi práctica de gratitud de la noche, en vez de recibirlo en el momento. Estoy tratando de cogerlo mientras pasa. Y cuando no estoy feliz, lo primero que reviso ahora es dónde no estoy alineado conmigo. Creo que todo ser humano puede vivir esto. No necesita dinero ni suerte, solo honestidad sobre lo que valoras y el valor de actuar como tal.
+
+## Quién es quién
+
+- [Epicuro](https://es.wikipedia.org/wiki/Epicuro): Filósofo griego.
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
 
 ## Para seguir
 

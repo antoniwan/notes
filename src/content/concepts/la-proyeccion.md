@@ -13,13 +13,13 @@ La proyección es "el proceso mental en el que un individuo le atribuye sus prop
 
 También hay una forma más suave. Algunos psicoanalistas ven la proyección como la raíz de la empatía: usas tu propia experiencia para entender a otro.
 
-### Quién es quién
-
-- [Sigmund Freud](https://es.wikipedia.org/wiki/Sigmund_Freud): Neurólogo austriaco fundador del psicoanálisis.
-
 ## Cómo se ve en mí
 
 Una vez me pregunté: "¿Proyecté? Me vi en ella. ¿Es lo mismo?" No del todo. Verte en alguien puede ser proyección, o un reconocimiento real. La prueba es el contacto: pasa más tiempo con la persona y mira si lo que viste sigue ahí.
+
+## Quién es quién
+
+- [Sigmund Freud](https://es.wikipedia.org/wiki/Sigmund_Freud): Neurólogo austriaco fundador del psicoanálisis.
 
 ## Para seguir
 

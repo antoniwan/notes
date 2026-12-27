@@ -13,13 +13,13 @@ Moral philosophy, at its core, is about deciding what to do next, and more broad
 
 David Deutsch's thought experiment: imagine you're suddenly the last human on Earth. You'd still face the question of what sort of life to want. "Do whatever pleases me most" doesn't settle it, because what pleases you depends on your judgment of what a good life is, not the other way around. Our preferences aren't fixed starting points. They're shaped by our explanations.
 
-### Who's who
-
-- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
-
 ## How it shows up for me
 
 It's why I write values down. Not because they're rules, but because what I want keeps changing, and I want it to change on purpose.
+
+## Who's who
+
+- [David Deutsch](https://en.wikipedia.org/wiki/David_Deutsch): British theoretical physicist (born 1953).
 
 ## Go next
 

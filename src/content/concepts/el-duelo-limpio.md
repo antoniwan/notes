@@ -14,13 +14,13 @@ No es un duelo más pequeño. Muchas veces es más grande, porque nada se interp
 
 La parábola budista de la segunda flecha hace la misma división: la primera flecha es el dolor, la segunda es lo que le añadimos.
 
-### Quién es quién
-
-- [Buda Gautama](https://es.wikipedia.org/wiki/Buda_Gautama): Fundador del budismo.
-
 ## Cómo se ve en mí
 
 Mi instinto es convertir la tristeza en un proyecto: arreglar algo, culpar algo, planificar algo. El duelo limpio es cuando me dejo estar triste, y así pasa de una forma más honesta.
+
+## Quién es quién
+
+- [Buda Gautama](https://es.wikipedia.org/wiki/Buda_Gautama): Fundador del budismo.
 
 ## Para seguir
 

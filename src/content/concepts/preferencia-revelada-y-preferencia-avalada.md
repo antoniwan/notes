@@ -15,13 +15,13 @@ La defensa principal de la optimización del engagement trata la preferencia rev
 
 El economista Paul Samuelson presentó la preferencia revelada en 1938: lo que la gente escoge dice lo que quiere, diga lo que diga.
 
-### Quién es quién
-
-- [Paul Samuelson](https://es.wikipedia.org/wiki/Paul_Samuelson): Economista estadounidense.
-
 ## Cómo se ve en mí
 
 Trato de diseñar mi teléfono para la versión de mí de la mañana, no la de la una de la madrugada. Eso significa menos aplicaciones, más fricción, y confiar en el que lo pensó por encima del que está cansado.
+
+## Quién es quién
+
+- [Paul Samuelson](https://es.wikipedia.org/wiki/Paul_Samuelson): Economista estadounidense.
 
 ## Para seguir
 

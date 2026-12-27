@@ -14,13 +14,13 @@ Because it's routine, bringing something up there doesn't feel like an accusatio
 
 John Gottman recommends a weekly "State of the Union" meeting for couples, built on the same idea.
 
-### Who's who
-
-- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
-
 ## How it shows up for me
 
 I resisted this because it sounded corporate. It turned out to be the opposite: knowing there's a time and place made the rest of the week lighter.
+
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
 
 ## Go next
 

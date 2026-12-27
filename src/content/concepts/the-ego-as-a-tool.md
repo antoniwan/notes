@@ -12,15 +12,15 @@ Every part of the ego took a job at some point to protect you: the scorekeeper, 
 
 Richard Schwartz's Internal Family Systems works the same way: the mind is made of parts with protective jobs, met with curiosity instead of exiled.
 
-### Who's who
-
-- [Richard C. Schwartz](https://en.wikipedia.org/wiki/Richard_C._Schwartz): American therapist and academic (born 1949).
-
 ## How it shows up for me
 
 Many of my parts still report to an old contract: be seen only on terms that guarantee a good verdict. I'm trying to reassign them to my first value, _intimidad_, being genuinely near people. The performer's energy can go into being present. The scorekeeper's attention can go into noticing what people need.
 
 The self-test is three questions: which part just fired, what was its old job, and what's its new one?
+
+## Who's who
+
+- [Richard C. Schwartz](https://en.wikipedia.org/wiki/Richard_C._Schwartz): American therapist and academic (born 1949).
 
 ## Go next
 

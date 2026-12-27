@@ -12,14 +12,14 @@ Estás a punto de decir lo que de verdad quieres, y justo ahí sale el "jaja", e
 
 Los psicólogos le llaman a un primo de esto autosabotaje preventivo (Berglas y Jones, 1978): preparar la excusa antes de intentarlo.
 
-### Quién es quién
-
-- **Steven Berglas**: Psicólogo estadounidense.
-- [Edward E. Jones](https://es.wikipedia.org/wiki/Edward_E._Jones): Psicólogo social estadounidense.
-
 ## Cómo se ve en mí
 
 Lo hago todo el tiempo cuando escribo y en los mensajes. Ahora cuando veo un "jaja" después de algo que me importa, borro el "jaja" y dejo la oración parada sola.
+
+## Quién es quién
+
+- **Steven Berglas**: Psicólogo estadounidense.
+- [Edward E. Jones](https://es.wikipedia.org/wiki/Edward_E._Jones): Psicólogo social estadounidense.
 
 ## Para seguir
 

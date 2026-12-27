@@ -15,16 +15,16 @@ El musicólogo Wayne Marshall escribió en 2008 que pedazos de ese riddim aparec
 
 El camino va de Jamaica, por el reggae en español de Panamá, al underground de Puerto Rico en los noventa, y de ahí al mundo entero.
 
-### Quién es quién
+## Cómo se ve en mí
+
+Me crié con este ritmo saliendo de cada carro en Puerto Rico. Conocer la historia me lo hace querer más, no menos: es una conversación caribeña que tomó décadas, entre islas, en dos idiomas.
+
+## Quién es quién
 
 - [Wayne Marshall](<https://en.wikipedia.org/wiki/Wayne_Marshall_(ethnomusicologist)>): Etnomusicólogo estadounidense.
 - [Shabba Ranks](https://es.wikipedia.org/wiki/Shabba_Ranks): Músico jamaiquino de dancehall (nacido en 1966).
 - [Steely & Clevie](https://es.wikipedia.org/wiki/Steely_%26_Clevie): Dúo de productores de dancehall jamaiquinos.
 - **Bobby Digital**: Productor jamaiquino de dancehall (1961–2020).
-
-## Cómo se ve en mí
-
-Me crié con este ritmo saliendo de cada carro en Puerto Rico. Conocer la historia me lo hace querer más, no menos: es una conversación caribeña que tomó décadas, entre islas, en dos idiomas.
 
 ## Para seguir
 

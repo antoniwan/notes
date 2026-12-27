@@ -13,14 +13,14 @@ Moloch es el nombre de una trampa: jugadas racionales de cada cual que suman un 
 
 Scott Alexander popularizó el nombre en "Meditations on Moloch" (2014), tomando el dios antiguo del poema _Howl_ de Allen Ginsberg. El punto es que puede que no haya villano. El sistema selecciona en contra de la moderación.
 
-### Quién es quién
-
-- **Scott Alexander**: Psiquiatra y bloguero estadounidense, autor de _Slate Star Codex_.
-- [Allen Ginsberg](https://es.wikipedia.org/wiki/Allen_Ginsberg): Poeta beat estadounidense.
-
 ## Cómo se ve en mí
 
 Cambió cómo hablo de las compañías de tecnología. Parte de la gente adentro es buena gente. La carrera igual los pone a construir cosas que nos hacen daño. Culpar a una persona se siente bien; cambiar los incentivos es lo que de verdad ayuda.
+
+## Quién es quién
+
+- **Scott Alexander**: Psiquiatra y bloguero estadounidense, autor de _Slate Star Codex_.
+- [Allen Ginsberg](https://es.wikipedia.org/wiki/Allen_Ginsberg): Poeta beat estadounidense.
 
 ## Para seguir
 

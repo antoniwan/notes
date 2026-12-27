@@ -13,13 +13,13 @@ Rhythm and timing matter as much as the plan. After Franklin Roosevelt was elect
 
 What you do matters. How and when you do it can matter just as much.
 
-### Who's who
-
-- [Franklin D. Roosevelt](https://en.wikipedia.org/wiki/Franklin_D._Roosevelt): President of the United States from 1933 to 1945.
-
 ## How it shows up for me
 
 At work, I've learned that the same proposal can fail on a Friday and pass on a Tuesday. At home, the right conversation at the wrong time is the wrong conversation.
+
+## Who's who
+
+- [Franklin D. Roosevelt](https://en.wikipedia.org/wiki/Franklin_D._Roosevelt): President of the United States from 1933 to 1945.
 
 ## Go next
 

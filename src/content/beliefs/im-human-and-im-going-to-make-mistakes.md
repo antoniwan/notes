@@ -23,16 +23,16 @@ I once made a poster with just that sentence on it, broken over five lines, so I
 
 Alexander Pope: "To err is human, to forgive divine." Kristin Neff's research on self-compassion shows that being kind to yourself after a mistake makes you more likely to fix it, not less.
 
-### Who's who
-
-- [Alexander Pope](https://en.wikipedia.org/wiki/Alexander_Pope): English poet (1688–1744).
-- [Kristin Neff](https://en.wikipedia.org/wiki/Kristin_Neff): American professor of psychology.
-
 ## How it shows up for me
 
 It's what lets me write in public, ship things before they're perfect, and apologize without falling apart.
 
 It's also the line I most need to say to myself and least manage to. I'm much kinder to other people's mistakes than to mine.
+
+## Who's who
+
+- [Alexander Pope](https://en.wikipedia.org/wiki/Alexander_Pope): English poet (1688–1744).
+- [Kristin Neff](https://en.wikipedia.org/wiki/Kristin_Neff): American professor of psychology.
 
 ## Go next
 

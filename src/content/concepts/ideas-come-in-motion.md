@@ -13,14 +13,14 @@ Lenox Lohr, a former president of NBC, noticed that ideas came most readily whil
 
 Graham Wallas called the hidden part incubation (1926): the stage where the mind works on a problem while you do something else.
 
-### Who's who
-
-- [Lenox R. Lohr](https://en.wikipedia.org/wiki/Lenox_R._Lohr): American engineer who ran the 1933 Chicago World's Fair and later NBC.
-- [Graham Wallas](https://en.wikipedia.org/wiki/Graham_Wallas): English intellectual (1858–1932).
-
 ## How it shows up for me
 
 Mine come at the stove, in the shower, and on walks. I keep a voice memo app one tap away, because they leave as fast as they arrive.
+
+## Who's who
+
+- [Lenox R. Lohr](https://en.wikipedia.org/wiki/Lenox_R._Lohr): American engineer who ran the 1933 Chicago World's Fair and later NBC.
+- [Graham Wallas](https://en.wikipedia.org/wiki/Graham_Wallas): English intellectual (1858–1932).
 
 ## Go next
 

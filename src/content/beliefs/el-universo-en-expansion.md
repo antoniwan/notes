@@ -21,16 +21,16 @@ Es la versión corta de un camino largo que me alejó de la religión y me acerc
 
 Einstein le llamó a esto un "sentimiento religioso cósmico" ("Religión y ciencia", 1930), y _Un punto azul pálido_ de Carl Sagan es su versión moderna más conocida.
 
-### Quién es quién
-
-- [Albert Einstein](https://es.wikipedia.org/wiki/Albert_Einstein): Físico alemán.
-- [Carl Sagan](https://es.wikipedia.org/wiki/Carl_Sagan): Astrofísico, cosmólogo y divulgador científico estadounidense (1934–1996).
-
 ## Cómo se ve en mí
 
 Por eso agradezco las cosas pequeñas y físicas: la luz, la comida, la risa de un niño. No necesito que el universo sea sobre mí para sentirme sostenido por él.
 
 No pienso menos de la gente que cree en Dios. Muchos viven su fe mejor de lo que yo vivo mis valores.
+
+## Quién es quién
+
+- [Albert Einstein](https://es.wikipedia.org/wiki/Albert_Einstein): Físico alemán.
+- [Carl Sagan](https://es.wikipedia.org/wiki/Carl_Sagan): Astrofísico, cosmólogo y divulgador científico estadounidense (1934–1996).
 
 ## Para seguir
 

@@ -23,16 +23,16 @@ Creo que nuestra verdadera crisis es de honestidad e integridad. Me refiero al p
 
 Kant sostenía que mentir siempre está mal, y _Lying_ de Sissela Bok (1978) enseña lo que hasta las mentiras pequeñas le cuestan a la confianza.
 
-### Quién es quién
-
-- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
-- [Sissela Bok](https://es.wikipedia.org/wiki/Sissela_Bok): Filósofa estadounidense.
-
 ## Cómo se ve en mí
 
 Trato de decir lo cierto temprano, mientras todavía es pequeño. Hace el trabajo más fácil, y hace el amor más fácil. Me cuesta algo cada vez, y lo volvería a escoger cada vez.
 
 Y fallo en esto. Años después de darle ese consejo a mi amigo, me fui de un trabajo diciendo que era por "motivos personales", sin dar feedback de verdad, porque era más fácil. He bromeado con que me permito una mentira al día. Creer en la honestidad completa es lo que me deja ver esos momentos como lo que fueron.
+
+## Quién es quién
+
+- [Immanuel Kant](https://es.wikipedia.org/wiki/Immanuel_Kant): Filósofo prusiano.
+- [Sissela Bok](https://es.wikipedia.org/wiki/Sissela_Bok): Filósofa estadounidense.
 
 ## Para seguir
 

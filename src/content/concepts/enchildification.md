@@ -14,13 +14,13 @@ The cost isn't that adults play. Play is good. The cost is adults who never get 
 
 The political theorist Benjamin Barber made a similar argument in _Consumed_ (2007), about markets that infantilize adults.
 
-### Who's who
-
-- [Benjamin Barber](https://en.wikipedia.org/wiki/Benjamin_Barber): American political theorist (1939–2017).
-
 ## How it shows up for me
 
 I noticed it watching one of my kids play a game, and then realizing the apps on my own phone used the exact same tricks on me. I want to keep my playfulness and lose the part that's being trained.
+
+## Who's who
+
+- [Benjamin Barber](https://en.wikipedia.org/wiki/Benjamin_Barber): American political theorist (1939–2017).
 
 ## Go next
 

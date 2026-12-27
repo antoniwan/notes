@@ -18,14 +18,14 @@ Think of the last time you felt glad for no reason. What were you doing, or not 
 
 C. S. Lewis set joy apart from both happiness and pleasure (_Surprised by Joy_), and Barbara Fredrickson's research shows positive emotions widen what we notice and can do.
 
-### Who's who
-
-- [C. S. Lewis](https://en.wikipedia.org/wiki/C._S._Lewis): British author, scholar and lay theologian (1898–1963).
-- [Barbara Fredrickson](https://en.wikipedia.org/wiki/Barbara_Fredrickson): American psychologist who studies positive emotions.
-
 ## How it shows up for me
 
 I call joy the tool that keeps me healthy. It comes to me two ways: through deliberate action, like cooking or building something, and through rest. On my ranked list of values it sits near the bottom, which confuses people. The rank is just for making decisions easier. These values are my operating system, and they're equally important. And joy, always. I'm a joyful person.
+
+## Who's who
+
+- [C. S. Lewis](https://en.wikipedia.org/wiki/C._S._Lewis): British author, scholar and lay theologian (1898–1963).
+- [Barbara Fredrickson](https://en.wikipedia.org/wiki/Barbara_Fredrickson): American psychologist who studies positive emotions.
 
 ## Go next
 

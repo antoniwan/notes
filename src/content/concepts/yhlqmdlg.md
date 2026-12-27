@@ -15,14 +15,14 @@ For me it's been a personal operating principle: radical autonomy, nobody tells 
 
 Isaiah Berlin's "Two Concepts of Liberty" (1958) separates freedom from interference from the freedom to steer your own life.
 
-### Who's who
-
-- [Bad Bunny](https://en.wikipedia.org/wiki/Bad_Bunny): Puerto Rican rapper (born 1994).
-- [Isaiah Berlin](https://en.wikipedia.org/wiki/Isaiah_Berlin): British philosopher (1909–1997).
-
 ## How it shows up for me
 
 Forty years of YHLQMDLG met its first absolute limit with a newborn. A baby's needs don't negotiate. I'm still autonomous, I think, but now I choose what I give up instead of pretending I don't have to.
+
+## Who's who
+
+- [Bad Bunny](https://en.wikipedia.org/wiki/Bad_Bunny): Puerto Rican rapper (born 1994).
+- [Isaiah Berlin](https://en.wikipedia.org/wiki/Isaiah_Berlin): British philosopher (1909–1997).
 
 ## Go next
 

@@ -12,14 +12,14 @@ You're about to say what you actually want, and right then out comes the "lol," 
 
 Psychologists call a cousin of this self-handicapping (Berglas and Jones, 1978): setting up an excuse before the attempt.
 
-### Who's who
-
-- **Steven Berglas**: American psychologist.
-- [Edward E. Jones](https://en.wikipedia.org/wiki/Edward_E._Jones): American social psychologist.
-
 ## How it shows up for me
 
 I do this constantly in writing and in texts. Now when I see "lol" after something I care about, I delete the "lol" and leave the sentence standing.
+
+## Who's who
+
+- **Steven Berglas**: American psychologist.
+- [Edward E. Jones](https://en.wikipedia.org/wiki/Edward_E._Jones): American social psychologist.
 
 ## Go next
 

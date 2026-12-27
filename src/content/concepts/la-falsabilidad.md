@@ -13,13 +13,13 @@ Una afirmación es falsable cuando dice qué observación la probaría falsa. Ka
 
 "Todo lo que pasa confirma mi teoría" suena fuerte. En realidad es señal de que la teoría no está diciendo nada.
 
-### Quién es quién
-
-- [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
-
 ## Cómo se ve en mí
 
 La uso más que nada conmigo. Cuando estoy seguro de las intenciones de alguien, me pregunto: ¿qué tendría que hacer esa persona para que yo cambie de opinión? Si la respuesta es "nada," no la estoy leyendo, la estoy escribiendo.
+
+## Quién es quién
+
+- [Karl Popper](https://es.wikipedia.org/wiki/Karl_Popper): Filósofo austriaco.
 
 ## Para seguir
 

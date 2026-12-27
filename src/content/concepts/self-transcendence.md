@@ -13,14 +13,14 @@ Late in his life, Abraham Maslow added a level above self-actualization in his h
 
 It changes the top of the pyramid from "become your best self" to "give your best self away."
 
-### Who's who
-
-- [Abraham Maslow](https://en.wikipedia.org/wiki/Abraham_Maslow): American psychologist (1908–1970).
-- **Mark Koltko-Rivera**: American psychologist.
-
 ## How it shows up for me
 
 I use it as a lens on my impulses: does this make me more than myself, or does it only protect me? When I'm angry at a tech company, I can just feel contempt, or I can turn it into an essay or a lesson for my kids. The second one is transcendence. The first one is just a mood.
+
+## Who's who
+
+- [Abraham Maslow](https://en.wikipedia.org/wiki/Abraham_Maslow): American psychologist (1908–1970).
+- **Mark Koltko-Rivera**: American psychologist.
 
 ## Go next
 

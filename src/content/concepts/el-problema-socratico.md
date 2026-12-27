@@ -13,7 +13,11 @@ Sócrates nunca escribió nada. Casi todo lo que sabemos de su filosofía nos ll
 
 David Deutsch saca la lección general. Comunicar ideas nuevas, aun las sencillas como unas direcciones, depende de adivinar de los dos lados y es inherentemente falible. Ni la inteligencia ni la devoción protegen contra eso. Lo que se debe asumir es que los malentendidos están en todas partes.
 
-### Quién es quién
+## Cómo se ve en mí
+
+Me hace más humilde cuando me malinterpretan y cuando malinterpreto a otros. Cuando algo que dije cae mal, asumo que la brecha es normal, no maliciosa, y lo vuelvo a intentar.
+
+## Quién es quién
 
 - [David Deutsch](https://es.wikipedia.org/wiki/David_Deutsch): Físico británico.
 - [Sócrates](https://es.wikipedia.org/wiki/S%C3%B3crates): Filósofo griego clásico ateniense.
@@ -21,10 +25,6 @@ David Deutsch saca la lección general. Comunicar ideas nuevas, aun las sencilla
 - [Jenofonte](https://es.wikipedia.org/wiki/Jenofonte): Historiador, militar y filósofo de la Antigua Grecia (c. 431 a.C.-354 a.C.).
 - [Aristófanes](https://es.wikipedia.org/wiki/Arist%C3%B3fanes): Comediógrafo de la Antigua Grecia.
 - [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
-
-## Cómo se ve en mí
-
-Me hace más humilde cuando me malinterpretan y cuando malinterpreto a otros. Cuando algo que dije cae mal, asumo que la brecha es normal, no maliciosa, y lo vuelvo a intentar.
 
 ## Para seguir
 

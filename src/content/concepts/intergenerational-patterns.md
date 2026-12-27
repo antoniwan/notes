@@ -14,14 +14,14 @@ Domains worth watching: parenting, emotion, masculinity, money, and truth.
 
 Selma Fraiberg called them "ghosts in the nursery" (1975), and Murray Bowen's family systems theory calls it multigenerational transmission.
 
-### Who's who
-
-- [Selma Fraiberg](https://en.wikipedia.org/wiki/Selma_Fraiberg): American child psychologist (1918–1981).
-- [Murray Bowen](https://en.wikipedia.org/wiki/Murray_Bowen): American physician, family therapist, and academic (1913–1990).
-
 ## How it shows up for me
 
 I'm trying to build secure attachment for my kids, values I actually live, and relationships that are real. I want the legacy to be a practice, not a brand. I'm also clear that I'm passing things down I can't see yet. My kids will have their own list.
+
+## Who's who
+
+- [Selma Fraiberg](https://en.wikipedia.org/wiki/Selma_Fraiberg): American child psychologist (1918–1981).
+- [Murray Bowen](https://en.wikipedia.org/wiki/Murray_Bowen): American physician, family therapist, and academic (1913–1990).
 
 ## Go next
 

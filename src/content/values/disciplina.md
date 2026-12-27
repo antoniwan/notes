@@ -18,13 +18,13 @@ La palabra de Aristóteles era _enkrateia_, dominio de uno mismo, lo contrario d
 
 ¿Qué promesa pequeña contigo mismo dejaste pasar esta semana? ¿Y quién terminó pagándola?
 
-### Quién es quién
-
-- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
-
 ## Cómo se ve en mí
 
 Mi versión en una oración: me presento, al 100%, para mí primero. No por egoísmo. Si no cumplo las promesas que me hago, como el ejercicio, el sueño o el trabajo que dije que iba a terminar, tengo menos que darles a los demás. ¿Siempre lo vivo? Me gusta pensar que sí. Hay semanas mejores que otras.
+
+## Quién es quién
+
+- [Aristóteles](https://es.wikipedia.org/wiki/Arist%C3%B3teles): Filósofo griego.
 
 ## Para seguir
 

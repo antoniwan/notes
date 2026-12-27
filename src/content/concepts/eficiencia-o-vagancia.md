@@ -12,10 +12,6 @@ Una prueba sencilla. La **eficiencia** es quitar pasos que no añaden valor. La 
 
 La vagancia muchas veces parece eficiencia por un tiempo. Es solo vagancia a la que todavía no le han pasado la factura.
 
-### Quién es quién
-
-- [Larry Wall](https://es.wikipedia.org/wiki/Larry_Wall): Programador y escritor estadounidense.
-
 ## La vagancia buena
 
 La vagancia tiene mala fama, pero cierto tipo es un método: negarse a hacer la misma cosa tediosa dos veces. Sus herramientas son automatizar procesos, volver a aprender lo fundamental, planificar y ejecutar con cuidado, y volverte experto en las partes más difíciles para que dejen de serlo.
@@ -29,6 +25,10 @@ Larry Wall, el creador del lenguaje Perl, puso la vagancia como la primera virtu
 Soy vago. De verdad. La eficiencia es vagancia inteligente, y lo creo desde hace mucho. El truco está en la palabra _inteligente_: solo cuenta cuando el atajo es real, y no solo un paso que me estoy saltando.
 
 La diferencia la aprendí programando. Seguía haciendo commits directo a la rama principal porque se sentía más rápido. Veintidós commits salieron bien. Luego uno rompió el login, y había cambiado cinco segundos de crear una rama por treinta minutos de limpieza. No le digo vago a nadie por hacer lo mismo. Pero sé que en mí fue vagancia, porque sabía hacerlo mejor y me lo salté igual.
+
+## Quién es quién
+
+- [Larry Wall](https://es.wikipedia.org/wiki/Larry_Wall): Programador y escritor estadounidense.
 
 ## Para seguir
 

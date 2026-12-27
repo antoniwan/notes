@@ -13,13 +13,13 @@ Arthur C. Clarke dijo que hay dos razones por las que no anticipamos el futuro: 
 
 Así que nuestros pronósticos salen planos: una versión un poquito retocada de hoy.
 
-### Quién es quién
-
-- [Arthur C. Clarke](https://es.wikipedia.org/wiki/Arthur_C._Clarke): Escritor inglés.
-
 ## Cómo se ve en mí
 
 Lo he hecho en el trabajo: ver claramente hacia dónde iba algo y suavizarlo con un "hay que estar pendientes". Ahora trato de decir la versión atrevida, marcarla como predicción, y dejar que vengan los escépticos.
+
+## Quién es quién
+
+- [Arthur C. Clarke](https://es.wikipedia.org/wiki/Arthur_C._Clarke): Escritor inglés.
 
 ## Para seguir
 

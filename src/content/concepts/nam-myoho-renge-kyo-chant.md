@@ -18,15 +18,15 @@ Nam-myoho-renge-kyo is the phrase chanted in the Buddhist practice founded by Ni
 
 Myoho-renge-kyo is the Japanese title of the Lotus Sutra. The Soka Gakkai describes the whole phrase as a vow: the determination not to give up in the face of difficulty, and to help others not give up either.
 
-### Who's who
-
-- [Nichiren](https://en.wikipedia.org/wiki/Nichiren): Japanese Buddhist monk who founded Nichiren Buddhism (1222–1282).
-
 ## How it shows up for me
 
 I'm not Buddhist, and I don't believe in God, but I have chanted it in hard moments. The vow part speaks to me: refusing to give up, out loud, with others in mind.
 
 This entry is only the Soka Gakkai's own explanation. I haven't studied the Lotus Sutra or Nichiren's writings.
+
+## Who's who
+
+- [Nichiren](https://en.wikipedia.org/wiki/Nichiren): Japanese Buddhist monk who founded Nichiren Buddhism (1222–1282).
 
 ## Go next
 

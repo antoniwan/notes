@@ -19,13 +19,13 @@ A healthy piece is heavy on the first two, honest about the third, and light on 
 
 Robert Entman's definition of framing (1993) is the academic version: selecting some aspects of reality and making them more salient.
 
-### Who's who
-
-- [Robert Entman](https://en.wikipedia.org/wiki/Robert_Entman): American political scientist.
-
 ## How it shows up for me
 
 I built it because I couldn't read the news anymore without feeling played. Now I read with the layers in mind, and when a story is mostly layer four, I close the tab.
+
+## Who's who
+
+- [Robert Entman](https://en.wikipedia.org/wiki/Robert_Entman): American political scientist.
 
 ## Go next
 

@@ -15,10 +15,6 @@ John Gottman calls it the most corrosive of the "four horsemen" in a relationshi
 
 A simple formula: contempt is observation plus a status verdict. "This is happening" is observation. "This is happening, and they're lesser for it, and I'm above it" is contempt.
 
-### Who's who
-
-- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
-
 ## When it's really grief
 
 "People suck" can feel like a judgment, but often it's grief looking for an exit. You take in harm you can't do anything about, the moral energy has nowhere to go, and a verdict on a whole category ends both the inquiry and the obligation.
@@ -30,6 +26,10 @@ The targeting isn't about guilt. It's about proximity. The charge lands on whate
 I have more of it than I'd like, especially toward groups in the news. The test I use when I write: which clause is doing the work, the observation or the verdict? If it's the verdict, I rewrite.
 
 When I asked myself what had happened in the ten minutes before the reflex rose, the answer was always intake: the news, a crime, a war I can't stop. Then some random group, parents, drivers, men, took the hit. Now, when I feel it coming, I try to ask what I'm grieving instead. It's usually sadder, and more honest.
+
+## Who's who
+
+- [John Gottman](https://en.wikipedia.org/wiki/John_Gottman): American psychologist (born 1942).
 
 ## Go next
 

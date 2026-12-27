@@ -13,14 +13,14 @@ John Cleese dice que la creatividad necesita un "oasis de silencio": un espacio 
 
 Richard Hamming hizo algo parecido por años, guardando los viernes en la tarde para "grandes pensamientos" sobre hacia dónde iba la computación. Decía que valía la pena dedicarle el 10% de su tiempo, porque si no te quedas inmerso en el mar de detalles, como un marinero borracho cuyos pasos al azar se cancelan unos a otros.
 
-### Quién es quién
-
-- [John Cleese](https://es.wikipedia.org/wiki/John_Cleese): Actor británico, miembro de Monty Python.
-- [Richard Hamming](https://es.wikipedia.org/wiki/Richard_Hamming): Profesor universitario estadounidense.
-
 ## Cómo se ve en mí
 
 Mi oasis es temprano en la mañana, antes de que nadie más se despierte. Cuando me lo salto una semana, siento cómo mi trabajo se vuelve reactivo.
+
+## Quién es quién
+
+- [John Cleese](https://es.wikipedia.org/wiki/John_Cleese): Actor británico, miembro de Monty Python.
+- [Richard Hamming](https://es.wikipedia.org/wiki/Richard_Hamming): Profesor universitario estadounidense.
 
 ## Para seguir
 

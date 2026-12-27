@@ -13,14 +13,14 @@ Charlie Munger advertía contra la "envidia de la física": la tentación de apr
 
 El balance de Munger es tomar el rigor de las ciencias duras, sobre todo sobre causa y efecto, respetando lo enredados que son de verdad estos sistemas. La precisión falsa lleva a la confianza falsa, y la confianza falsa lleva a errores caros.
 
-### Quién es quién
-
-- [Charlie Munger](https://es.wikipedia.org/wiki/Charlie_Munger): Empresario estadounidense.
-- [Albert Einstein](https://es.wikipedia.org/wiki/Albert_Einstein): Físico alemán.
-
 ## Cómo se ve en mí
 
 Me encanta una buena hoja de cálculo, así que soy vulnerable a esto. Cuando un modelo de mi presupuesto o de mi semana se ve demasiado limpio, asumo que algo importante se quedó fuera.
+
+## Quién es quién
+
+- [Charlie Munger](https://es.wikipedia.org/wiki/Charlie_Munger): Empresario estadounidense.
+- [Albert Einstein](https://es.wikipedia.org/wiki/Albert_Einstein): Físico alemán.
 
 ## Para seguir
 
