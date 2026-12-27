@@ -11,6 +11,8 @@ topic: 'los errores'
 
 Todo el mundo sabe que va a cometer errores. Y aun así, después de uno, casi todos nos hablamos como si nos hubieran cogido en algo imperdonable.
 
+Quizás sí. Hay errores así de grandes. Hazte responsable, repara lo que puedas y perdónate de todos modos, porque tropezar, experimentar y probar lo que quizás no funcione es lo que es ser humano. Nadie recibe la versión sin los tropiezos.
+
 La versión sencilla es corta. Soy humano y voy a cometer errores. Y está bien. Un error es información, no un veredicto.
 
 Piensa en lo que te dijiste después del último. ¿Se lo dirías a un amigo?

@@ -11,6 +11,8 @@ topic: 'mistakes'
 
 Everyone knows they'll make mistakes. And still, after one, most of us talk to ourselves like we just got caught at something unforgivable.
 
+Maybe you did. Some mistakes are that big. Own it, repair what you can, and forgive yourself anyway, because stumbling, experimenting and trying the thing that might not work is what being human is. Nobody gets the version without the missteps.
+
 The plain version is short. I'm human, and I'm going to make mistakes. And that's okay. A mistake is information, not a verdict.
 
 Think about what you said to yourself after your last one. Would you say that to a friend?
