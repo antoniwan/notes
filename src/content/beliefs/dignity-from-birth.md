@@ -11,7 +11,7 @@ topic: dignity
 
 Watch how someone talks to the cashier, the waiter, the person cleaning the bathroom. You learn a lot about what they think a person is worth. Then listen to how the same person talks about billionaires, or the politicians they can't stand. That tells you just as much.
 
-Here's what I believe: every human being deserves dignity from the moment they are born. Not dignity you earn, and not the polite fake kind. The basic, real kind, the same for everyone. And it runs both ways. Nobody is beneath it, and nobody is above it either. The richest person alive gets the same dignity as the person who cleans their office. That's not a pass for what they do: you can judge the act as hard as it deserves. But the person stays a person.
+Here's what I believe: every human being deserves dignity from the moment they are born. Not dignity you earn, and not the polite fake kind. The basic, real kind, the same for everyone. And it runs both ways. Nobody is beneath it, and nobody is above it either. The richest person alive gets the same dignity as the person who cleans their office. That's not a pass for what they do: you can judge the act as hard as it deserves. But the person stays a person. The moment you decide someone is beneath you, the act stops mattering and the verdict takes over, and that's [contempt](/field-guide/concepts/contempt).
 
 It's worth asking yourself, honestly: who do you look past without meaning to? And who have you decided doesn't deserve it anymore?
 
@@ -31,3 +31,4 @@ And I fail at this, often when I'm angry. I've called strangers names. I've caug
 
 - [Front Row to the End of the World](/p/front-row-to-the-end-of-the-world), where I name names.
 - [Honesty](/field-guide/values/honesty), which is how I catch myself.
+- [Contempt](/field-guide/concepts/contempt), what happens when you decide someone is beneath you.
