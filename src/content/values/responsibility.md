@@ -3,20 +3,20 @@ title: 'Responsibility'
 summary: "A title says what I'm called. Responsibility is what I'm counted on for."
 language: en
 translationGroup: responsibility
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
 
-There are two ways to get responsibility wrong. You can carry less than is yours, or you can carry everything, including what belongs to other people.
+Responsibility is owning what's yours to answer for: your choices, your messes, and the people who depend on you. It also points forward. It isn't only cleaning up after the past, it's preparing for what comes next.
 
-Responsibility is owning what's yours to answer for: your choices, your messes, and the people who depend on you. It also points forward. Responsibility isn't only cleaning up after the past, it's preparing for what comes next.
+There are two ways to get it wrong. The first is carrying less than is yours: the dishes you leave for someone else, the mistake you explain away, the call you keep not making. That one is easy to spot, at least in other people.
 
-The second mistake is the sneaky one, because it looks like virtue. Taking on more than your share can feel generous. Often it's control, and it wears you out.
+The second is carrying more than is yours: fixing problems nobody asked you to fix, taking on other people's choices as if they were your job. That one is sneaky, because it looks like virtue. It can feel generous. Often it's control, and it wears you out.
 
 Here's a question that cuts both ways: what are you carrying that isn't yours, and what's yours that you've left for someone else?
 
-Hans Jonas's _The Imperative of Responsibility_ (1979) argues for responsibility that looks forward, to what our actions will cause.
+The German-American philosopher Hans Jonas argued in _The Imperative of Responsibility_ (1979) for a responsibility that looks forward, to what our actions will cause.
 
 ## How it shows up for me
 
