@@ -16,7 +16,7 @@ Eso no quiere decir que todo silencio sea bueno. A veces el silencio es solo una
 
 La próxima vez que todo se calme, fíjate cuánto tardas en buscar algo que hacer.
 
-Pascal escribió que nuestros problemas vienen de no poder quedarnos tranquilos solos en un cuarto. En un estudio de 2014 (Wilson y colegas), mucha gente prefirió un choque eléctrico leve a quince minutos a solas con sus pensamientos.
+Blaise Pascal, el matemático y filósofo francés del siglo 17, escribió que nuestros problemas vienen de no poder quedarnos tranquilos solos en un cuarto. Unos investigadores lo pusieron a prueba en [un estudio de 2014 publicado en _Science_](https://doi.org/10.1126/science.1250830): a solas con sus pensamientos por quince minutos, dos de cada tres hombres y una de cada cuatro mujeres se dieron por lo menos un choque eléctrico leve antes que quedarse ahí sentados.
 
 ## Cómo se ve en mí
 

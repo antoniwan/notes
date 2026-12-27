@@ -16,7 +16,7 @@ That doesn't make every quiet good. Sometimes quiet is just a conversation nobod
 
 Next time things get quiet, notice how long it takes before you reach for something to do.
 
-Pascal wrote that our troubles come from not being able to sit quietly in a room alone. In a 2014 study (Wilson and colleagues), many people chose a mild electric shock over fifteen minutes alone with their thoughts.
+Blaise Pascal, the 17th-century French mathematician and philosopher, wrote that our troubles come from not being able to sit quietly in a room alone. Researchers tested it in [a 2014 study published in _Science_](https://doi.org/10.1126/science.1250830): left alone with their thoughts for fifteen minutes, two out of three men and one in four women gave themselves at least one mild electric shock rather than just sit there.
 
 ## How it shows up for me
 

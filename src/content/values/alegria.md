@@ -8,9 +8,9 @@ revised: 2026-12-26
 
 ## Qué es
 
-La alegría es un contento que no necesita razón. Puede venir de hacer algo bien, y puede venir de no hacer nada.
+La alegría es un contento que no necesita razón. Puede venir de hacer algo bien, y puede venir de no hacer nada. Un vaso de agua con muchísimo hielo. Una canción que suena justo en el momento correcto. Ver a alguien que quieres recibir una buena noticia y sentirla como tuya, lo que algunos psicólogos llaman _freudenfreude_, lo contrario feliz del _schadenfreude_.
 
-Es fácil ver la alegría como un premio, lo que te ganas cuando terminas el trabajo. Yo creo que funciona al revés. La alegría es parte de lo que te mantiene bien para poder trabajar. Una tarde de descanso de verdad no es tiempo perdido, y tampoco lo es una hora en algo que no tiene más propósito que gustarte.
+Es fácil ver la alegría como un premio, lo que te ganas cuando terminas el trabajo. Yo creo que funciona al revés. La alegría es un motor. Es parte de lo que te mantiene andando, y bien para poder trabajar. Una tarde de descanso de verdad no es tiempo perdido, y tampoco lo es una hora en algo que no tiene más propósito que gustarte.
 
 La alegría tampoco es estar contento todo el tiempo. Puede estar al lado de un día difícil sin hacerse de la vista larga.
 

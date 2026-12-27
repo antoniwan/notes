@@ -8,9 +8,9 @@ revised: 2026-12-26
 
 ## What it is
 
-Joy is gladness that doesn't need a reason. It can come from doing something well, and it can come from doing nothing at all.
+Joy is gladness that doesn't need a reason. It can come from doing something well, and it can come from doing nothing at all. A glass of water with way too much ice. A song that comes on at the right moment. Watching someone you love get good news and feeling it like it's yours, what some psychologists call _freudenfreude_, the happy opposite of _schadenfreude_.
 
-It's easy to treat joy as a reward, the thing you get once the work is done. I think it works the other way around. Joy is part of what keeps you well enough to do the work. An afternoon of real rest isn't wasted, and neither is an hour spent on something with no point except that you like it.
+It's easy to treat joy as a reward, the thing you get once the work is done. I think it works the other way around. Joy is a motor. It's part of what keeps you going, and well enough to do the work. An afternoon of real rest isn't wasted, and neither is an hour spent on something with no point except that you like it.
 
 Joy also isn't the same as being cheerful all the time. It can sit next to a hard day without pretending the hard day isn't there.
 
