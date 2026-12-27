@@ -22,7 +22,7 @@ Think about your last frustrating conversation. Who was going faster? What would
 
 ## How it shows up for me
 
-This one is me. My old pattern was to think and answer in one burst. The new one is sequential: listen, understand, process, then respond. It's slower, it lowers friction, and it reads as care, which is what I meant all along.
+The one going fast, sure and complete is me. My old pattern was to think and answer in one burst. The new one is sequential: listen, understand, process, then respond. It's slower, it lowers friction, and it reads as care, which is what I meant all along.
 
 Part of it is calibration: learning which forms of communication actually land with a particular person, versus what feels natural for me to say.
 

@@ -3,7 +3,7 @@ title: 'Conocimiento de Planck vs. conocimiento de chofer'
 summary: 'Entender de verdad, versus poder repetir las palabras.'
 language: es
 translationGroup: planck-knowledge
-revised: 2026-10-27
+revised: 2026-12-27
 origin: 'Charlie Munger, discurso de graduación en USC (2007), vía las notas de Noah Zender'
 ---
 
@@ -15,7 +15,7 @@ El **conocimiento de Planck** es de la gente que pagó el precio y de verdad ent
 
 ## Cómo se ve en mí
 
-Con la IA, el conocimiento de chofer nunca ha sido tan barato, para mí también. Mi prueba es si puedo contestar la segunda pregunta sin buscar nada. Si no puedo, todavía no lo sé de verdad.
+Con la IA, el conocimiento de chofer nunca ha sido tan barato, para mí también. Mi prueba es la pregunta de seguimiento: ¿puedo contestar el próximo "¿pero por qué?" sin buscar nada? Si no puedo, todavía no lo sé de verdad.
 
 ## Quién es quién
 

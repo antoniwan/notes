@@ -3,7 +3,7 @@ title: 'Eficiencia'
 summary: 'Mi superpoder en un escritorio. Un estorbo peinando a mi hija.'
 language: es
 translationGroup: efficiency
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## Qué es
@@ -14,7 +14,7 @@ La eficiencia es lograr el resultado con el menor desperdicio de tiempo, dinero 
 
 También corta para el otro lado. Ser lento donde la rapidez importa le gasta el tiempo a otra persona.
 
-Aristóteles separó el hacer, que busca un producto, del actuar, que vale por sí mismo. La eficiencia le pertenece al primero.
+Aristóteles separó el hacer, que busca un producto, del actuar, que vale por sí mismo. La eficiencia le pertenece al hacer.
 
 ¿Qué estás optimizando ahora mismo que nunca fue hecho para terminarse rápido?
 

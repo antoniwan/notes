@@ -3,7 +3,7 @@ title: 'Efficiency'
 summary: "My superpower at a desk. A liability while brushing my daughter's hair."
 language: en
 translationGroup: efficiency
-revised: 2026-12-26
+revised: 2026-12-27
 ---
 
 ## What it is
@@ -14,7 +14,7 @@ Efficiency is getting the result with the least wasted time, money, or effort. W
 
 It cuts the other way too. Being slow where speed matters spends someone else's time.
 
-Aristotle separated making, done for a product, from acting, done for its own sake. Efficiency belongs to the first.
+Aristotle separated making, done for a product, from acting, done for its own sake. Efficiency belongs to making.
 
 What are you optimizing right now that was never meant to be finished quickly?
 

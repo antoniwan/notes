@@ -20,7 +20,7 @@ La terapia de aceptación y compromiso usa una prueba parecida: ¿esto es un pas
 
 ## Cómo se ve en mí
 
-Me puse tres principios: disciplina, intención, y después precisión. La intención pregunta si voy en la dirección correcta. La precisión pregunta si estoy poniendo el esfuerzo exactamente donde va. Esta la uso más de noche, cuando tengo el teléfono en la mano.
+Me puse tres principios: disciplina, intención, y después precisión. La intención pregunta si voy en la dirección correcta. La precisión pregunta si estoy poniendo el esfuerzo exactamente donde va. A la intención es a la que más acudo de noche, cuando tengo el teléfono en la mano.
 
 ## Para seguir
 

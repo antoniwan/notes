@@ -3,7 +3,7 @@ title: 'Aprender suma, el Camino resta'
 summary: 'Aprender gana algo cada día. La práctica, en el sentido taoísta, suelta algo cada día.'
 language: es
 translationGroup: learning-adds-the-way-subtracts
-revised: 2026-10-27
+revised: 2026-12-27
 origin: 'Laozi, Tao Te Ching, capítulos 47 y 48'
 ---
 
@@ -15,7 +15,7 @@ Las dos sirven. Solo que no son el mismo trabajo.
 
 ## Cómo se ve en mí
 
-Soy muy bueno en la primera operación y torpe en la segunda. Mis notas, mis herramientas, mis sistemas: siempre añadiendo. La Guía de campo es en parte un ejercicio de resta, quedarme solo con lo que ayuda.
+Soy muy bueno sumando y torpe soltando. Mis notas, mis herramientas, mis sistemas: siempre añadiendo. La Guía de campo es en parte un ejercicio de resta, quedarme solo con lo que ayuda.
 
 También me cogí, escribiendo sobre el Tao, llamando "natural" la conducta de cierta gente con una mueca. Lo que significa que el desprecio era mío.
 

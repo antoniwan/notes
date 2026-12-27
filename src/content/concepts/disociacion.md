@@ -3,7 +3,7 @@ title: 'Disociación'
 summary: 'Una desconexión entre cosas que suelen ir juntas: el yo, el entorno, las emociones, la memoria, el cuerpo. Casi siempre es normal, a veces no.'
 language: es
 translationGroup: dissociation
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## Qué es
@@ -16,7 +16,7 @@ La disociación es un espectro, y casi toda es cotidiana:
 
 ## Cómo se ve en mí
 
-Cuando uso la palabra, me refiero a la primera: la hora que desaparece en el celular, el viaje que no recuerdo. Nombrarlo me ayuda a notar cuándo me estoy desconectando en vez de descansar.
+Cuando uso la palabra, me refiero a la cotidiana: la hora que desaparece en el celular, el viaje que no recuerdo. Nombrarlo me ayuda a notar cuándo me estoy desconectando en vez de descansar.
 
 Si las formas por estrés o clínicas te suenan familiares, vale la pena hablarlo con un profesional.
 

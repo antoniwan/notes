@@ -3,7 +3,7 @@ title: 'The ever-expanding universe'
 summary: "You don't need a god to feel held by the world. What you can see, touch and feel is enough to be grateful for."
 language: en
 translationGroup: the-ever-expanding-universe
-revised: 2026-12-26
+revised: 2026-12-27
 topic: 'meaning'
 ---
 
@@ -13,7 +13,7 @@ You don't need a god to feel held by the world. The universe you can see, touch 
 
 The way I say it is blunter: "I don't believe in God. I believe in the ever-expanding universe: the one I can see, touch, and feel. I believe in your smile. I believe in the sun that warms me, gives me energy, and sustains me every day of my life, with consistency, with discipline, without failing."
 
-You don't have to agree with the first sentence to try the rest. What ordinary, physical thing today made you glad to exist?
+You don't have to agree with me about God to try the rest. What ordinary, physical thing today made you glad to exist?
 
 ## Where it comes from
 

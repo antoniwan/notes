@@ -3,14 +3,14 @@ title: 'El doble carril'
 summary: 'Procesar lo que sientes mientras también sigues cómo le está cayendo a la otra persona, en tiempo real.'
 language: es
 translationGroup: dual-tracking
-revised: 2026-10-27
+revised: 2026-12-27
 ---
 
 ## Qué es
 
 El doble carril (_dual-tracking_) es llevar dos canales a la vez en una conversación: tu proceso de adentro (lo que sientes, lo que piensas, lo que quieres decir) y una lectura en vivo de cómo tus palabras le están cayendo a la otra persona.
 
-Casi todos podemos con uno a la vez. Bajo presión, el segundo canal suele ser el primero que se cae.
+Casi todos podemos con uno a la vez. Bajo presión, la lectura de la otra persona suele ser lo primero que se cae.
 
 ## Cómo se ve en mí
 

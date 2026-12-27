@@ -3,7 +3,7 @@ title: 'El universo en expansión'
 summary: 'No necesitas un dios para sentirte sostenido por el mundo. Lo que puedes ver, tocar y sentir basta para dar gracias.'
 language: es
 translationGroup: the-ever-expanding-universe
-revised: 2026-12-26
+revised: 2026-12-27
 topic: 'el sentido'
 ---
 
@@ -13,7 +13,7 @@ No necesitas un dios para sentirte sostenido por el mundo. El universo que puede
 
 Yo lo digo más directo: "No creo en Dios. Creo en el universo en expansión: el que puedo ver, tocar y sentir. Creo en tu sonrisa. Creo en el sol que me calienta, me da energía, y me sostiene todos los días de mi vida, con consistencia, con disciplina, sin fallar".
 
-No tienes que estar de acuerdo con la primera oración para probar el resto. ¿Qué cosa sencilla y física te hizo hoy sentir contento de existir?
+No tienes que estar de acuerdo conmigo sobre Dios para probar el resto. ¿Qué cosa sencilla y física te hizo hoy sentir contento de existir?
 
 ## De dónde viene
 

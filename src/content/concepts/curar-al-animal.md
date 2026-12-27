@@ -10,7 +10,7 @@ revised: 2026-12-27
 
 Curar al animal, como se cura una colección, es aceptar que eres un mamífero y escoger qué patrones de mamífero alimentar: los que crean, sintonizan y descansan, o los que consumen, hacen scroll y compran.
 
-Mucho de la vida moderna alimenta al segundo animal y mata de hambre al primero. El celular a medianoche, la merienda que en verdad no querías, el carrito lleno de cosas que no vas a usar. Ese también es un animal, y hay mucha gente a la que le pagan por alimentarlo. La vieja división entre "inteligencia" y "animalidad" no corresponde a cómo funcionan los cuerpos. La jugada no es trascender al animal. Es curarlo: escoger qué alimentar, y ponerle límites al resto.
+Mucho de la vida moderna alimenta al animal que consume y mata de hambre al que crea. El celular a medianoche, la merienda que en verdad no querías, el carrito lleno de cosas que no vas a usar. Ese también es un animal, y hay mucha gente a la que le pagan por alimentarlo. La vieja división entre "inteligencia" y "animalidad" no corresponde a cómo funcionan los cuerpos. La jugada no es trascender al animal. Es curarlo: escoger qué alimentar, y ponerle límites al resto.
 
 La filósofa Mary Midgley argumentó en _Beast and Man_ (1978) que la razón es parte de nuestra naturaleza animal, no su contrario.
 

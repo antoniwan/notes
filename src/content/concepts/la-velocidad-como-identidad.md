@@ -20,7 +20,7 @@ La solución no es trabajar más lento. Es darte cuenta de por qué vas rápido,
 
 ## Cómo se ve en mí
 
-Este es mío. Esa pregunta es la prueba que uso, y la regla a la que sigo volviendo es corta: hazte lento al mostrarlo, no al trabajarlo.
+La velocidad como identidad es mía. "¿Estoy haciendo esto para el récord, o para la relación?" es la prueba que uso, y la regla a la que sigo volviendo es corta: hazte lento al mostrarlo, no al trabajarlo.
 
 ## Quién es quién
 

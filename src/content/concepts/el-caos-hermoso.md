@@ -18,7 +18,7 @@ El maestro de mindfulness Jon Kabat-Zinn tomó prestada la "catástrofe completa
 
 ## Cómo se ve en mí
 
-El primer día en casa con un recién nacido me enseñó esto. Todo era ruido y nada iba a tiempo, y en el momento en que dejé de tratar de arreglarlo, pude de verdad disfrutar cargarlo. Todavía busco el control, solo que ahora lo busco un poco más tarde.
+El primer día en casa con un recién nacido me enseñó a dejar de esperar por el orden. Todo era ruido y nada iba a tiempo, y en el momento en que dejé de tratar de arreglarlo, pude de verdad disfrutar cargarlo. Todavía busco el control, solo que ahora lo busco un poco más tarde.
 
 ## Quién es quién
 
