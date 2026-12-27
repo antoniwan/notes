@@ -20,7 +20,7 @@ Think of a conflict you're in right now. Have you said, in plain words, what you
 
 ## How it shows up for me
 
-I learned this one the hard way, in a relationship where communication broke down. After that, I promised myself I'd never let it slide again, and that I'd aim for nonviolent communication, not just more talking. My friend Nizar gave me Rosenberg's book, and working on how I communicate has been transformational every single time. Even after I started to think of myself as a communication expert, I keep practicing and I keep finding gaps. It doesn't end, and that's fine. At work it's the same skill. Most problems I've seen in teams were communication problems wearing a different costume.
+I learned this one the hard way, in a relationship where communication broke down. After that, I promised myself I'd never let it slide again, and that I'd aim for nonviolent communication, not just more talking. My friend Nizar gave me Rosenberg's book back when my communication was, let's say, not so healthy, and working on how I communicate has been transformational every single time. Even after I started to think of myself as a communication expert, I keep practicing and I keep finding gaps. It doesn't end, and that's fine. At work it's the same skill. Most problems I've seen in teams were communication problems wearing a different costume.
 
 ## Go next
 
