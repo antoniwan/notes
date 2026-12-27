@@ -13,6 +13,8 @@ topic: 'el liderazgo'
 
 Creo que solo vale la pena tenerla si va a parar a algo bueno: a querer a la gente, a construir cosas, a proteger lo que importa. La fuerza quiere usarse. Si no la apuntas a algo, ella misma busca a qué darle, y casi siempre es a ganar una discusión.
 
+Y si ahora mismo no tienes a nadie en quien volcarla, todavía te tienes a ti. Apúntala primero a ti: construye una vida, un hogar, una rutina, un círculo que te devuelva más de lo que le das. La fuerza que usas para construirte un ambiente que te multiplique nunca se pierde. Así terminas con más para dar cuando llegue alguien.
+
 Mira tu semana. ¿A dónde se fue tu energía: a construir algo, o a tener la razón?
 
 ## De dónde viene
