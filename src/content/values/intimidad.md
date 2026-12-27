@@ -1,6 +1,6 @@
 ---
 title: 'Intimidad'
-summary: 'Being near someone for real. My first value, and my hardest.'
+summary: 'Being near someone for real. The value I put first, and the one I find hardest.'
 language: en
 translationGroup: intimidad
 revised: 2026-12-26

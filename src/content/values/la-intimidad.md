@@ -1,6 +1,6 @@
 ---
 title: 'Intimidad'
-summary: 'Estar cerca de alguien de verdad. Mi primer valor, y el más difícil.'
+summary: 'Estar cerca de alguien de verdad. El valor que pongo primero, y el que más me cuesta.'
 language: es
 translationGroup: intimidad
 revised: 2026-12-26
