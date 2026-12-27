@@ -12,7 +12,7 @@ Most of us want to run our own lives. Fewer of us notice how often we try to run
 
 Autonomy is being the author of your own choices. Not "nobody tells me what to do," but "I take responsibility for what I do with my life." And the freedom you want for yourself is the same freedom everyone else wants from you.
 
-Kant built ethics on self-legislation, and in psychology Deci and Ryan's self-determination theory lists autonomy as a basic human need.
+Immanuel Kant, the 18th-century German philosopher, built his ethics on the idea that a free person gives themselves the rules they live by. Two centuries later, the psychologists Edward Deci and Richard Ryan found the same thing in their research: autonomy is a basic human need, right next to feeling capable and feeling connected.
 
 Where do you defend your own freedom hard, and quietly manage someone else's?
 

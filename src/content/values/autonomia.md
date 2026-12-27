@@ -12,7 +12,7 @@ Casi todos queremos llevar nuestra propia vida. Pocos nos damos cuenta de cuánt
 
 La autonomía es ser el autor de tus propias decisiones. No "nadie me dice qué hacer", sino "me hago responsable de lo que hago con mi vida". Y la libertad que quieres para ti es la misma que los demás esperan de ti.
 
-Kant construyó la ética sobre darse a uno mismo la ley, y en psicología la teoría de la autodeterminación de Deci y Ryan pone la autonomía como necesidad humana básica.
+Immanuel Kant, el filósofo alemán del siglo 18, construyó su ética sobre la idea de que una persona libre se da a sí misma las reglas con las que vive. Dos siglos después, los psicólogos Edward Deci y Richard Ryan encontraron lo mismo en sus investigaciones: la autonomía es una necesidad humana básica, junto a sentirse capaz y sentirse conectado.
 
 ¿Dónde defiendes tu libertad con uñas y dientes, y a la vez manejas callaíto la de otra persona?
 
