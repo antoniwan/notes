@@ -1,6 +1,6 @@
 ---
 title: Dignity from birth
-summary: Every human being deserves dignity from the moment they are born. Real dignity, not the fake one.
+summary: Every human being deserves dignity from the moment they are born, from the person with nothing to the person with everything.
 language: en
 translationGroup: dignity-from-birth
 revised: 2026-12-26
@@ -9,11 +9,11 @@ topic: dignity
 
 ## The belief
 
-Watch how someone talks to the cashier, the waiter, the person cleaning the bathroom. You learn a lot about what they think a person is worth.
+Watch how someone talks to the cashier, the waiter, the person cleaning the bathroom. You learn a lot about what they think a person is worth. Then listen to how the same person talks about billionaires, or the politicians they can't stand. That tells you just as much.
 
-Here's what I believe: every human being deserves dignity from the moment they are born. Not dignity you earn, and not the polite fake kind. The basic, real kind, the same for everyone.
+Here's what I believe: every human being deserves dignity from the moment they are born. Not dignity you earn, and not the polite fake kind. The basic, real kind, the same for everyone. And it runs both ways. Nobody is beneath it, and nobody is above it either. The richest person alive gets the same dignity as the person who cleans their office. That's not a pass for what they do: you can judge the act as hard as it deserves. But the person stays a person.
 
-It's worth asking yourself, honestly: who do you look past without meaning to?
+It's worth asking yourself, honestly: who do you look past without meaning to? And who have you decided doesn't deserve it anymore?
 
 ## Where it comes from
 

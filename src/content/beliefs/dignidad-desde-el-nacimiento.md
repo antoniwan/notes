@@ -1,6 +1,6 @@
 ---
 title: Dignidad desde el nacimiento
-summary: Todo ser humano merece dignidad desde el momento en que nace. Dignidad real, no la falsa.
+summary: Todo ser humano merece dignidad desde el momento en que nace, desde el que no tiene nada hasta el que lo tiene todo.
 language: es
 translationGroup: dignity-from-birth
 revised: 2026-12-26
@@ -9,11 +9,11 @@ topic: la dignidad
 
 ## La creencia
 
-Fíjate en cómo alguien le habla a la cajera, al mesero, a la persona que limpia el baño. Aprendes mucho sobre lo que esa persona cree que vale un ser humano.
+Fíjate en cómo alguien le habla a la cajera, al mesero, a la persona que limpia el baño. Aprendes mucho sobre lo que esa persona cree que vale un ser humano. Después escucha cómo esa misma persona habla de los billonarios, o de los políticos que no soporta. Eso te dice igual de mucho.
 
-Esto es lo que creo: todo ser humano merece dignidad desde el momento en que nace. No una dignidad que hay que ganarse, ni la versión cortés y falsa. La básica, la real, la misma para todos.
+Esto es lo que creo: todo ser humano merece dignidad desde el momento en que nace. No una dignidad que hay que ganarse, ni la versión cortés y falsa. La básica, la real, la misma para todos. Y va en las dos direcciones. Nadie está por debajo de ella, y nadie está por encima tampoco. La persona más rica del mundo merece la misma dignidad que quien le limpia la oficina. Eso no es un pase para lo que hace: puedes juzgar sus actos con toda la dureza que merezcan. Pero la persona sigue siendo una persona.
 
-Vale la pena preguntarte, con honestidad: ¿a quién pasas por alto sin darte cuenta?
+Vale la pena preguntarte, con honestidad: ¿a quién pasas por alto sin darte cuenta? ¿Y a quién ya decidiste que no se la merece?
 
 ## De dónde viene
 
