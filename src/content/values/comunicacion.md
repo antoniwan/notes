@@ -20,7 +20,7 @@ Piensa en un conflicto que tengas ahora mismo. ¿Has dicho, en palabras sencilla
 
 ## Cómo se ve en mí
 
-Esto lo aprendí a la mala, en una relación donde la comunicación se rompió. Después de eso, me prometí que nunca más la iba a dejar pasar, y que iba a aspirar a la comunicación no violenta, no solo a hablar más. En el trabajo es la misma destreza. Casi todos los problemas que he visto en equipos eran problemas de comunicación disfrazados de otra cosa.
+Esto lo aprendí a la mala, en una relación donde la comunicación se rompió. Después de eso, me prometí que nunca más la iba a dejar pasar, y que iba a aspirar a la comunicación no violenta, no solo a hablar más. Mi amigo Nizar me regaló el libro de Rosenberg, y trabajar en cómo me comunico ha sido transformador cada vez. Aun después de que empecé a sentirme un experto en comunicación, sigo practicando y sigo encontrando brechas. No se acaba, y está bien. En el trabajo es la misma destreza. Casi todos los problemas que he visto en equipos eran problemas de comunicación disfrazados de otra cosa.
 
 ## Para seguir
 
