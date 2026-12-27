@@ -9,6 +9,12 @@ When bumping `package.json` version, run `pnpm changelog:since` (or follow the p
 
 [6.13.2] through [6.21.0] is one ChatGPT Codex and Astra batch at full power, Max setting. Months of site work, shipped in days.
 
+## [7.21.0] — 2026-12-27
+
+### Added
+
+- The Field Guide cover wears a kraft paper tag on its elastic band, "beta · still writing" ("sigo escribiendo" in Spanish), while the guide is still being written. It's drawn into the cover SVG; screen readers get a hidden "Beta" line under the title instead. The tag text lives in `FIELD_GUIDE_COPY.tag`; remove it there (and the prop) when the guide leaves beta.
+
 ## [7.20.2] — 2026-12-26
 
 ### Fixed
