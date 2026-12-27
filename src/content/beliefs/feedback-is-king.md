@@ -13,7 +13,7 @@ Someone reads your work and tells you what's wrong with it. For about a minute, 
 
 Let that minute pass, because feedback is king. It's energy. Whoever gives it to you is making a deposit in your work, whether you like what they said or not. Bringing in people who know a topic better than you, and hearing what they think, flattering or not, positive or negative, always levels up whatever they touch. The note is the deposit. The minute is the price.
 
-Who knows more than you about what you're making right now? And why haven't they seen it yet?
+When a note lands, the question isn't what you owe the person who gave it. It's what you owe yourself. Who's driving right now: your ego, or your whole self?
 
 ## Where it comes from
 

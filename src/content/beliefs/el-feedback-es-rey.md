@@ -13,7 +13,7 @@ Alguien lee tu trabajo y te dice lo que tiene mal. Por como un minuto, todo en t
 
 Deja pasar ese minuto, porque el feedback es rey. Es energía. Quien te lo da está haciendo un depósito en tu trabajo, te guste lo que dijo o no. Traer a gente que sabe de un tema más que tú, y escuchar lo que piensan, halagador o no, positivo o negativo, siempre sube el nivel de lo que tocan. La crítica es el depósito. El minuto es el precio.
 
-¿Quién sabe más que tú sobre lo que estás haciendo ahora mismo? ¿Y por qué todavía no lo ha visto?
+Cuando llega una crítica, la pregunta no es qué le debes a quien te la dio. Es qué te debes a ti. ¿Quién va guiando ahora mismo: tu ego, o tú entero?
 
 ## De dónde viene
 
