@@ -10,7 +10,7 @@ revised: 2026-12-26
 
 La curiosidad se pierde más fácil justo cuando crees que ya sabes. Ese es el momento en que la gente deja de buscar.
 
-Es querer saber cómo funciona algo, por qué alguien hizo lo que hizo, o qué pasa si lo intentas de otra manera. No es lo mismo que acumular información. La curiosidad hace la próxima pregunta y después va y busca.
+Es querer saber cómo funciona algo, por qué alguien hizo lo que hizo, o qué pasa si lo intentas de otra manera. No es lo mismo que acumular información. La curiosidad hace la próxima pregunta y después va y busca. Por eso vive tan cerca de [las preguntas](/es/guia-de-campo/creencias/las-preguntas-son-la-raiz-del-conocimiento): la curiosidad es la picazón, y la pregunta es cómo te rascas.
 
 George Loewenstein describió la curiosidad como una brecha de información (1994): la picazón de notar algo que no sabes.
 

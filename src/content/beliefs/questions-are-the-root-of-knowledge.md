@@ -11,7 +11,7 @@ topic: 'learning'
 
 When did you last ask a question about something you were sure of?
 
-Every answer we have started as somebody asking something. The root of all human knowledge is questions. Without them there's no progress, and in a way, no humanity. And the question matters most right when it feels unnecessary, when you think you already know.
+Every answer we have started as somebody asking something. The root of all human knowledge is questions. Without them there's no progress, and in a way, no humanity. And the question matters most right when it feels unnecessary, when you think you already know. [Curiosity](/field-guide/values/curiosity) is what makes you want to ask. The question is what actually moves you.
 
 Pick one thing you've been certain about for years and ask it one more question. "How do I know that?" is a good place to start.
 

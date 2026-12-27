@@ -11,7 +11,7 @@ topic: 'aprender'
 
 ¿Cuándo fue la última vez que le hiciste una pregunta a algo de lo que estabas seguro?
 
-Cada respuesta que tenemos empezó con alguien preguntando algo. La raíz de todo el conocimiento humano son las preguntas. Sin ellas no hay progreso, y de cierta manera, no hay humanidad. Y la pregunta importa más justo cuando parece innecesaria, cuando crees que ya sabes.
+Cada respuesta que tenemos empezó con alguien preguntando algo. La raíz de todo el conocimiento humano son las preguntas. Sin ellas no hay progreso, y de cierta manera, no hay humanidad. Y la pregunta importa más justo cuando parece innecesaria, cuando crees que ya sabes. La [curiosidad](/es/guia-de-campo/valores/curiosidad) es lo que te da ganas de preguntar. La pregunta es lo que de verdad te mueve.
 
 Escoge algo de lo que llevas años seguro y hazle una pregunta más. "¿Cómo sé eso?" es buen sitio para empezar.
 
