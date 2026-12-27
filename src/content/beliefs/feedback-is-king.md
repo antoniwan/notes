@@ -11,7 +11,7 @@ topic: 'work'
 
 Someone reads your work and tells you what's wrong with it. For about a minute, everything in you wants to explain why they're the one who's wrong.
 
-Let that minute pass, because feedback is king. Bringing in people who know a topic better than you, and hearing what they think, flattering or not, positive or negative, always levels up whatever they touch. The note is the gift. The minute is the price.
+Let that minute pass, because feedback is king. It's energy. Whoever gives it to you is making a deposit in your work, whether you like what they said or not. Bringing in people who know a topic better than you, and hearing what they think, flattering or not, positive or negative, always levels up whatever they touch. The note is the deposit. The minute is the price.
 
 Who knows more than you about what you're making right now? And why haven't they seen it yet?
 

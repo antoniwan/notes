@@ -11,7 +11,7 @@ topic: 'el trabajo'
 
 Alguien lee tu trabajo y te dice lo que tiene mal. Por como un minuto, todo en ti quiere explicarle por qué el equivocado es él.
 
-Deja pasar ese minuto, porque el feedback es rey. Traer a gente que sabe de un tema más que tú, y escuchar lo que piensan, halagador o no, positivo o negativo, siempre sube el nivel de lo que tocan. La crítica es el regalo. El minuto es el precio.
+Deja pasar ese minuto, porque el feedback es rey. Es energía. Quien te lo da está haciendo un depósito en tu trabajo, te guste lo que dijo o no. Traer a gente que sabe de un tema más que tú, y escuchar lo que piensan, halagador o no, positivo o negativo, siempre sube el nivel de lo que tocan. La crítica es el depósito. El minuto es el precio.
 
 ¿Quién sabe más que tú sobre lo que estás haciendo ahora mismo? ¿Y por qué todavía no lo ha visto?
 
