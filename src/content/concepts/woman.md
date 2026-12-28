@@ -20,7 +20,7 @@ Who carried you, by birth or by choice? Do they know that you know what it took?
 
 ## How it shows up for me
 
-I've stood in the room twice while a woman gave birth to a child of mine. The second time it took hours, and I saw everything. She did it with her own body while I stood next to her being useless and saying things. I can do hard things over long horizons, and that is most of what I have, and it isn't even the same category of thing.
+I've been in the room twice when a child of mine was born. How each birth went isn't my story to tell. Mine is that I stood there being useless and saying things, and I saw a strength I'm still trying to understand. I can do hard things over long horizons, and that is most of what I have, and it isn't even in the same category. Then I think about every mother on this planet. Unbelievable.
 
 It's why I call the whole universe _she_. My name for it is _Vastitas Omniparens_, the vastness that births all things, and I took the second word from Lucretius, who used it for mother Earth. The only thing I've ever witnessed at that scale was a woman making a person out of time and her own tissue.
 

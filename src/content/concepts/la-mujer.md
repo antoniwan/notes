@@ -20,7 +20,7 @@ Eso es un poder, y nunca fue un examen de entrada. Una mujer que no puede parir,
 
 ## Cómo se ve en mí
 
-He estado dos veces en el cuarto mientras una mujer daba a luz a un hijo mío. La segunda vez tomó horas, y lo vi todo. Ella lo hizo con su propio cuerpo mientras yo estaba a su lado sin servir para nada y diciendo cosas. Yo puedo hacer cosas difíciles a lo largo de mucho tiempo, y eso es la mayor parte de lo que tengo, y ni siquiera es el mismo tipo de cosa.
+He estado en el cuarto las dos veces que nació un hijo mío. Cómo fue cada parto no me toca a mí contarlo. Lo mío es que estuve ahí sin servir para nada y diciendo cosas, y vi una fuerza que todavía estoy tratando de entender. Yo puedo hacer cosas difíciles a lo largo de mucho tiempo, y eso es la mayor parte de lo que tengo, y ni siquiera está en la misma categoría. Después pienso en todas las madres de este planeta. Increíble.
 
 Por eso al universo entero le digo _ella_. Mi nombre para el todo es _Vastitas Omniparens_, la inmensidad que da a luz a todas las cosas, y la segunda palabra se la debo a Lucrecio, que la usó para la madre Tierra. Lo único que he visto a esa escala fue a una mujer haciendo a una persona con tiempo y su propia carne.
 
