@@ -10,7 +10,7 @@ revised: 2026-12-28
 
 A whole person is honest with themselves about all of it: what they feel, what they want, and the parts that aren't pretty. It has nothing to do with being finished, or with being good at everything.
 
-You don't have to be grown to be whole. Every child is different, but watch one who feels safe. They want to play. They want mommy and daddy, food, comfort, and no work at all, and they'll tell you so to your face. They're open about it, and they aren't lying to themselves. That's a whole child, and it came free.
+You don't have to be grown to be whole. Every child is different, but watch one who feels safe. They cry with their whole body and laugh two minutes later. They ask why, they say no, they say "carry me." They run off to look at an ant, then look back to check you're still there. They want what they want and they'll tell you so to your face. They haven't learned to hide any of it, from you or from themselves. That's a whole child, and it came free.
 
 Then most of us learn to split. Donald Winnicott, a pediatrician who became a psychoanalyst, wrote about the false self: the version a child builds to meet other people's expectations, until it covers the real one. You learn which parts get you loved and which get you in trouble, and you start showing only the first kind.
 

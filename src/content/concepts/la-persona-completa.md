@@ -10,7 +10,7 @@ revised: 2026-12-28
 
 Una persona completa es honesta consigo misma sobre todo: lo que siente, lo que quiere y las partes que no son lindas. No tiene que ver con estar terminado ni con ser bueno en todo.
 
-No hay que ser grande para ser completo. Cada niño es distinto, pero mira a uno que se siente seguro. Quiere jugar. Quiere a mami y a papi, comida, consuelo y nada de trabajo, y te lo dice en la cara. Lo dice abiertamente, y no se está mintiendo a sí mismo. Ese es un niño completo, y le salió gratis.
+No hay que ser grande para ser completo. Cada niño es distinto, pero mira a uno que se siente seguro. Llora con el cuerpo entero y a los dos minutos se está riendo. Pregunta por qué, dice que no, dice "cárgame." Sale corriendo a mirar una hormiga, y después mira para atrás a ver si sigues ahí. Quiere lo que quiere y te lo dice en la cara. No ha aprendido a esconder nada de eso, ni de ti ni de sí mismo. Ese es un niño completo, y le salió gratis.
 
 Después, casi todos aprendemos a partirnos. Donald Winnicott, un pediatra que se hizo psicoanalista, escribió sobre el falso yo: la versión que un niño construye para cumplir con lo que otros esperan, hasta que tapa al de verdad. Aprendes qué partes hacen que te quieran y cuáles te meten en problemas, y empiezas a enseñar solo las primeras.
 
