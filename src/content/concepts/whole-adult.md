@@ -14,6 +14,8 @@ A child can be a [whole person](/field-guide/concepts/whole-person) too. What ad
 
 Birthdays don't do it. Age makes you a grown-up, and adulthood is something you take on. Look around for the adults and you'll find a lot of infantile ones: people who kept a child's demands and lost a child's honesty about them. A child says "I want it." An infantile adult wants it just as badly and hands you a reason why you owe it to them.
 
+So being infantile isn't always the problem, and openness is how you tell. If you can laugh about it, you're probably playing. If you threw a tantrum and can say so afterward, you let some energy out and you owned it. The kind that does damage hides, and someone else pays for it.
+
 A child is whole for free. For an adult there's a price, and not everyone is ready to pay it. You give up the comfort of saying it wasn't your fault, so it isn't your problem.
 
 Nobody pays it once and is done. Everyone slides back when they're tired, scared or performing for a crowd. A whole adult notices, comes back and owns what happened. And someone who hasn't started can start today.

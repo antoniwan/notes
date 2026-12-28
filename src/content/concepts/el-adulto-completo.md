@@ -14,6 +14,8 @@ Un niño también puede ser una [persona completa](/es/guia-de-campo/conceptos/l
 
 Eso no lo dan los cumpleaños. La edad te hace grande, y la adultez es algo que uno asume. Busca a los adultos a tu alrededor y vas a encontrar muchos infantiles: gente que se quedó con las exigencias de un niño y perdió la honestidad del niño al pedirlas. Un niño dice "lo quiero." Un adulto infantil lo quiere igual, y te da una razón de por qué se lo debes.
 
+Así que ser infantil no siempre es el problema, y la franqueza es como se nota. Si te puedes reír de eso, probablemente estás jugando. Si te dio una pataleta y después lo puedes decir, soltaste energía y te hiciste cargo. La que hace daño se esconde, y la paga otra persona.
+
 A un niño, ser completo le sale gratis. Para un adulto tiene un precio, y no todo el mundo está listo para pagarlo. Sueltas la comodidad de decir que no fue culpa tuya y que por eso no es problema tuyo.
 
 Nadie lo paga una vez y ya. Todo el mundo retrocede cuando está cansado, asustado o actuando para el público. Un adulto completo se da cuenta, vuelve y se hace cargo de lo que pasó. Y quien no ha empezado puede empezar hoy.
