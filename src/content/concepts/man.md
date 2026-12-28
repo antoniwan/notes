@@ -22,7 +22,7 @@ So the test is the one nobody applauds. Who have you stood in front of lately wh
 
 I wrote this definition angry, after watching the people who handled a case protect no one. They weren't men, I thought. They were men-children, men-something-else. The anger was real, and so is the standard it left me with.
 
-I have every chance to abuse power: with a baby, with my employees at work, with my friends. Power is the ability. You have the gun, you restrain yourself, and you apply the kindness. When I ask what a strong man looks like by my own standard, I get Jesus Christ, then Superman, then nobody, then myself. And I'm flawed, so I keep working every day.
+I have every chance to abuse power: with a baby, with my employees at work, with my friends. Power is the ability. You have the gun, you restrain yourself, and you apply the kindness. When I ask what a strong man looks like by my own standard, I get Jesus Christ, then Superman, and nobody else. Those two are where I want to aim. I'm flawed, so I keep working every day.
 
 ## Who's who
 

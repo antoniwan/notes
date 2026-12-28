@@ -22,7 +22,7 @@ Así que la prueba es la que nadie aplaude. ¿Delante de quién te has parado ú
 
 Escribí esta definición con coraje, después de ver cómo la gente que manejó un caso no protegió a nadie. No eran hombres, pensé. Eran hombres-niño, hombres-otra-cosa. El coraje era real, y también lo es el estándar que me dejó.
 
-Tengo todas las oportunidades de abusar del poder: con un bebé, con mis empleados en el trabajo, con mis amigos. El poder es la capacidad. Tienes la pistola, te contienes y aplicas la bondad. Cuando me pregunto cómo se ve un hombre fuerte según mi propio estándar, me sale Jesucristo, después Superman, después nadie, después yo. Y tengo fallas, así que sigo trabajando todos los días.
+Tengo todas las oportunidades de abusar del poder: con un bebé, con mis empleados en el trabajo, con mis amigos. El poder es la capacidad. Tienes la pistola, te contienes y aplicas la bondad. Cuando me pregunto cómo se ve un hombre fuerte según mi propio estándar, me sale Jesucristo, después Superman, y nadie más. Hacia esos dos quiero apuntar. Tengo fallas, así que sigo trabajando todos los días.
 
 ## Quién es quién
 
