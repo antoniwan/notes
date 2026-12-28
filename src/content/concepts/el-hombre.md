@@ -3,26 +3,26 @@ title: 'El hombre'
 summary: 'Un hombre protege. Un hombre protege al débil y al indefenso.'
 language: es
 translationGroup: man
-revised: 2026-12-27
+revised: 2026-12-28
 ---
 
 ## Qué es
 
 Una definición de trabajo, corta a propósito: un hombre protege. Un hombre protege al débil y al indefenso.
 
-¿Por qué amarrar eso a los hombres, si el carácter no tiene sexo? Por el cuerpo. En promedio, los hombres cargan mucha más fuerza en la parte de arriba del cuerpo que las mujeres, tanta que los dos grupos casi no se cruzan. La fuerza es poder, y el poder viene con una cuenta: quien tiene más le debe más cuidado a cómo cae. Proteger no es una virtud de hombres. El deber cae más fuerte sobre los hombres porque, en promedio, andan cargando más de lo que puede hacerle daño a alguien.
+Primero es un [adulto completo](/es/guia-de-campo/conceptos/el-adulto-completo), y todo lo que se le pide a un adulto se le pide a él. Lo particular de un hombre empieza por el tamaño. En promedio, los hombres tienen mucha más fuerza en el torso y los brazos que las mujeres, tanta que los dos grupos casi no se cruzan. Eso nadie se lo gana. Te lo dan, y quiere decir que tu mal día puede hacer un daño que el de otra persona no puede. Quien tiene más fuerza debe tener más cuidado con cómo cae.
 
-Ahí también es donde los guiones viejos de la hombría se tuercen. Muchas culturas tratan la hombría como algo que se gana y se puede perder en cualquier momento, lo que en psicología social llaman [hombría precaria](https://en.wikipedia.org/wiki/Precarious_manhood) (en inglés). Entonces los hombres se la pasan probándose: ganando, cobrando, dominando, dejándose ver. La protección se tuerce igual, hacia adueñarse de la gente que proteges, o hacia ayudar solo cuando alguien está mirando. Cuando Alice Eagly revisó décadas de estudios sobre ayudar, los hombres ayudaban a desconocidos mucho más que las mujeres cuando había público, y más o menos igual cuando no había nadie.
+Así que el hombre débil no es el pequeño. Un hombre pequeño que se para delante de alguien para defenderlo es fuerte. El hombre débil tiene la fuerza y la gasta en sí mismo: se mete con quien no le puede contestar, necesita ganar en todos lados, y le llama protección a lo que en verdad es querer ser tu dueño.
 
-Así que la prueba de verdad es la que nadie aplaude. ¿Delante de quién te has parado últimamente que no podía hacer nada por ti, sin nadie ahí para verlo?
+Parte de eso es miedo. Muchas culturas tratan la hombría como algo que se gana y se puede perder en cualquier momento, lo que en psicología social llaman [hombría precaria](https://en.wikipedia.org/wiki/Precarious_manhood) (en inglés). El hombre que cree eso siempre se lo está probando a alguien. Cuando Alice Eagly revisó décadas de estudios sobre la conducta de ayudar, los hombres ayudaban a desconocidos mucho más que las mujeres cuando había gente mirando, y más o menos igual cuando no había nadie.
+
+Así que la prueba es la que nadie aplaude. ¿Delante de quién te has parado últimamente que no podía hacer nada por ti, sin nadie ahí para verlo?
 
 ## Cómo se ve en mí
 
-Esta es mi definición de trabajo. La escribí con coraje, después de ver cómo la gente que manejó un caso no protegió a nadie. No eran hombres, pensé. Eran hombres-niño, hombres-otra-cosa. El coraje era real, y también lo es el estándar que me dejó.
+Escribí esta definición con coraje, después de ver cómo la gente que manejó un caso no protegió a nadie. No eran hombres, pensé. Eran hombres-niño, hombres-otra-cosa. El coraje era real, y también lo es el estándar que me dejó.
 
 Tengo todas las oportunidades de abusar del poder: con un bebé, con mis empleados en el trabajo, con mis amigos. El poder es la capacidad. Tienes la pistola, te contienes y aplicas la bondad. Cuando me pregunto cómo se ve un hombre fuerte según mi propio estándar, me sale Jesucristo, después Superman, después nadie, después yo. Y tengo fallas, así que sigo trabajando todos los días.
-
-Todo lo demás del carácter lo mido con un solo estándar para todo el mundo, y eso vive en [El adulto completo](/es/guia-de-campo/conceptos/el-adulto-completo). Esta página es sobre el peso extra que viene con un cuerpo más fuerte.
 
 ## Quién es quién
 
@@ -31,5 +31,6 @@ Todo lo demás del carácter lo mido con un solo estándar para todo el mundo, y
 ## Para seguir
 
 - [El adulto completo](/es/guia-de-campo/conceptos/el-adulto-completo)
+- [La mujer](/es/guia-de-campo/conceptos/la-mujer)
 - [La calidad humana](/es/guia-de-campo/conceptos/la-calidad-humana)
 - [Mi fuerza es para amar y construir](/es/guia-de-campo/creencias/mi-fuerza-es-para-amar-y-construir)
