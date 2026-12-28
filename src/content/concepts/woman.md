@@ -1,6 +1,6 @@
 ---
 title: 'Woman'
-summary: 'The strongest thing I have ever witnessed.'
+summary: 'The greatest strength I have ever witnessed.'
 language: en
 translationGroup: woman
 revised: 2026-12-28

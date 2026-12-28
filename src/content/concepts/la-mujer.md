@@ -1,6 +1,6 @@
 ---
 title: 'La mujer'
-summary: 'Lo más fuerte que he presenciado en mi vida.'
+summary: 'La fuerza más grande que he presenciado en mi vida.'
 language: es
 translationGroup: woman
 revised: 2026-12-28
