@@ -21,7 +21,7 @@ Por eso vuelvo a Superman. Nadie lo obliga, y todos los días escoge cuidarnos. 
 
 Es una idea vieja. Proverbios dice que quien domina su espíritu vale más que quien conquista una ciudad. Friedrich Nietzsche, el filósofo alemán, escribió sobre la gente que se cree buena porque no tiene garras. Un gato sin garras no es manso, es que no puede arañar. Ser manso empieza cuando tienes las garras y las guardas. Los dos apuntan a lo mismo: la bondad significa algo cuando pudiste haber hecho otra cosa.
 
-Yo llego a esto por muchos lados. En el trabajo hay gente que me reporta, y en casa hay alguien pequeño que tiene que mirar para arriba para verme la cara. Cuando tengo coraje, trato de parar, respirar y apuntar antes de decir nada.
+Yo llego a esto por muchos lados. En el trabajo hay gente que me reporta, y en casa hay alguien pequeño que tiene que mirar para arriba para verme la cara. Cuando tengo coraje, trato de parar, respirar y pensar bien lo que voy a decir.
 
 Y a veces es algo pequeño. Escondí mi trabajo privado de mi perfil público de GitHub, y tuve que vencer a mi ego para hacerlo. Después vino la pregunta: ¿por qué costó tanto? Si es público, ¿para qué? ¿Qué valor tiene? Si no, escóndelo.
 
