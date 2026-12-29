@@ -1,8 +1,8 @@
 ---
 title: 'Lowercase stoic'
 description: >-
-  My phone's word of the day was stoic: showing no emotion. I think I felt
-  offended by the dictionary.
+  My phone's word of the day was stoic: showing no emotion. I think the
+  dictionary triggered me? WTF?
 pubDate: 2026-12-29T12:00:00-05:00
 language:
   - en
