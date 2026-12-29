@@ -15,7 +15,7 @@ La Enciclopedia Católica la define como el hábito que deja que la razón gobie
 
 ## Cómo se ve en mí
 
-_Templanza_ es la palabra de mi mamá. La escuché mucho antes de leerla en algún sitio, y quizás por eso casi nunca llegó a lo que escribo. En mí se ve, más que nada, como saber esperar. Cuando estaba saldando deudas y quería más tiempo con mi hija, la respuesta no fue un plan nuevo. Fue desistir: no salir, no comer afuera, no comprar esto ni aquello, llamarla cuando saliera de la escuela y confiar en que llegarían las vacaciones. ["La paciencia y la templanza son la solución"](/p/on-simplicity-and-peace-of-mind), escribí entonces, y se sintió como un alivio, no como un sacrificio. Hoy la necesito más que nada cuando estoy cansado. Es la parte de la [intimidad](/es/guia-de-campo/valores/la-intimidad) que más practico.
+_Templanza_ es la palabra de mi mamá. La escuché mucho antes de leerla en algún sitio, y quizás por eso casi nunca llegó a lo que escribo. En mí se ve, más que nada, como saber esperar. Cuando estaba saldando deudas y quería más tiempo con mi hija, la respuesta no fue un plan nuevo. Fue desistir: no salir, no comer afuera, no comprar esto ni aquello. Extrañaba a mi hija, así que la llamaba cuando salía de la escuela y confiaba en que llegarían las vacaciones. ["La paciencia y la templanza son la solución"](/p/on-simplicity-and-peace-of-mind), escribí entonces, y se sintió como un alivio, no como un sacrificio. Hoy la necesito más que nada cuando estoy cansado. Es la parte de la [intimidad](/es/guia-de-campo/valores/la-intimidad) que más practico.
 
 ## Para seguir
 
