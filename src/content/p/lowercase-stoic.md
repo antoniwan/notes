@@ -7,8 +7,9 @@ language:
   - en
 heroImage: /images/2026/lowercase-stoic.avif
 imageAlt: >-
-  Black-and-white photograph of a bare winter tree seen through an opening
-  shaped like a human brain in profile, its trunk splitting the brain in two
+  Faceless deep-blue figure flecked with gold, a gold disc in the middle of its
+  head, and gold ripples spreading behind it across a wall that turns from blue
+  to gold
 category:
   - psychology
   - integration-growth
