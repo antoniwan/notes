@@ -255,6 +255,7 @@ export const SOCIAL_IMAGE_MANIFEST: Record<string, string> = {
   '/images/2026/lemon-pepper-chicken.avif': '/social/images/2026/lemon-pepper-chicken-social.jpg',
   '/images/2026/lgtm-antoniwan.jpg': '/social/images/2026/lgtm-antoniwan-social.jpg',
   '/images/2026/love_for_cooking.avif': '/social/images/2026/love_for_cooking-social.jpg',
+  '/images/2026/lowercase-stoic.avif': '/social/images/2026/lowercase-stoic-social.jpg',
   '/images/2026/mias-chicken-nuggets.avif': '/social/images/2026/mias-chicken-nuggets-social.jpg',
   '/images/2026/mias-cinnamon-pancakes.avif':
     '/social/images/2026/mias-cinnamon-pancakes-social.jpg',
