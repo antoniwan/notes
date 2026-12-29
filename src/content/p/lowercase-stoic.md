@@ -2,7 +2,7 @@
 title: 'Lowercase stoic'
 description: >-
   A dictionary told me stoics show no emotion. I got triggered. Not very stoic.
-pubDate: 2026-12-29T12:00:00-05:00
+pubDate: 2026-12-29T10:40:00-05:00
 language:
   - en
 heroImage: /images/2026/lowercase-stoic.avif
@@ -21,7 +21,7 @@ tags:
   - breathing
   - joy
   - identity
-draft: true
+draft: false
 featured: true
 published: true
 showComments: true
