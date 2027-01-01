@@ -3,7 +3,7 @@ title: 'La templanza'
 summary: 'Una de las cuatro virtudes clásicas: gobernar tus apetitos en vez de que ellos te gobiernen a ti.'
 language: es
 translationGroup: temperance
-revised: 2026-12-26
+revised: 2026-12-29
 origin: 'Los estoicos; Enciclopedia Católica (1912)'
 ---
 
@@ -15,7 +15,7 @@ La Enciclopedia Católica la define como el hábito que deja que la razón gobie
 
 ## Cómo se ve en mí
 
-La primera vez que pregunté "¿qué es la templanza y cómo la practico?" fue en una conversación sobre la diferencia entre un hombre y un muchacho. Después me estaba diciendo "paciencia y templanza" mientras esperaba a ver si la gente se quedaba. _Templanza_ es la palabra de mi mamá, y es la parte de la [intimidad](/es/guia-de-campo/valores/la-intimidad) que más practico.
+_Templanza_ es la palabra de mi mamá. La escuché mucho antes de leerla en algún sitio, y quizás por eso casi nunca llegó a lo que escribo. En mí se ve, más que nada, como saber esperar. Cuando estaba saldando deudas y quería más tiempo con mi hija, la respuesta no fue un plan nuevo. Fue desistir: no salir, no comer afuera, no comprar esto ni aquello. Extrañaba a mi hija, así que la llamaba cuando salía de la escuela y confiaba en que llegarían las vacaciones. ["La paciencia y la templanza son la solución"](/p/on-simplicity-and-peace-of-mind), escribí entonces, y se sintió como un alivio, no como un sacrificio. Hoy la necesito más que nada cuando estoy cansado. Es la parte de la [intimidad](/es/guia-de-campo/valores/la-intimidad) que más practico.
 
 ## Para seguir
 
